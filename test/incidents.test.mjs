@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'lib', 'incidents');
 const incidents = readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => ({ file: f, ...JSON.parse(readFileSync(join(DIR, f), 'utf8')) }));
-const TYPES = ['sshd', 'trust', 'binaries', 'workflows', 'secrets', 'wordpress', 'installs', 'bundled', 'headers', 'lockfiles', 'iocs', 'macos', 'claudecode', 'apple-cve', 'linux-kernel', 'ubuntu-packages'];
+const TYPES = ['sshd', 'trust', 'binaries', 'workflows', 'secrets', 'wordpress', 'installs', 'bundled', 'headers', 'lockfiles', 'iocs', 'macos', 'claudecode', 'apple-cve', 'linux-kernel', 'ubuntu-packages', 'wordpress-core'];
 const https = (u) => typeof u === 'string' && new URL(u).protocol === 'https:';
 // the start of a date window: an explicit instant in UTC, to the second (lib/workflows.mjs windowStart reads only this)
 const INSTANT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
@@ -28,10 +28,10 @@ test('every incident has the fields its check reads, named after its file', () =
     if (i.type === 'workflows') assert.ok(INSTANT.test(i.since) && i.fix, `${i.id}: since`);
     if (i.type === 'secrets') assert.ok(i.fix);
     if (i.type === 'installs') {
-      assert.ok(i.versionFiles || i.sitePackages || i.dockerDigests, `${i.id}: something to check`);
+      assert.ok(i.versionFiles || i.sitePackages || i.dockerDigests || i.dockerVersions, `${i.id}: something to check`);
       assert.ok(i.safeText, `${i.id}: safeText`);
       if (i.versionFiles) {
-        const v = i.versionFiles; assert.ok(v.product && v.fix && v.lookedIn && (v.fixedIn || v.bad || v.minVersion) && v.files.length, `${i.id}: versionFiles`);
+        const v = i.versionFiles; assert.ok(v.product && v.fix && v.lookedIn && (v.fixedIn || v.bad || v.badVersions || v.minVersion) && v.files.length, `${i.id}: versionFiles`);
         for (const f of v.files) {
           assert.match(f.path, /^(\/|~\/)/);
           // a path whose presence is the answer (screenconnect-2026-09) reads nothing, and says what it is

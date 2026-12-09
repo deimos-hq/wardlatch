@@ -1,0 +1,51 @@
+{
+  "id": "gitea-2026-08",
+  "type": "installs",
+  "title": "Gitea 1.17.0 to before 1.27.1: a user who can write to a repository can run commands on the server (CVE-2026-60004)",
+  "date": "2026-08-25",
+  "fixPublished": {
+    "date": "2026-07-27",
+    "source": "Gitea 1.27.1, released 27 Jul 2026 on GitHub (blog.gitea.com, release of 1.27.1), which Gitea's advisory GHSA-rcr6-4jqh-j84m names as the fix"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-60004",
+      "vendorProject": "Gitea",
+      "product": "Gitea",
+      "dateAdded": "2026-08-25",
+      "dueDate": "2026-08-28"
+    }
+  ],
+  "summary": "Gitea's advisory GHSA-rcr6-4jqh-j84m (CVE-2026-60004, critical, CWE-94): the diffpatch endpoint applies a caller's patch in a shared temporary clone in a way that installs and runs a Git hook from repository content, so anyone with ordinary write access to a repository can run shell commands as the Gitea user; with open registration, the default, an unauthenticated visitor gets that access by signing up and creating a repository. It affects 1.17.0 to before 1.27.1. CISA added it to its catalog of exploited flaws on 25 Aug 2026. Wardlatch reads the version from the folder Homebrew installed Gitea into; it runs nothing.",
+  "advisory": "https://github.com/advisories/GHSA-rcr6-4jqh-j84m",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-60004",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-60004"
+  ],
+  "versionFiles": {
+    "product": "Gitea",
+    "affectedFrom": "1.17.0",
+    "minVersion": "1.27.1",
+    "files": [
+      {
+        "path": "/opt/homebrew/opt/gitea",
+        "versionFromRealPath": "/Cellar/gitea/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew"
+      },
+      {
+        "path": "/usr/local/opt/gitea",
+        "versionFromRealPath": "/Cellar/gitea/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew"
+      },
+      {
+        "path": "/home/linuxbrew/.linuxbrew/opt/gitea",
+        "versionFromRealPath": "/Cellar/gitea/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew"
+      }
+    ],
+    "lookedIn": "Homebrew's opt/gitea link (under /opt/homebrew, /usr/local and Linuxbrew)",
+    "fix": "Update Gitea to 1.27.1 or later (brew upgrade gitea, or the release for your system) and restart it. Until then, turn off open registration. Commands may have run as the Gitea user: read its repositories' hooks and the server's accounts, and rotate the keys it held."
+  },
+  "safeText": "no Homebrew Gitea from 1.17.0 to before 1.27.1 found",
+  "notCovered": "Gitea installed as a downloaded binary, from a distribution's package or in a container image (the usual way on a server): its version is not in a file Wardlatch reads without running it. Check it with gitea --version on the server."
+}

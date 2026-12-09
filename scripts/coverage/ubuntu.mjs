@@ -23,12 +23,14 @@ export const cveOf = (r) => (r.upstream ?? []).find((u) => /^CVE-\d{4}-\d{4,}$/.
 const names = (r) => [...new Set((r.affected ?? []).map((a) => a?.package?.name).filter(Boolean))].sort();
 
 /** The record's place in the scope → null when out of it, else { cve, priority, kev, kernel, packages, published }. */
-export function scopeOf(r, { since, kev }) {
+export function scopeOf(r, { since, kev, kevWindow = new Set() }) {
   if (!r || typeof r.id !== 'string') throw new Error('an Ubuntu record without an id');
   // one record per CVE: Ubuntu's security notices (USN-, LSN-) list many CVEs each and are not items
   if (!/^UBUNTU-CVE-/.test(r.id)) return null;
   const published = String(r.published ?? '').slice(0, 10);
-  if (!published || published < since) return null;
+  // a CVE CISA added in the window is in scope however old Ubuntu's record is (phase 2, 9 Dec 2026: CVE-2022-0995 was
+  // added on 26 Aug 2026, and its record dates from 2022, so the window alone left the exploited flaw out)
+  if (!published || (published < since && !kevWindow.has(cveOf(r)))) return null;
   const pkgs = names(r);
   const kernel = pkgs.some(isKernel);
   const desktop = pkgs.filter((n) => DESKTOP.test(n));

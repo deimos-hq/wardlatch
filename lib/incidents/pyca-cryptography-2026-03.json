@@ -1,0 +1,31 @@
+{
+  "id": "pyca-cryptography-2026-03",
+  "type": "installs",
+  "title": "pyca/cryptography 42.0.0 to 46.0.5: a DNS name constraint is checked against the certificate's names but not the name being verified (CVE-2026-34073)",
+  "date": "2026-03-30",
+  "fixPublished": {"date": "2026-03-30", "source": "pyca/cryptography's advisory GHSA-m959-cc7f-wv43, announced on oss-security on 30 Mar 2026 (fixed in 46.0.6)"},
+  "summary": "pyca/cryptography's advisory GHSA-m959-cc7f-wv43 (CVE-2026-34073, rated Low, CWE-295) says that before 46.0.6 its X.509 path validation checked a CA's DNS name constraints only against the subject alternative names of the certificates below it, not against the name being verified. A peer such as bar.example.com could therefore validate with a wildcard leaf for *.example.com issued under a CA whose constraints exclude bar.example.com. 46.0.6 rejects a validation whenever the peer name would be refused by a name constraint if it were a SAN. Ubuntu dates the flaw from 42.0.0 (the release that added this verifier). CERT/CC lists it in VU#573195 with other implementations' name-constraint inconsistencies. It is not in CISA's catalog. Wardlatch reads the version from each Python environment's install record (cryptography-<version>.dist-info); it runs no Python.",
+  "advisory": "https://github.com/pyca/cryptography/security/advisories/GHSA-m959-cc7f-wv43",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-34073",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-34073",
+    "https://osv.dev/vulnerability/GHSA-m959-cc7f-wv43",
+    "https://openwall.com/lists/oss-security/2026/03/30/8",
+    "https://ubuntu.com/security/CVE-2026-34073",
+    "https://kb.cert.org/vuls/id/573195"
+  ],
+  "sitePackages": {
+    "distVersions": [
+      {
+        "name": "cryptography",
+        "product": "pyca/cryptography",
+        "cve": "CVE-2026-34073",
+        "ranges": [{ "introduced": "42.0.0", "fixed": "46.0.6" }],
+        "source": "pyca/cryptography's advisory GHSA-m959-cc7f-wv43 (CVE-2026-34073; affected from 42.0.0 as Ubuntu dates it, fixed in 46.0.6; not in CISA's catalog)"
+      }
+    ],
+    "fix": "Update cryptography to 46.0.6 or later in that environment (python -m pip install -U 'cryptography>=46.0.6', or uv lock --upgrade-package cryptography), and restart the programs that use it. A distribution's own python3-cryptography package is judged by that distribution's backports, not by this version: update it through the system's package manager."
+  },
+  "safeText": "no pyca/cryptography from 42.0.0 to 46.0.5 found in the Python environments searched",
+  "notCovered": "cryptography inside wheels and caches that are not installed, programs that bundle their own copy (PyInstaller and similar), and folders Wardlatch does not search (pass --paths for them). A distribution's patched python3-cryptography keeps its old version number, so a copy under /usr/lib/python3/dist-packages below 46.0.6 may already carry the fix: check your distribution's notice. Whether any program here verifies certificates against name-constrained CAs with this library is not something a version can tell."
+}

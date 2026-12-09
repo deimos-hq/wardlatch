@@ -1,0 +1,44 @@
+{
+  "id": "kestra-2026-09",
+  "type": "installs",
+  "title": "Kestra OSS before 1.0.45 and 1.3.21: authentication bypassed on any API path ending in /configs (CVE-2026-49869)",
+  "date": "2026-09-02",
+  "fixPublished": {
+    "date": "2026-06-26",
+    "source": "Kestra's advisory GHSA-5vc5-wxxq-3fjx and its CVE record (published 26 Jun 2026), fixed in 1.0.45 and 1.3.21"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-49869",
+      "vendorProject": "Kestra",
+      "product": "Kestra OSS",
+      "dateAdded": "2026-09-02",
+      "dueDate": "2026-09-05"
+    }
+  ],
+  "summary": "Kestra's advisory GHSA-5vc5-wxxq-3fjx (CVE-2026-49869): before 1.0.45 and, on the 1.1 to 1.3 lines, before 1.3.21, Kestra OSS's AuthenticationFilter exempted the public configuration endpoint from Basic Auth by checking that the path ends with /configs, so any API path whose last segment is configs skipped authentication entirely. CISA added it to its catalog of exploited flaws on 2 Sep 2026. Kestra usually runs from its image (kestra/kestra); Wardlatch judges each local image of it by the release its tag names, and asks about one whose tag names none (latest, develop). It runs nothing and does not contact a server.",
+  "advisory": "https://github.com/kestra-io/kestra/security/advisories/GHSA-5vc5-wxxq-3fjx",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-49869",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-49869"
+  ],
+  "dockerVersions": [
+    {
+      "repos": [
+        "kestra/kestra"
+      ],
+      "tagRe": "^v?(\\d+\\.\\d+\\.\\d+)(?:-[a-z0-9.-]+)?$",
+      "product": "Kestra",
+      "cve": "CVE-2026-49869",
+      "why": "an unauthenticated caller can reach any API path ending in /configs, because the authentication filter matched the suffix",
+      "fixText": "fixed in 1.0.45 and 1.3.21",
+      "fixedIn": [
+        "1.0.45",
+        "1.3.21"
+      ]
+    }
+  ],
+  "dockerFix": "Pull kestra/kestra at 1.3.21 or later (or 1.0.45 on the 1.0 line), recreate the container from it, and remove the old image. Its API was open: rotate the secrets its flows and namespaces held, and read its executions for flows you did not start.",
+  "safeText": "no local kestra/kestra image below 1.0.45 or 1.3.21 found",
+  "notCovered": "Kestra run from its jar or on another machine, images under another name, and containers whose image was removed. Kestra Enterprise is not named by the advisory."
+}

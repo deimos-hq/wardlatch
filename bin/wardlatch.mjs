@@ -18,7 +18,7 @@ import { checkBundled } from '../lib/brotli.mjs';
 import { listContainers, checkContainer, engineHost } from '../lib/containers.mjs';
 import { reposUnder, workflowsAddedSince, windowStart, NOT_WALKED as REPO_NOT_WALKED, NESTED_SAID } from '../lib/workflows.mjs';
 import { scanRepo } from '../lib/secrets.mjs';
-import { wordpressUnder, checkSite, checkPluginsFolder, isCopyName, NOT_WALKED as WP_NOT_WALKED } from '../lib/wordpress.mjs';
+import { wordpressUnder, checkCore, checkSite, checkPluginsFolder, isCopyName, NOT_WALKED as WP_NOT_WALKED } from '../lib/wordpress.mjs';
 import { scanHeaders } from '../lib/headers.mjs';
 import { kevLines, kevRows } from '../lib/kev.mjs';
 import { pathState, readText, listDir, realPath, entriesByMetadata, denialCode, mandatoryRefusal, statBits, epermCauses, VENV_PACKAGES_SAID, joinAsWritten } from '../lib/files.mjs';
@@ -423,7 +423,7 @@ for (const inc of chosen) {
   // only where the home folder is read: the trust check (the probes' ~/.curlrc, the go env file, the engine's config),
   // installs and headers always; the folder checks only when their usual folders, in the home, are the ones searched;
   // never the version checks, which read PATH
-  const readsHome = ['trust', 'installs', 'bundled', 'headers', 'iocs', 'claudecode'].includes(inc.type) || (['workflows', 'secrets', 'wordpress', 'lockfiles'].includes(inc.type) && !explicitPaths);
+  const readsHome = ['trust', 'installs', 'bundled', 'headers', 'iocs', 'claudecode'].includes(inc.type) || (['workflows', 'secrets', 'wordpress', 'wordpress-core', 'lockfiles'].includes(inc.type) && !explicitPaths);
   if (sudoHomeMissing && readsHome) { results.push({ incident: inc.id, kind: 'home', status: 'UNKNOWN', reason: sudoHomeMissing }); print('UNKNOWN', 'home folder'); note('33', sudoHomeMissing); }
   // Windows is not supported yet: the program checks look only for macOS and Linux names (no .exe), so on Windows they
   // would read SAFE without having looked. Say so instead (README). A malware's temp-folder trace still counts: the
@@ -759,7 +759,7 @@ for (const inc of chosen) {
       // and one that isn't there was not searched either: it is no more a place this run opened than a denied one
       searched.push(...temps.filter((t) => !tempsDenied.includes(t) && pathState(t) === 'dir'));
     }
-    if (inc.dockerDigests && !flag('--no-containers')) {
+    if ((inc.dockerDigests || inc.dockerVersions) && !flag('--no-containers')) {
       hostVarsRow(results, inc, 'images');
       const byEngine = {};
       for (const e of ['docker', 'podman'].filter((x) => findOnPath(x))) {
@@ -910,6 +910,20 @@ for (const inc of chosen) {
     const looseSaid = loose.length ? `; ${loose.length} plugins folder${loose.length === 1 ? '' : 's'} with no WordPress core using ${loose.length === 1 ? 'it' : 'them'} checked, with none of the listed plugins` : '';
     if (!counted(results).length) allClear(results, inc, 'wordpress', `${sites.length ? `${sites.length} WordPress install${sites.length === 1 ? '' : 's'} found in ${searchable.length} folder${searchable.length === 1 ? '' : 's'} searched; none has any of the listed plugins` : `no WordPress installs found in ${searchable.length} folder${searchable.length === 1 ? '' : 's'} searched (run it on the server, or pass --paths)`}${looseSaid}`, [...searchable, ...loose], [...WP_NOT_WALKED, LIBRARY]);
     else if (counted(results).some((r) => r.status === 'REVIEW')) note('2', `check: ${inc.reviewFix}`);
+  }
+  if (inc.type === 'wordpress-core') {
+    // WordPress core's version against the incident's fixes (lib/wordpress.mjs checkCore). The same walk as the plugin
+    // incidents finds the installs; a core with no plugins folder is still a core here, so both lists are judged.
+    const denied = [...lockedRoots];
+    const privateDot = [], coreOnly = [], links = [], loose = [], deep = [];
+    const cores = [...wordpressUnder(searchable, 5, denied, privateDot, coreOnly, links, { loose, deep }), ...coreOnly];
+    for (const core of cores) for (const f of checkCore(core, inc.core)) {
+      results.push({ incident: inc.id, kind: 'wordpress', ...f, fix: f.status === 'EXPOSED' ? inc.fix : undefined });
+      print(f.status, `${short(core)} · ${f.what}`, f.reason ? c('2', `  ${f.reason}`) : '');
+      if (f.status === 'EXPOSED') note('2', `fix: ${inc.fix}`);
+    }
+    gaps(results, inc, 'wordpress', denied, { review: privateDot, links, deep, levels: 5 });
+    if (!counted(results).length) allClear(results, inc, 'wordpress', cores.length ? `${cores.length} WordPress install${cores.length === 1 ? '' : 's'} found in ${searchable.length} folder${searchable.length === 1 ? '' : 's'} searched; each is at or past WordPress's fix for its release line` : `no WordPress installs found in ${searchable.length} folder${searchable.length === 1 ? '' : 's'} searched (run it on the server, or pass --paths)`, searchable, [...WP_NOT_WALKED, LIBRARY]);
   }
   if (inc.type === 'lockfiles') {
     // Read-only: the lockfiles of the projects under the folders searched, as text (lib/lockfiles.mjs). Nothing in a

@@ -3,9 +3,41 @@
   "type": "installs",
   "title": "Google Chrome: use after free in XML, exploited (CVE-2026-125350)",
   "date": "2026-11-09",
-  "fixPublished": {"date":"2026-11-09","source":"Google's Chrome Releases post of 9 Nov 2026"},
-  "kev": [{"cve": "CVE-2026-125350", "vendorProject": "Google", "product": "Chromium", "dateAdded": "2026-11-10", "dueDate": "2026-11-24"}],
-  "summary": "Google updated Chrome's stable channel on 9 November 2026 to 157.0.8103.50/.51 for Windows and Mac and 157.0.8103.50 for Linux, and Chrome's Extended Stable channel the same day to 156.0.8078.96 for Windows and Mac. Both updates fix CVE-2026-125350, a use after free in XML, which the CVE record (published 10 November) says allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page, in Chrome before 157.0.8103.50. Google's post says: \"Google is aware that an exploit for CVE-2026-125350 exists in the wild.\" CISA added it to its Known Exploited Vulnerabilities catalog on 10 Nov 2026, due 24 Nov. Other browsers built on Chromium ship the fix on their own schedule: Brave in 1.99.56 (Chromium 157.0.8103.50, 10 November) and Vivaldi in 8.3.4191.35 (\"8.3 minor update 2\", 10 November, which Vivaldi says includes a fix for CVE-2026-125350). As read on 13 November 2026, Microsoft's Edge security notes name the fix only for Edge for Android (157.0.4341.53) and no fixed Edge for Mac. Wardlatch reads the version of each browser that is installed (the app's Info.plist on a Mac, dpkg's record of Chrome on Debian and Ubuntu); it never starts a browser.",
+  "fixPublished": {
+    "date": "2026-11-09",
+    "source": "Google's Chrome Releases post of 9 Nov 2026"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-11645",
+      "vendorProject": "Google",
+      "product": "Chromium V8",
+      "dateAdded": "2026-06-09",
+      "dueDate": "2026-06-23"
+    },
+    {
+      "cve": "CVE-2026-125350",
+      "vendorProject": "Google",
+      "product": "Chromium",
+      "dateAdded": "2026-11-10",
+      "dueDate": "2026-11-24"
+    },
+    {
+      "cve": "CVE-2026-85046",
+      "vendorProject": "Google",
+      "product": "Chromium V8",
+      "dateAdded": "2026-09-04",
+      "dueDate": "2026-09-18"
+    },
+    {
+      "cve": "CVE-2026-87491",
+      "vendorProject": "Google",
+      "product": "Chromium V8",
+      "dateAdded": "2026-09-09",
+      "dueDate": "2026-09-23"
+    }
+  ],
+  "summary": "Google updated Chrome's stable channel on 9 November 2026 to 157.0.8103.50/.51 for Windows and Mac and 157.0.8103.50 for Linux, and Chrome's Extended Stable channel the same day to 156.0.8078.96 for Windows and Mac. Both updates fix CVE-2026-125350, a use after free in XML, which the CVE record (published 10 November) says allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page, in Chrome before 157.0.8103.50. Google's post says: \"Google is aware that an exploit for CVE-2026-125350 exists in the wild.\" CISA added it to its Known Exploited Vulnerabilities catalog on 10 Nov 2026, due 24 Nov. Other browsers built on Chromium ship the fix on their own schedule: Brave in 1.99.56 (Chromium 157.0.8103.50, 10 November) and Vivaldi in 8.3.4191.35 (\"8.3 minor update 2\", 10 November, which Vivaldi says includes a fix for CVE-2026-125350). As read on 13 November 2026, Microsoft's Edge security notes name the fix only for Edge for Android (157.0.4341.53) and no fixed Edge for Mac. Wardlatch reads the version of each browser that is installed (the app's Info.plist on a Mac, dpkg's record of Chrome on Debian and Ubuntu); it never starts a browser. The same versions also carry Google's fixes for three earlier V8 flaws CISA lists as exploited (CVE-2026-11645, added 9 Jun 2026; CVE-2026-85046, 4 Sep; CVE-2026-87491, 9 Sep), each fixed in an earlier Chrome update, so a Chrome this check finds below the 9 Nov releases may lack those too.",
   "advisory": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
   "sources": [
     "https://www.cve.org/CVERecord?id=CVE-2026-125350",

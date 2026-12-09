@@ -51,8 +51,17 @@ test('K2 an incident whose CVE CISA lists carries exactly that row; one CISA doe
   // 0.1.18 added macOS's three and GPUStack's; fix/no-stale-safe ScreenConnect's (wrongly declined as a server in PR #37)
   // release/0.1.19-candidate: Starlette's (CVE-2026-48710, declined as a developer package until then); 9 Dec 2026, the
   // Linux coverage: the kernel's two (CVE-2026-53266, CVE-2026-53362, declined under D3 until the linux-kernel incident)
-  assert.equal(carried, 17);
-  assert.deepEqual(Object.keys(SNAP.listed).sort(), ['brotli-2026-10', 'chrome-2026-11', 'gpustack-2026-11', 'linux-kernel', 'macos-2026-11', 'php-2026-10', 'plex-2026-10', 'screenconnect-2026-09', 'sshole-2026-11', 'starlette-2026-06']);
+  // phase 2 (9 Dec 2026): four more exploited kernel CVEs (CISA added in the window, Ubuntu records older), three V8 in chrome-2026-11
+  // phase 2 part 3 (9 Dec 2026): litellm-2026-11 carries three (CVE-2026-40217, CVE-2026-42271, CVE-2026-59822)
+  // phase 2 part 4 (9 Dec 2026): gitlab-2026-10 names CVE-2026-85706 and CVE-2026-97229 (its required versions are later)
+  // phase 2 part 5 (9 Dec 2026): wordpress-core-2026-11 carries four (CVE-2026-119977, -60137, -63030, -87902)
+  // phase 2 part 6 (9 Dec 2026): langflow-2026-08 (three), ray-2026-08, mlflow-2026-08
+  // phase 2 part 7 (9 Dec 2026): strapi-2026-10 (CVE-2023-22894)
+  // phase 2 part 9 (9 Dec 2026): tomcat-2026-08 (CVE-2026-34486)
+  // phase 2 part 10 (9 Dec 2026): gitea-2026-08 (CVE-2026-60004)
+  // phase 2 part 11 (9 Dec 2026): teamcity-2026-08 and kestra-2026-09 (judged by image tag)
+  assert.equal(carried, 43);
+  assert.deepEqual(Object.keys(SNAP.listed).sort(), ['brotli-2026-10', 'chrome-2026-11', 'gitea-2026-08', 'gitlab-2026-10', 'gpustack-2026-11', 'kestra-2026-09', 'langflow-2026-08', 'linux-kernel', 'litellm-2026-11', 'macos-2026-11', 'mlflow-2026-08', 'php-2026-10', 'plex-2026-10', 'ray-2026-08', 'screenconnect-2026-09', 'sshole-2026-11', 'starlette-2026-06', 'strapi-2026-10', 'teamcity-2026-08', 'tomcat-2026-08', 'wordpress-core-2026-11']);
 });
 
 test('K3 the line names CISA\'s vendor and product (Google Brotli, not Node.js), both dates and the catalog link', () => {
@@ -75,12 +84,13 @@ test('K4 the line is printed under the title, and --json carries the rows with t
   const at = lines.findIndex((l) => l.startsWith('SSHole'));
   assert.ok(at >= 0, t.out + t.err);
   assert.equal(lines[at + 1], 'CISA KEV: OpenBSD OpenSSH CVE-2026-123158 is known to be exploited · added 9 Nov 2026 · due date for US federal agencies 12 Nov 2026 · https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123158');
-  const j = JSON.parse(cli(['--incident', 'sshole-2026-11', '--incident', 'gitlab-2026-10', '--no-containers', '--json']).out);
-  const ss = j.incidents.find((i) => i.id === 'sshole-2026-11'), gl = j.incidents.find((i) => i.id === 'gitlab-2026-10');
+  const j = JSON.parse(cli(['--incident', 'sshole-2026-11', '--incident', 'setuptools-2026-07', '--no-containers', '--json']).out);
+  const ss = j.incidents.find((i) => i.id === 'sshole-2026-11'), gl = j.incidents.find((i) => i.id === 'setuptools-2026-07'); // gitlab-2026-10 was the unlisted control until phase 2 named two exploited GitLab CVEs in it (9 Dec 2026)
   assert.deepEqual(ss.kev, [{ cve: 'CVE-2026-123158', vendorProject: 'OpenBSD', product: 'OpenSSH', dateAdded: '2026-11-09', dueDate: '2026-11-12', url: KEV_URL('CVE-2026-123158') }]);
   assert.equal(gl.kev, undefined);
-  const g = cli(['--incident', 'gitlab-2026-10', '--no-containers']);
-  assert.ok(g.out.includes('GitLab'), 'the control: the GitLab check ran');
+  assert.ok(gl, 'the control incident is in the --json output');
+  const g = cli(['--incident', 'setuptools-2026-07', '--no-containers']);
+  assert.ok(g.out.includes('setuptools'), 'the control: the setuptools check ran');
   assert.doesNotMatch(g.out, /CISA KEV/);
 });
 

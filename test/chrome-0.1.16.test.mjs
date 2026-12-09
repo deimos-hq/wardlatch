@@ -38,7 +38,9 @@ test('C1 the facts are Google\'s and the CVE record\'s: the fixed version, the s
   assert.match(INC.summary, /Google's post says: "Google is aware that an exploit for CVE-2026-125350 exists in the wild\."/);
   // CISA listed it on 10 Nov 2026 (catalog 2026.11.10); test/kev.test.mjs holds the row to the snapshot
   assert.match(INC.summary, /CISA added it to its Known Exploited Vulnerabilities catalog on 10 Nov 2026, due 24 Nov\./);
-  assert.deepEqual(INC.kev, [{ cve: 'CVE-2026-125350', vendorProject: 'Google', product: 'Chromium', dateAdded: '2026-11-10', dueDate: '2026-11-24' }]);
+  assert.deepEqual(INC.kev.find((k) => k.cve === 'CVE-2026-125350'), { cve: 'CVE-2026-125350', vendorProject: 'Google', product: 'Chromium', dateAdded: '2026-11-10', dueDate: '2026-11-24' });
+  // phase 2 (9 Dec 2026): three earlier exploited V8 flaws, fixed before the 9 Nov releases this check requires
+  assert.deepEqual(INC.kev.map((k) => k.cve), ['CVE-2026-11645', 'CVE-2026-125350', 'CVE-2026-85046', 'CVE-2026-87491']);
 });
 
 test('C2 the Mac app: below the fix is EXPOSED, at or past it is REVIEW (it may still be running the old one), and an unread version is UNKNOWN', () => {

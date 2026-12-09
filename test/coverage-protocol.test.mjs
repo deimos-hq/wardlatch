@@ -201,7 +201,11 @@ test('C10 every skip says where the flawed code runs: a decline without runsOn, 
   // 16 Nov candidates (CVE-2026-41091, -45498, -8398, -34926) aged out of the six-month window — their KEV
   // dateAdded is in May 2026, before the window start — and were dropped from the declined list with it.
   const reread = ['CVE-2026-124194', 'CVE-2026-87886', 'CVE-2026-123039', 'CVE-2026-85102', 'CVE-2025-61624', 'CVE-2025-25249'];
-  for (const k of reread) { const e = DEC.entries.find((x) => x.key === k); assert.ok(e?.candidate && e.runsOn !== 'server' && /16 Nov/.test(e.reason), k); assert.equal(NAMED.has(k), false, k); }
+  // 9 Dec 2026 (phase 2): each was read from its CVE record and the vendor's bulletin, and is settled: no longer a
+  // candidate, its reason naming what was read. The appliance ones run on a server; Outlook stays client (Windows only).
+  for (const k of reread) { const e = DEC.entries.find((x) => x.key === k); assert.ok(e && !e.candidate && /read 9 Dec 2026/.test(e.reason), k); assert.equal(NAMED.has(k), false, k); }
+  for (const k of reread.slice(1)) assert.equal(DEC.entries.find((x) => x.key === k).runsOn, 'server', k);
+  assert.equal(DEC.entries.find((x) => x.key === 'CVE-2026-124194').runsOn, 'client');
 });
 
 test('C11 the identity/authority class reads Apple\'s Description line too, and a snapshot without that line is not a complete read', () => {

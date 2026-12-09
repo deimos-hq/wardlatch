@@ -1,0 +1,45 @@
+{
+  "id": "mlflow-2026-08",
+  "type": "installs",
+  "title": "MLflow 3.10.0 to 3.14.x: an unauthenticated caller can make the tracking server fetch internal addresses and read the answer (CVE-2026-64849)",
+  "date": "2026-08-19",
+  "fixPublished": {
+    "date": "2026-08-17",
+    "source": "MLflow's advisory GHSA-7gwp-5pfp-969j (fixed in 3.15.0)"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-64849",
+      "vendorProject": "MLflow",
+      "product": "MLflow",
+      "dateAdded": "2026-08-19",
+      "dueDate": "2026-09-02"
+    }
+  ],
+  "summary": "MLflow's advisory GHSA-7gwp-5pfp-969j (CVE-2026-64849, high, CWE-918, published 17 Aug 2026): a default tracking server (mlflow server, no authentication) exposes the model-registry webhooks API, including a test endpoint that returns the fetched response. The address check added in 3.10.0 is bypassed because delivery follows HTTP redirects without checking where they lead, so an unauthenticated caller can make the server fetch an internal address (a cloud metadata service, 127.0.0.1) and read the answer. Fixed in 3.15.0. CISA added it to its catalog of exploited flaws on 19 Aug 2026. Wardlatch reads the version from each Python environment's install record (mlflow-<version>.dist-info); it runs no Python and does not contact a server.",
+  "advisory": "https://github.com/advisories/GHSA-7gwp-5pfp-969j",
+  "sources": [
+    "https://github.com/advisories/GHSA-7gwp-5pfp-969j",
+    "https://www.cve.org/CVERecord?id=CVE-2026-64849",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  ],
+  "sitePackages": {
+    "distVersions": [
+      {
+        "name": "mlflow",
+        "product": "MLflow",
+        "cve": "CVE-2026-64849",
+        "ranges": [
+          {
+            "introduced": "3.10.0",
+            "fixed": "3.15.0"
+          }
+        ],
+        "source": "GHSA-7gwp-5pfp-969j (CVE-2026-64849, unauthenticated server-side request forgery with the response returned, through webhook delivery following redirects, which CISA lists as exploited, added 19 Aug 2026)"
+      }
+    ],
+    "fix": "Update MLflow to 3.15.0 or later in that environment (python -m pip install -U 'mlflow>=3.15.0') and restart the tracking server. Until then, run it with authentication or keep it off networks you do not trust. On a cloud machine, the metadata service may have been read: rotate the credentials it hands out."
+  },
+  "safeText": "no MLflow in an affected range found in the Python environments searched",
+  "notCovered": "MLflow in container images or on a managed service, copies inside wheels and caches that are not installed, and folders Wardlatch does not search (pass --paths for them)."
+}

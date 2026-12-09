@@ -144,7 +144,7 @@ const zipHash = createHash('sha256');
 const zipEntries = eachEntry(zipFile, (name, data) => {
   if (!name.endsWith('.json')) throw new Error(`${UBUNTU}: an entry that is not a record (${name}): not read`);
   zipHash.update(data);
-  const s = scopeOf(JSON.parse(data.toString('utf8')), { since, kev: kevAll });
+  const s = scopeOf(JSON.parse(data.toString("utf8")), { since, kev: kevAll, kevWindow: new Set(kev.map((k) => k.cve)) });
   ubuntuRecords++;
   if (s) ubuntu.push(s);
 });

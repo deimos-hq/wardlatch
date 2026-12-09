@@ -1,0 +1,44 @@
+{
+  "id": "teamcity-2026-08",
+  "type": "installs",
+  "title": "JetBrains TeamCity before 2026.1.3 and 2025.11.7: unauthenticated code execution through the agent polling protocol (CVE-2026-63077)",
+  "date": "2026-08-05",
+  "fixPublished": {
+    "date": "2026-07-27",
+    "source": "JetBrains' CVE record of CVE-2026-63077 (published 27 Jul 2026), which names the fixed releases 2026.1.3 and 2025.11.7"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-63077",
+      "vendorProject": "JetBrains",
+      "product": "TeamCity",
+      "dateAdded": "2026-08-05",
+      "dueDate": "2026-08-08"
+    }
+  ],
+  "summary": "JetBrains' CVE record (CVE-2026-63077): in TeamCity before 2026.1.3 and 2025.11.7, unauthenticated remote code execution through the build agent polling protocol was possible. Releases before the 2025.11 line have no fix. CISA added it to its catalog of exploited flaws on 5 Aug 2026. TeamCity's server usually runs from JetBrains' image (jetbrains/teamcity-server); Wardlatch judges each local image of it by the release its tag names, and asks about one whose tag names none (latest). It runs nothing and does not contact a server.",
+  "advisory": "https://www.jetbrains.com/privacy-security/issues-fixed/",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-63077",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-63077"
+  ],
+  "dockerVersions": [
+    {
+      "repos": [
+        "jetbrains/teamcity-server"
+      ],
+      "tagRe": "^(\\d{4}\\.\\d+(?:\\.\\d+)?)(?:-[a-z0-9.-]+)?$",
+      "product": "TeamCity",
+      "cve": "CVE-2026-63077",
+      "why": "unauthenticated remote code execution through the build agent polling protocol",
+      "fixText": "fixed in 2026.1.3 and 2025.11.7",
+      "fixedIn": [
+        "2025.11.7",
+        "2026.1.3"
+      ]
+    }
+  ],
+  "dockerFix": "Pull jetbrains/teamcity-server at 2026.1.3 or 2025.11.7 or later, recreate the server container from it, and remove the old image. Code may have run on the server: rotate the credentials its projects and connections held, and read its audit log and build agents.",
+  "safeText": "no local jetbrains/teamcity-server image below 2026.1.3 or 2025.11.7 found",
+  "notCovered": "TeamCity installed from JetBrains' archive or on another machine: its version is not in a file Wardlatch reads (check Administration → Server Administration → Diagnostics, or the footer of its pages). Images under another name, and containers whose image was removed."
+}

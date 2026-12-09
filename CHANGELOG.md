@@ -25,8 +25,36 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
   critical.
 - **Coverage protocol: a fourth source**, `osv-ubuntu` (Ubuntu's CVE records from OSV's archive, read whole), with
   the class `linux`. The daily sweep files the gaps only Ubuntu's records hold as one issue, not one each.
+- **Langflow, Ray, MLflow** (`langflow-2026-08`, `ray-2026-08`, `mlflow-2026-08`): five exploited flaws in three
+  Python tools, read from `.dist-info`. Were candidate declines (developer packages, D3).
+- **Strapi** (`strapi-2026-10`): CVE-2023-22894 (exploited) in lockfiles pinning `@strapi/strapi` 3.2.1 to before
+  4.8.0. Was a candidate decline.
+- **TeamCity, Kestra** (`teamcity-2026-08`, `kestra-2026-09`): two exploited server flaws, judged on local images by
+  the release their tag names (`dockerVersions`; a tag naming none is REVIEW).
+- **Gitea** (`gitea-2026-08`): CVE-2026-60004 (exploited), 1.17.0 to before 1.27.1, from Homebrew's folder.
+- **Tomcat** (`tomcat-2026-08`): CVE-2026-34486 (exploited) in exactly 11.0.20, 10.1.53 and 9.0.116, from Homebrew's
+  folders; a version rule `badVersions` makes only named releases EXPOSED. The seven vendor candidates (Fortinet, Check
+  Point, Acronis, Outlook) were read and settled as appliances, hosting-panel plugins or Windows-only.
+- **WordPress core** (`wordpress-core-2026-11`, new check type `wordpress-core`): the core's version from
+  `wp-includes/version.php`, judged per CVE against the fix for its release line, for four exploited core flaws that
+  were declined because the WordPress check read plugin folders only.
+- **GitLab** (`gitlab-2026-10`): names CVE-2026-85706 and CVE-2026-97229, both exploited; the versions it already
+  requires are later than their fixes on every line (from GitLab's CVE records). Were candidate declines.
+- **LiteLLM's proxy flaws** (`litellm-2026-11`): CVE-2026-40217, CVE-2026-59822 and CVE-2026-42271 (all exploited),
+  from LiteLLM's three advisories; 1.84.0 or later is clear. Were candidate declines.
+- **pyca/cryptography** (`pyca-cryptography-2026-03`): CVE-2026-34073, a DNS name constraint not applied to the
+  name being verified, in 42.0.0 to 46.0.5; read from each environment's `.dist-info`. Was a candidate decline.
 
 ### Changed
+
+- **macOS, below the latest release (D1, owner 9 Dec 2026):** still REVIEW, and the line now names the flaws Apple
+  fixed in the releases the Mac lacks (the first twelve and the count; `--json` carries all as `fixedLater`). The
+  lists (1,869 fixes over four lines) are written by `scripts/coverage/macos-fixes.mjs` from the coverage snapshot;
+  CVEs CISA lists, and ones another incident names, are left out. 254 D1/D5 declines become named.
+
+- **Coverage phase 2**: candidate declines become named: four exploited kernel CVEs whose Ubuntu records predate the
+  window (a CVE CISA added in the window is now in scope however old its record), three exploited V8 flaws already
+  covered by `chrome-2026-11`'s required version, and CVE-2026-34073.
 
 - **macOS SAFE says what it means**: "at Apple's latest security release" now adds that this means no update is
   waiting, not that macOS has no known flaw.

@@ -1,0 +1,45 @@
+{
+  "id": "ray-2026-08",
+  "type": "installs",
+  "title": "Ray before 2.52.0: an exploited flaw lets a web page run code through Ray's unauthenticated job API (CVE-2025-62593)",
+  "date": "2026-08-17",
+  "fixPublished": {
+    "date": "2025-11-26",
+    "source": "Ray's advisory GHSA-q279-jhrf-cc6v (fixed in 2.52.0)"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2025-62593",
+      "vendorProject": "Ray-Project",
+      "product": "Ray",
+      "dateAdded": "2026-08-17",
+      "dueDate": "2026-08-20"
+    }
+  ],
+  "summary": "Ray's advisory GHSA-q279-jhrf-cc6v (CVE-2025-62593, critical, CWE-94 and CWE-352, published 26 Nov 2025): Ray's job endpoints (/api/jobs, /api/job_agent/jobs/) have no authentication, and before 2.52.0 the only guard against a browser was a User-Agent check that a page can get around; with DNS rebinding, a web page opened in Firefox or Safari on a machine running Ray (a developer's, typically) could submit a job and run code there. Fixed in 2.52.0. CISA added it to its catalog of exploited flaws on 17 Aug 2026. Wardlatch reads the version from each Python environment's install record (ray-<version>.dist-info); it runs no Python and does not contact a server.",
+  "advisory": "https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v",
+  "sources": [
+    "https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v",
+    "https://www.cve.org/CVERecord?id=CVE-2025-62593",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  ],
+  "sitePackages": {
+    "distVersions": [
+      {
+        "name": "ray",
+        "product": "Ray",
+        "cve": "CVE-2025-62593",
+        "ranges": [
+          {
+            "introduced": "0.0.0",
+            "fixed": "2.52.0"
+          }
+        ],
+        "source": "Ray's advisory GHSA-q279-jhrf-cc6v (CVE-2025-62593, a web page opened in Firefox or Safari on a machine running Ray can submit jobs that run code, through DNS rebinding, which CISA lists as exploited, added 17 Aug 2026)"
+      }
+    ],
+    "fix": "Update Ray to 2.52.0 or later in that environment (python -m pip install -U 'ray>=2.52.0') and restart Ray. Until then, stop Ray when you are not using it, and do not browse in Firefox or Safari on a machine where it runs. Code may have run as your user: rotate the credentials that machine holds."
+  },
+  "safeText": "no Ray in an affected range found in the Python environments searched",
+  "notCovered": "Ray on cluster nodes Wardlatch is not run on, in container images, copies inside wheels and caches that are not installed, and folders Wardlatch does not search (pass --paths for them)."
+}

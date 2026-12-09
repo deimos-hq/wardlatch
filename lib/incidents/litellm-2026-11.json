@@ -1,0 +1,51 @@
+{
+  "id": "litellm-2026-11",
+  "type": "installs",
+  "title": "LiteLLM before 1.84.0: three flaws in the proxy, all three exploited (CVE-2026-40217, CVE-2026-59822, CVE-2026-42271)",
+  "date": "2026-11-18",
+  "fixPublished": {"date": "2026-07-22", "source": "LiteLLM's advisory GHSA-7488-6r32-c95q (fixed in 1.84.0), the latest of the three; GHSA-v4p8-mg3p-g94g (25 Apr 2026, fixed in 1.83.7) and GHSA-wxxx-gvqv-xp7p (11 May 2026, fixed in 1.83.10 or 1.83.11, see the summary) came first"},
+  "kev": [
+    {"cve": "CVE-2026-40217", "vendorProject": "BerriAI", "product": "LiteLLM", "dateAdded": "2026-11-18", "dueDate": "2026-12-02"},
+    {"cve": "CVE-2026-42271", "vendorProject": "BerriAI", "product": "LiteLLM", "dateAdded": "2026-06-08", "dueDate": "2026-06-22"},
+    {"cve": "CVE-2026-59822", "vendorProject": "BerriAI", "product": "LiteLLM", "dateAdded": "2026-09-02", "dueDate": "2026-09-16"}
+  ],
+  "summary": "Three of LiteLLM's own advisories cover its proxy server. GHSA-wxxx-gvqv-xp7p (CVE-2026-40217, high): from 1.81.8, the custom-code guardrail test endpoint (POST /guardrails/test_custom_code) ran a caller's Python in a hand-made sandbox that can be escaped, giving code execution on the proxy; CISA added it to its catalog of exploited flaws on 18 Nov 2026. The advisory's version data names 1.83.10 as the first fixed release, while its text says the fix is in 1.83.11 (which replaced the sandbox with RestrictedPython); Wardlatch takes the later one, so 1.83.10 is EXPOSED. GHSA-7488-6r32-c95q (CVE-2026-59822, high): before 1.84.0, a fallback in the MCP authentication let any made-up Bearer token open an authenticated MCP session and reach the proxy's MCP tools; CISA added it on 2 Sep 2026. GHSA-v4p8-mg3p-g94g (CVE-2026-42271, high): from 1.74.2 to before 1.83.7, an authenticated user could run commands through the MCP stdio test endpoints; 1.83.7 requires the PROXY_ADMIN role for them; CISA added it on 8 Jun 2026. 1.84.0 or later carries all three fixes. Wardlatch reads the version from each Python environment's install record (litellm-<version>.dist-info); it runs no Python and does not contact a proxy. litellm-2026-10 (the tampered 1.107.0 release) is a different incident.",
+  "advisory": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p",
+  "sources": [
+    "https://github.com/advisories/GHSA-wxxx-gvqv-xp7p",
+    "https://github.com/advisories/GHSA-7488-6r32-c95q",
+    "https://github.com/advisories/GHSA-v4p8-mg3p-g94g",
+    "https://www.cve.org/CVERecord?id=CVE-2026-40217",
+    "https://www.cve.org/CVERecord?id=CVE-2026-59822",
+    "https://www.cve.org/CVERecord?id=CVE-2026-42271",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  ],
+  "sitePackages": {
+    "distVersions": [
+      {
+        "name": "litellm",
+        "product": "LiteLLM",
+        "cve": "CVE-2026-40217",
+        "ranges": [{ "introduced": "1.81.8", "fixed": "1.83.11" }],
+        "source": "LiteLLM's advisory GHSA-wxxx-gvqv-xp7p (CVE-2026-40217, a guardrail sandbox escape to code execution, which CISA lists as exploited, added 18 Nov 2026; the advisory's text says fixed in 1.83.11, its version data 1.83.10)"
+      },
+      {
+        "name": "litellm",
+        "product": "LiteLLM",
+        "cve": "CVE-2026-59822",
+        "ranges": [{ "introduced": "0.0.0", "fixed": "1.84.0" }],
+        "source": "LiteLLM's advisory GHSA-7488-6r32-c95q (CVE-2026-59822, any Bearer token opened an MCP session, which CISA lists as exploited, added 2 Sep 2026)"
+      },
+      {
+        "name": "litellm",
+        "product": "LiteLLM",
+        "cve": "CVE-2026-42271",
+        "ranges": [{ "introduced": "1.74.2", "fixed": "1.83.7" }],
+        "source": "LiteLLM's advisory GHSA-v4p8-mg3p-g94g (CVE-2026-42271, command execution through the MCP stdio test endpoints by an authenticated user, which CISA lists as exploited, added 8 Jun 2026)"
+      }
+    ],
+    "fix": "Update LiteLLM to 1.84.0 or later in that environment (python -m pip install -U 'litellm>=1.84.0', or uv lock --upgrade-package litellm) and restart the proxy; for the Docker image, pull a tag at 1.84.0 or later. Until then, block the proxy's /mcp routes and /guardrails/test_custom_code from untrusted networks. The exploited flaws ran code on, or reached tools through, the proxy: rotate the model provider keys and the proxy's master key it held, and read its logs for calls to those routes."
+  },
+  "safeText": "no LiteLLM below 1.84.0 found in the Python environments searched",
+  "notCovered": "LiteLLM running from a Docker image (its version is in the image, not in a site-packages folder Wardlatch reads), copies inside wheels and caches that are not installed, and folders Wardlatch does not search (pass --paths for them). Whether the proxy was reachable, or was attacked, is not something a version can tell."
+}

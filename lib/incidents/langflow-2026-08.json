@@ -1,0 +1,88 @@
+{
+  "id": "langflow-2026-08",
+  "type": "installs",
+  "title": "Langflow before 1.10.1: three exploited flaws, two that run an attacker's code on the server and one that runs another user's flows (CVE-2026-9198, CVE-2026-0770, CVE-2026-55255)",
+  "date": "2026-08-04",
+  "fixPublished": {
+    "date": "2026-07-17",
+    "source": "IBM's CVE record of CVE-2026-9198 (published 17 Jul 2026), fixed in 1.10.1, the latest of the three fixes"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-0770",
+      "vendorProject": "Langflow",
+      "product": "Langflow",
+      "dateAdded": "2026-07-21",
+      "dueDate": "2026-07-24"
+    },
+    {
+      "cve": "CVE-2026-55255",
+      "vendorProject": "Langflow",
+      "product": "Langflow",
+      "dateAdded": "2026-07-07",
+      "dueDate": "2026-07-10"
+    },
+    {
+      "cve": "CVE-2026-9198",
+      "vendorProject": "IBM",
+      "product": "Langflow",
+      "dateAdded": "2026-08-04",
+      "dueDate": "2026-08-07"
+    }
+  ],
+  "summary": "CISA lists three Langflow flaws as exploited. CVE-2026-9198 (IBM's record, critical): in 1.0.0 through 1.10.0 an unauthenticated caller can get a superuser token from /api/v1/auto_login and run code through /api/v1/validate/code; fixed in 1.10.1. CVE-2026-55255 (Langflow's advisory GHSA-qrpv-q767-xqq2, CWE-639): before 1.9.1, the /api/v1/responses endpoint ran a flow given by its ID without checking that the signed-in caller owns it, so any user could run another user's flows (and whatever keys they hold); fixed in 1.9.1. CVE-2026-0770 (ZDI's record): code execution through the exec_globals parameter of the validate endpoint, through 1.7.3; the record names no fixed release, so a version after 1.7.3 is judged by the other two. 1.10.1 or later carries every fix named. Wardlatch reads the version from each Python environment's install record (langflow-<version>.dist-info); it runs no Python and does not contact a server.",
+  "advisory": "https://github.com/advisories/GHSA-5wm9-vgmg-cjv6",
+  "sources": [
+    "https://github.com/advisories/GHSA-5wm9-vgmg-cjv6",
+    "https://www.cve.org/CVERecord?id=CVE-2026-9198",
+    "https://github.com/langflow-ai/langflow/security/advisories/GHSA-qrpv-q767-xqq2",
+    "https://www.cve.org/CVERecord?id=CVE-2026-55255",
+    "https://github.com/advisories/GHSA-g22f-v6f7-2hrh",
+    "https://www.cve.org/CVERecord?id=CVE-2026-0770",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  ],
+  "sitePackages": {
+    "distVersions": [
+      {
+        "name": "langflow",
+        "product": "Langflow",
+        "cve": "CVE-2026-9198",
+        "ranges": [
+          {
+            "introduced": "1.0.0",
+            "fixed": "1.10.1"
+          }
+        ],
+        "source": "IBM's CVE record and GHSA-5wm9-vgmg-cjv6 (CVE-2026-9198, an unauthenticated caller chains /api/v1/auto_login, which hands out superuser tokens, with /api/v1/validate/code, which runs code, which CISA lists as exploited, added 4 Aug 2026)"
+      },
+      {
+        "name": "langflow",
+        "product": "Langflow",
+        "cve": "CVE-2026-55255",
+        "ranges": [
+          {
+            "introduced": "0.0.0",
+            "fixed": "1.9.1"
+          }
+        ],
+        "source": "Langflow's advisory GHSA-qrpv-q767-xqq2 (CVE-2026-55255, a signed-in user can run another user's flow by its ID through /api/v1/responses, which CISA lists as exploited, added 7 Jul 2026)"
+      },
+      {
+        "name": "langflow",
+        "product": "Langflow",
+        "cve": "CVE-2026-0770",
+        "ranges": [
+          {
+            "introduced": "0.0.0",
+            "lastAffected": "1.7.3",
+            "fixed": "a release after 1.7.3 (the record names none; 1.10.1 or later carries the other two fixes)"
+          }
+        ],
+        "source": "ZDI's CVE record and GHSA-g22f-v6f7-2hrh, which name 1.7.3 as the last affected release and no fixed one (CVE-2026-0770, code execution through the exec_globals parameter of the validate endpoint, which CISA lists as exploited, added 21 Jul 2026)"
+      }
+    ],
+    "fix": "Update Langflow to 1.10.1 or later in that environment (python -m pip install -U 'langflow>=1.10.1', or uv lock --upgrade-package langflow) and restart it; for the Docker image, pull a tag at 1.10.1 or later. Until then, keep Langflow off any network you do not trust and set LANGFLOW_AUTO_LOGIN=false. Two of these flaws ran code on the server and one ran other users' flows: rotate the API keys and credentials its flows held, and read its logs for calls to /api/v1/validate/code and /api/v1/auto_login."
+  },
+  "safeText": "no Langflow in an affected range found in the Python environments searched",
+  "notCovered": "Langflow run from a Docker image or Langflow Desktop (the version is not in a site-packages folder Wardlatch reads), the langflow-base package alone (the advisories name langflow), copies inside wheels and caches that are not installed, and folders Wardlatch does not search (pass --paths for them). Whether a server was reachable or attacked is not something a version can tell."
+}

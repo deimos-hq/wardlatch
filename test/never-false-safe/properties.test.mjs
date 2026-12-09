@@ -446,7 +446,7 @@ test('Pm mutation proof: each invariant above fails on a planted mutation of lib
   // c1's mutant returns SAFE itself after 1 Jan 2027 (release/0.1.19-candidate: the old one only skipped the REVIEW and
   // fell through to the at-the-latest SAFE, which fix/no-stale-safe's stale-list rule now turns REVIEW on any clock
   // that far on, so it no longer proved c1)
-  await red('c1: a REVIEW that turns SAFE after 1 Jan 2027', c1, plant('macos.mjs', 'if (compare(v, line.latest) < 0) return { ...base, status: \'REVIEW\'', 'if (compare(v, line.latest) < 0 && Date.now() > Date.UTC(2027, 0, 1)) return { ...base, status: \'SAFE\', reason: \'mutant\' }; if (compare(v, line.latest) < 0) return { ...base, status: \'REVIEW\''));
+  await red('c1: a REVIEW that turns SAFE after 1 Jan 2027', c1, plant('macos.mjs', 'if (compare(v, line.latest) < 0) {', 'if (compare(v, line.latest) < 0 && Date.now() > Date.UTC(2027, 0, 1)) return { ...base, status: \'SAFE\', reason: \'mutant\' }; if (compare(v, line.latest) < 0) {'));
   // c2, c3 (were KNOWN-FAILING until fix/no-stale-safe-2026-11-16 landed): the stale-list rule taken out, and "today"
   // taken from the clock alone
   await red('c2: no stale-list rule (staleList always null)', c2, plant('clock.mjs', 'export function staleList(listedOn, today, { what, check, maxDays = STALE_AFTER_DAYS }) {', 'export function staleList(listedOn, today, { what, check, maxDays = STALE_AFTER_DAYS }) {\n  return null;'));

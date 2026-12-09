@@ -1,5 +1,5 @@
 {
- "read": "2026-12-09T06:02:16Z",
+ "read": "2026-12-09T06:28:38Z",
  "since": "2026-06-09",
  "sources": [
   {
@@ -232,7 +232,7 @@
    "url": "https://osv-vulnerabilities.storage.googleapis.com/Ubuntu/all.zip",
    "entries": 79819,
    "records": 79819,
-   "inScope": 2047,
+   "inScope": 2051,
    "recordsSha256": "8368251213e899970b6468f121c3506a8aaa2ac5721b92c8b541d209d823be8e"
   }
  ],
@@ -17009,6 +17009,16 @@
  ],
  "ubuntu": [
   {
+   "cve": "CVE-2022-0995",
+   "priority": "high",
+   "kev": true,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2022-03-25"
+  },
+  {
    "cve": "CVE-2023-7356",
    "priority": "high",
    "kev": false,
@@ -17027,6 +17037,26 @@
     "linux"
    ],
    "published": "2026-06-09"
+  },
+  {
+   "cve": "CVE-2025-39682",
+   "priority": "medium",
+   "kev": true,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2025-09-05"
+  },
+  {
+   "cve": "CVE-2025-39964",
+   "priority": "high",
+   "kev": true,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2025-10-13"
   },
   {
    "cve": "CVE-2026-100004",
@@ -20637,6 +20667,16 @@
     "openssl"
    ],
    "published": "2026-06-09"
+  },
+  {
+   "cve": "CVE-2026-46300",
+   "priority": "high",
+   "kev": true,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-05-23"
   },
   {
    "cve": "CVE-2026-46316",

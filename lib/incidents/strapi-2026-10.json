@@ -1,0 +1,43 @@
+{
+  "id": "strapi-2026-10",
+  "type": "lockfiles",
+  "title": "Strapi before 4.8.0: an unauthenticated caller can read administrators' private fields, and take over the admin account (CVE-2023-22894)",
+  "date": "2026-10-08",
+  "fixPublished": {
+    "date": "2023-04-19",
+    "source": "Strapi's advisory GHSA-jjqf-j4w7-92w8, published 19 Apr 2023 (fixed in 4.8.0)"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2023-22894",
+      "vendorProject": "Strapi",
+      "product": "Strapi",
+      "dateAdded": "2026-10-08",
+      "dueDate": "2026-10-11"
+    }
+  ],
+  "summary": "Strapi's advisory GHSA-jjqf-j4w7-92w8 (CVE-2023-22894, high, CWE-312): through 4.7.1, an unauthenticated caller could filter users by columns holding sensitive information and work out their values from how the API's answers changed, and so take over a Strapi Super Administrator account. GitHub's database gives @strapi/strapi from 3.2.1 to before 4.8.0, fixed in 4.8.0. The flaw is from 2023; CISA added it to its catalog of exploited flaws on 8 Oct 2026. Wardlatch reads the version a project's lockfile pins; it does not contact a Strapi server.",
+  "advisory": "https://github.com/strapi/strapi/security/advisories/GHSA-jjqf-j4w7-92w8",
+  "sources": [
+    "https://github.com/advisories/GHSA-jjqf-j4w7-92w8",
+    "https://www.cve.org/CVERecord?id=CVE-2023-22894",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-22894"
+  ],
+  "lockfiles": {
+    "packages": [
+      {
+        "name": "@strapi/strapi",
+        "source": "Strapi's advisory GHSA-jjqf-j4w7-92w8, CVE-2023-22894, which CISA lists as exploited",
+        "ranges": [
+          {
+            "introduced": "3.2.1",
+            "fixed": "4.8.0"
+          }
+        ],
+        "fix": "Update @strapi/strapi (and the other @strapi/ packages with it) to 4.8.0 or later, install, rebuild and redeploy: the lockfile says what an install fetches, not what a server runs. Then reset administrator passwords and API tokens, since the flaw leaked what takes them over."
+      }
+    ]
+  },
+  "safeText": "no lockfile pins @strapi/strapi from 3.2.1 to before 4.8.0",
+  "notCovered": "What is installed in node_modules or running on a server (a lockfile says what an install would fetch); a project with no lockfile; Strapi 3 projects that depend on the unscoped `strapi` package, which the advisory does not name (Strapi 3 is past its end of life: move to a current release); Bun's lockfiles, which are named and not read."
+}

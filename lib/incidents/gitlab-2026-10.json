@@ -3,8 +3,11 @@
   "type": "installs",
   "title": "GitLab: unauthenticated code execution (CVE-2026-110264)",
   "date": "2026-10-21",
-  "fixPublished": {"date":"2026-10-21","source":"GitLab's patch release of 21 Oct 2026 (19.5.1)"},
-  "summary": "GitLab released critical patches on 21 October 2026 for CVE-2026-110264 (CVSS 10.0): an unauthenticated user could run code on a self-managed GitLab server. Affected: CE and EE from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3 and 19.5 before 19.5.1; 18.10 and older get no patch. GitLab.com is already patched. Wardlatch reads the installed version from GitLab's own version files and never runs GitLab.",
+  "fixPublished": {
+    "date": "2026-10-21",
+    "source": "GitLab's patch release of 21 Oct 2026 (19.5.1)"
+  },
+  "summary": "GitLab released critical patches on 21 October 2026 for CVE-2026-110264 (CVSS 10.0): an unauthenticated user could run code on a self-managed GitLab server. Affected: CE and EE from 7.0 before 18.11.13, 19.0 before 19.0.10, 19.1 before 19.1.9, 19.2 before 19.2.9, 19.3 before 19.3.6, 19.4 before 19.4.3 and 19.5 before 19.5.1; 18.10 and older get no patch. GitLab.com is already patched. Wardlatch reads the installed version from GitLab's own version files and never runs GitLab. The versions this check requires are also later, on every release line, than GitLab's fixes for two earlier flaws CISA lists as exploited: CVE-2026-85706 (an unauthenticated user could read any file on the server through the repository commits API; from 18.7, fixed in 18.11.12, 19.0.9, 19.1.8, 19.2.6 and 19.3.2; CISA added it 11 Sep 2026) and CVE-2026-97229 (an unauthenticated user could run code on the server through a crafted regular expression in a CI/CD configuration; from 19.2, fixed in 19.2.8, 19.3.5 and 19.4.2; added 29 Oct 2026), as their CVE records, which GitLab publishes, give them. A GitLab this check finds below its required version may lack those too.",
   "advisory": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/",
   "versionFiles": {
     "product": "GitLab",
@@ -42,5 +45,21 @@
     "lookedIn": "GitLab's version files under /opt/gitlab and /home/git/gitlab"
   },
   "reviewFix": "Check that the Ruby your self-compiled GitLab runs on includes GitLab's Onigmo patch (see GitLab's patch release notes).",
-  "safeText": "no self-managed GitLab install found on this machine (GitLab in Docker or Kubernetes isn't checked yet)"
+  "safeText": "no self-managed GitLab install found on this machine (GitLab in Docker or Kubernetes isn't checked yet)",
+  "kev": [
+    {
+      "cve": "CVE-2026-85706",
+      "vendorProject": "GitLab",
+      "product": "Community Edition and Enterprise Edition",
+      "dateAdded": "2026-09-11",
+      "dueDate": "2026-09-14"
+    },
+    {
+      "cve": "CVE-2026-97229",
+      "vendorProject": "GitLab",
+      "product": "Community Edition and Enterprise Edition",
+      "dateAdded": "2026-10-29",
+      "dueDate": "2026-11-01"
+    }
+  ]
 }

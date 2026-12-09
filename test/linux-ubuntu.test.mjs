@@ -172,6 +172,10 @@ test('scope: a kernel or desktop record, high or critical or in CISA\'s catalog,
   assert.equal(scopeOf(rec({ affected: [{ package: { name: 'openssl' } }] }), opts).kernel, false);
   assert.equal(scopeOf(rec({ published: '2026-01-01T00:00:00Z' }), opts), null, 'before the window');
   assert.equal(scopeOf(rec({ id: 'USN-7000-1' }), opts), null, 'a notice lists many CVEs and is not one item');
+  // phase 2: CISA added it in the window, Ubuntu's record is older (CVE-2022-0995): in scope; control: not added in the window
+  const old = rec({ upstream: ['CVE-2026-2000'], published: '2022-03-01T00:00:00Z' });
+  assert.equal(scopeOf(old, { ...opts, kevWindow: new Set(['CVE-2026-2000']) }).cve, 'CVE-2026-2000');
+  assert.equal(scopeOf(old, opts), null);
 });
 
 test('the coverage check: osv-ubuntu must be read whole, and its items are named by the incidents', () => {

@@ -1,0 +1,86 @@
+{
+  "id": "tomcat-2026-08",
+  "type": "installs",
+  "title": "Apache Tomcat 11.0.20, 10.1.53 and 9.0.116: the cluster EncryptInterceptor could be bypassed (CVE-2026-34486)",
+  "date": "2026-08-04",
+  "fixPublished": {
+    "date": "2026-04-09",
+    "source": "Apache Tomcat's advisory, as GHSA-69r9-qgr7-g2wj gives it (published 9 Apr 2026; fixed in 11.0.21, 10.1.54 and 9.0.117)"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-34486",
+      "vendorProject": "Apache",
+      "product": "Tomcat",
+      "dateAdded": "2026-08-04",
+      "dueDate": "2026-08-07"
+    }
+  ],
+  "summary": "Apache Tomcat's advisory (GHSA-69r9-qgr7-g2wj, CVE-2026-34486, high, CWE-311): the fix for CVE-2026-29146 let the EncryptInterceptor, which encrypts messages between the members of a Tomcat cluster, be bypassed, so cluster traffic could travel unencrypted. It affects exactly three releases, 11.0.20, 10.1.53 and 9.0.116, and no other; 11.0.21, 10.1.54 and 9.0.117 fix it. CISA added it to its catalog of exploited flaws on 4 Aug 2026. Wardlatch reads the version from the folder Homebrew installed Tomcat into (tomcat, tomcat@10, tomcat@9); it runs nothing. Only those three releases are EXPOSED: an older Tomcat is outside this flaw, though it may have others.",
+  "advisory": "https://github.com/advisories/GHSA-69r9-qgr7-g2wj",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-34486",
+    "https://tomcat.apache.org/security.html",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-34486"
+  ],
+  "versionFiles": {
+    "product": "Apache Tomcat",
+    "badVersions": [
+      "11.0.20",
+      "10.1.53",
+      "9.0.116"
+    ],
+    "badFix": "fixed in 11.0.21, 10.1.54 and 9.0.117",
+    "files": [
+      {
+        "path": "/opt/homebrew/opt/tomcat",
+        "versionFromRealPath": "/Cellar/tomcat/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat)"
+      },
+      {
+        "path": "/opt/homebrew/opt/tomcat@10",
+        "versionFromRealPath": "/Cellar/tomcat@10/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat@10)"
+      },
+      {
+        "path": "/opt/homebrew/opt/tomcat@9",
+        "versionFromRealPath": "/Cellar/tomcat@9/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat@9)"
+      },
+      {
+        "path": "/usr/local/opt/tomcat",
+        "versionFromRealPath": "/Cellar/tomcat/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat)"
+      },
+      {
+        "path": "/usr/local/opt/tomcat@10",
+        "versionFromRealPath": "/Cellar/tomcat@10/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat@10)"
+      },
+      {
+        "path": "/usr/local/opt/tomcat@9",
+        "versionFromRealPath": "/Cellar/tomcat@9/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat@9)"
+      },
+      {
+        "path": "/home/linuxbrew/.linuxbrew/opt/tomcat",
+        "versionFromRealPath": "/Cellar/tomcat/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat)"
+      },
+      {
+        "path": "/home/linuxbrew/.linuxbrew/opt/tomcat@10",
+        "versionFromRealPath": "/Cellar/tomcat@10/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat@10)"
+      },
+      {
+        "path": "/home/linuxbrew/.linuxbrew/opt/tomcat@9",
+        "versionFromRealPath": "/Cellar/tomcat@9/(\\d+\\.\\d+\\.\\d+)(?:_\\d+)?$",
+        "label": "Homebrew (tomcat@9)"
+      }
+    ],
+    "fix": "Update Tomcat (brew upgrade tomcat, or tomcat@10 / tomcat@9) to 11.0.21, 10.1.54 or 9.0.117 or later and restart it. If it runs as a cluster, assume its traffic between members was readable while it ran the affected release.",
+    "lookedIn": "Homebrew's opt/tomcat, opt/tomcat@10 and opt/tomcat@9 links (under /opt/homebrew, /usr/local and Linuxbrew)"
+  },
+  "safeText": "no Homebrew Tomcat at 11.0.20, 10.1.53 or 9.0.116 found",
+  "notCovered": "Tomcat installed other ways (an archive unpacked by hand, a Linux distribution's package, which keeps its own version numbers, a container image, or an application that embeds it), and whether a Tomcat runs as a cluster at all: the flaw is in cluster encryption only."
+}
