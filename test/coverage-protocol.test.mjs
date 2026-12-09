@@ -31,7 +31,7 @@ test('C1 the committed snapshot, incidents and declined list pass: a complete re
   assert.deepEqual(r.expired.map((e) => e.key), [], `declines past their review date: run the triage (docs/COVERAGE-PROTOCOL.md)`);
   assert.deepEqual(r.badDeclines, []);
   assert.equal(r.ok, true);
-  assert.match(report(r), /NO GAPS, from a complete read of: apple-macos, cisa-kev, cert-vu, osv-ubuntu, osv-malicious$/);
+  assert.match(report(r), /NO GAPS, from a complete read of: apple-macos, cisa-kev, cert-vu, osv-ubuntu, osv-malicious, osv-ghsa$/);
   // the read is named: every source with its own counts
   assert.deepEqual(r.sources.map((s) => s.id), SOURCES);
   assert.ok(r.inScope > 100 && r.total > r.inScope, `${r.inScope} of ${r.total}`);

@@ -6,6 +6,7 @@
 // is in scope (class `malicious`), named by the generated incident malicious-packages or declined.
 import { createHash } from 'node:crypto';
 import { eachEntry } from './zip.mjs';
+import { ghsaOf } from './ghsa.mjs';
 
 export const ECOSYSTEMS = ['npm', 'PyPI'];
 export const urlOf = (eco) => `https://osv-vulnerabilities.storage.googleapis.com/${eco}/all.zip`;
@@ -38,18 +39,23 @@ export function maliciousOf(r, { since }) {
   return { id: r.id, ecosystem: eco, packages, published };
 }
 
-/** Read one archive whole → { entries, records, sha256, items }; throws on an entry that is not a JSON record. */
-export function readArchive(zipFile, eco, since) {
+/** Read one archive whole → { entries, records, sha256, items, ghsa }; throws on an entry that is not a JSON record.
+ *  `kev` (CISA's CVE numbers, a Set): also keep the archive's GitHub advisories in scope (scripts/coverage/ghsa.mjs). */
+export function readArchive(zipFile, eco, since, { kev } = {}) {
   const hash = createHash('sha256');
-  const items = [];
+  const items = [], ghsa = [];
   let records = 0;
   const entries = eachEntry(zipFile, (name, data) => {
     if (!name.endsWith('.json')) throw new Error(`${urlOf(eco)}: an entry that is not a record (${name}): not read`);
     hash.update(data);
     records++;
-    const m = maliciousOf(JSON.parse(data.toString('utf8')), { since });
+    const r = JSON.parse(data.toString('utf8'));
+    const m = maliciousOf(r, { since });
     if (m) items.push(m);
+    const g = kev ? ghsaOf(r, { since, kev, ecosystem: eco }) : null;
+    if (g) ghsa.push(g);
   });
-  items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
-  return { entries, records, sha256: hash.digest('hex'), items };
+  const byId = (a, b) => a.id.localeCompare(b.id, undefined, { numeric: true });
+  items.sort(byId); ghsa.sort(byId);
+  return { entries, records, sha256: hash.digest('hex'), items, ghsa };
 }

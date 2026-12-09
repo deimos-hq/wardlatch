@@ -256,6 +256,29 @@
      "recordsSha256": "13a0a470c3537c3f129876fc57423ea3d76b3ab7baa4be19484a1f940a476268"
     }
    ]
+  },
+  {
+   "id": "osv-ghsa",
+   "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip + https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
+   "scope": "GitHub advisories rated critical, or with a CVE in CISA's catalog",
+   "archives": [
+    {
+     "ecosystem": "npm",
+     "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip",
+     "entries": 234257,
+     "records": 234257,
+     "inScope": 173,
+     "recordsSha256": "46c763741f05ead3162489a4c0fd9e17bdf31b2f652bcb5849174d132436c1e4"
+    },
+    {
+     "ecosystem": "PyPI",
+     "url": "https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
+     "entries": 27235,
+     "records": 27235,
+     "inScope": 131,
+     "recordsSha256": "13a0a470c3537c3f129876fc57423ea3d76b3ab7baa4be19484a1f940a476268"
+    }
+   ]
   }
  ],
  "apple": [
@@ -198924,6 +198947,7723 @@
     }
    ],
    "published": "2026-12-08"
+  }
+ ],
+ "ghsa": [
+  {
+   "id": "GHSA-2f48-3555-fpx6",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-110644"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nodejs-whisper",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.4.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-14",
+   "summary": "nodejs-whisper allows OS command injection through crafted audio file paths"
+  },
+  {
+   "id": "GHSA-2h9g-j24r-h63g",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71869"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: Import-time RCE via array-items default -> zod module-level template literal"
+  },
+  {
+   "id": "GHSA-2h44-8472-frjj",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-61559"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@zereight/mcp-gitlab",
+     "ranges": [
+      {
+       "introduced": "0.0.1",
+       "fixed": "2.1.27"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-15",
+   "summary": "@zereight/mcp-gitlab Vulnerable to Server-Side Request Forgery"
+  },
+  {
+   "id": "GHSA-2jqp-f4gr-44fr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-30120"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "remotion",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.0.410"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-15",
+   "summary": "Remotion: remote code execution (RCE) vulnerability"
+  },
+  {
+   "id": "GHSA-2r3w-c2vx-fv5g",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-133469"
+   ],
+   "severity": "CRITICAL",
+   "kev": true,
+   "packages": [
+    {
+     "name": "xo-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "5.7.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-23",
+   "summary": "Xen Orchestra: Empty-object login token"
+  },
+  {
+   "id": "GHSA-2w86-xfrc-g85r",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71867"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: RCE via schema property name -> computed-property-key injection in the MSW mock generator"
+  },
+  {
+   "id": "GHSA-2xp9-vwfh-vxw4",
+   "ecosystem": "npm",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "10.0.0",
+       "fixed": "15.5.24"
+      }
+     ]
+    },
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "16.0.0",
+       "fixed": "16.3.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files are used"
+  },
+  {
+   "id": "GHSA-3vgf-8m4q-q4qr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92953"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.0",
+       "fixed": "3.11.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2: Default VM can mutate host TypedArray and ArrayBuffer intrinsics after the host-prototype pollution fix"
+  },
+  {
+   "id": "GHSA-4h5r-5jm8-jxjm",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-0755"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "gemini-mcp-tool",
+     "ranges": [
+      {
+       "introduced": "1.1.2",
+       "fixed": "1.1.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "gemini-mcp-tool vulnerable to OS command injection and @file exfiltration via prompt quoting (CVE-2026-0755)"
+  },
+  {
+   "id": "GHSA-4j8x-x6v7-w9rq",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69264"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: RCE via CSVAgent csvFile data URI base64 segment is interpolated into Python source without validation"
+  },
+  {
+   "id": "GHSA-4xm8-rg9h-jhq2",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-123807"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "signalk-server",
+     "ranges": [
+      {
+       "introduced": "2.0.0",
+       "fixed": "2.34.0"
+      }
+     ]
+    },
+    {
+     "name": "@signalk/resources-provider",
+     "ranges": [
+      {
+       "introduced": "1.0.0",
+       "fixed": "1.5.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-30",
+   "summary": "Signal K resources API path traversal can disclose the JWT signing secret and enable remote code execution"
+  },
+  {
+   "id": "GHSA-5gmw-xhrv-c9v3",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-104848"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tinypool",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution"
+  },
+  {
+   "id": "GHSA-5h3f-q97h-ccvc",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-100721"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.12.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2: NodeVM custom resolution bypasses external path boundaries"
+  },
+  {
+   "id": "GHSA-5rr4-8452-hf4v",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-53513"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@better-auth/sso",
+     "ranges": [
+      {
+       "introduced": "0.1.0",
+       "fixed": "1.6.11"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-07",
+   "summary": "@better-auth/sso provider registration has server-side request forgery via unvalidated OIDC endpoints"
+  },
+  {
+   "id": "GHSA-5xvg-pmgg-3mxr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-70477"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: CSV Agent Prompt Injection Remote Code Execution Vulnerability"
+  },
+  {
+   "id": "GHSA-6h5j-32cf-4253",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-53609"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apostrophe",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.31.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-31",
+   "summary": "Apostrophe has Server-Side Prototype Pollution in apos.util.set via patch operators that leads to process-wide authorization bypass"
+  },
+  {
+   "id": "GHSA-6j36-r6pr-59x4",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-63472"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@vendure/core",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.7.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-17",
+   "summary": "Vendure affected by external-authentication account takeover: external login linked to a pre-existing account by email without verification"
+  },
+  {
+   "id": "GHSA-6mr6-jvcr-2f25",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71866"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-02",
+   "summary": "Orval: Import-time RCE via schema property name -> computed-property-key injection in the zod client"
+  },
+  {
+   "id": "GHSA-6rf4-v2fh-m6p4",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59167"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "suneditor",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.47.11"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-24",
+   "summary": "SunEditor: Critical XSS vulnerability - sanitizer bypass"
+  },
+  {
+   "id": "GHSA-6v2g-fpxh-pmmh",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-75856"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "deepseek-tui",
+     "ranges": [
+      {
+       "introduced": "0.8.5",
+       "fixed": "0.8.41"
+      }
+     ]
+    },
+    {
+     "name": "codewhale",
+     "ranges": [
+      {
+       "introduced": "0.8.41",
+       "fixed": "0.8.64"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-04",
+   "summary": "CodeWhale: SSRF‌ bypass - TOCTOU on DNS failure for DNS pinning"
+  },
+  {
+   "id": "GHSA-6w8r-xxw2-g3hx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92938"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.3",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2 allows a sandboxed plugin to execute native code through `node:sqlite`"
+  },
+  {
+   "id": "GHSA-6wcc-39rp-hh9p",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54658"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@hypequery/clickhouse",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.5.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-28",
+   "summary": "@hypequery/clickhouse has SQL Injection in parameter escaping that allows arbitrary SQL execution"
+  },
+  {
+   "id": "GHSA-6wfj-92cw-88vg",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-110634"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "git-diff",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.0.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-14",
+   "summary": "git-diff: OS command injection vulnerability via crafted strings to the gitDiff API"
+  },
+  {
+   "id": "GHSA-6xp4-cf37-ppjh",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48150"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@budibase/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.39.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-12",
+   "summary": "Budibase: Workspace-scoped builder escalates to global admin via /api/public/v1/roles/assign"
+  },
+  {
+   "id": "GHSA-7gfh-x38p-prh3",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73649"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "velocityjs",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": "Velocity.js: Remote Code Execution via property-read to Function constructor (bypass of GHSA-j658-c2gf-x6pq fix)"
+  },
+  {
+   "id": "GHSA-7rqj-j65f-68wh",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73420"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@auth/core",
+     "ranges": [
+      {
+       "introduced": "0.1.0",
+       "fixed": "0.41.3"
+      }
+     ]
+    },
+    {
+     "name": "next-auth",
+     "ranges": [
+      {
+       "introduced": "4.10.3",
+       "fixed": "4.24.15"
+      }
+     ]
+    },
+    {
+     "name": "next-auth",
+     "ranges": [
+      {
+       "introduced": "5.0.0-beta.1",
+       "fixed": "5.0.0-beta.32"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-23",
+   "summary": "Auth.js: Email normalizer validates the address before Unicode normalization, allowing a homoglyph @ bypass"
+  },
+  {
+   "id": "GHSA-7w38-ggh5-v542",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-44266"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@enspirit/elo",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-03",
+   "summary": "Elo Ruby backend has Remote Code Execution via unescaped `#{...}` interpolation in emitted string literals and subtype-constraint labels"
+  },
+  {
+   "id": "GHSA-8fpg-xm3f-6cx3",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73421"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "next-auth",
+     "ranges": [
+      {
+       "introduced": "5.0.0-beta.0",
+       "fixed": "5.0.0-beta.32"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-23",
+   "summary": "Auth.js: Configuration errors can cause existence-based auth checks to fail open (auth object populated with an error)"
+  },
+  {
+   "id": "GHSA-8gq3-vp5j-2grp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-77413"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "jsonata",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.8.8"
+      }
+     ]
+    },
+    {
+     "name": "jsonata",
+     "ranges": [
+      {
+       "introduced": "2.0.0",
+       "fixed": "2.2.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-21",
+   "summary": "JSONata: Arbitrary Code Execution via crafted JSONata expressions"
+  },
+  {
+   "id": "GHSA-8hr7-r645-pc6w",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92935"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.4",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE"
+  },
+  {
+   "id": "GHSA-8j6p-r8jg-mxqh",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71871"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: Import-time RCE via header-parameter default -> zod module-level template literal"
+  },
+  {
+   "id": "GHSA-8m2g-8cgm-3vcp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-82533"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@deepseek-ai/dsh-client-connection",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.1.2-alpha.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "DeepSeek Harness contains an authentication bypass vulnerability in local HTTP control-plane API"
+  },
+  {
+   "id": "GHSA-8m85-wqg7-c529",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-27690"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@sap/approuter",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "20.10.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-14",
+   "summary": "SAP Approuter Vulnerable to HTTP Request Smuggling"
+  },
+  {
+   "id": "GHSA-8qv3-p479-cj62",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54350"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@budibase/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.39.12"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-23",
+   "summary": "Budibase has nonymous NoSQL operator injection via published-app query templates"
+  },
+  {
+   "id": "GHSA-8r5x-fm3f-whwj",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-106446"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "handlebars",
+     "ranges": [
+      {
+       "introduced": "4.0.0",
+       "fixed": "4.7.10"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-08",
+   "summary": "Handlebars: JavaScript Injection via AST Type Confusion in compile (bypass of CVE-2026-33937)"
+  },
+  {
+   "id": "GHSA-8vv3-6qpc-gpw6",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-107846"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "bitcoinjs-lib",
+     "ranges": [
+      {
+       "introduced": "2.3.0",
+       "fixed": "5.2.1"
+      }
+     ]
+    },
+    {
+     "name": "bitcoinjs-lib",
+     "ranges": [
+      {
+       "introduced": "6.0.0",
+       "fixed": "6.1.8"
+      }
+     ]
+    },
+    {
+     "name": "bitcoinjs-lib",
+     "ranges": [
+      {
+       "introduced": "7.0.0-rc.0",
+       "fixed": "7.0.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-10",
+   "summary": "bitcoinjs-lib: Undetected merkle node duplication in block root computation validates a forged transaction list"
+  },
+  {
+   "id": "GHSA-9gvv-qjj3-2p6g",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-119978",
+    "CVE-2026-73483"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Flowise NodeVM sandbox escape via puppeteer allowlist - authenticated RCE and arbitrary file read via Chromium"
+  },
+  {
+   "id": "GHSA-9hc2-hjx8-q6pv",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-14722"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tidgi",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "0.13.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-14",
+   "summary": "TidGi Desktop Remote Code Execution via Malicious TiddlyWiki Repository Import — Tiddler Startup Module Auto-Execution"
+  },
+  {
+   "id": "GHSA-9m6g-wc8r-q59c",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48170"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "scim-patch",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.9.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-22",
+   "summary": "scimPatch vulnerable to prototype pollution via unfiltered keys in patch"
+  },
+  {
+   "id": "GHSA-9v98-6g37-x9g6",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-49252"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@deepstream/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "10.0.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-26",
+   "summary": "deepstream is vulnerable to prototype pollution"
+  },
+  {
+   "id": "GHSA-23hp-3jrh-7fpw",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59873"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tar",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "7.5.19"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-20",
+   "summary": "node-tar: Decompression/parse DoS via unlimited input"
+  },
+  {
+   "id": "GHSA-26w7-cxv4-gfx2",
+   "ecosystem": "npm",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "astro",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "7.2.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "Astro: Remote code execution through AVIF image optimization"
+  },
+  {
+   "id": "GHSA-27g9-p43v-cw3v",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92944"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.10.2",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector"
+  },
+  {
+   "id": "GHSA-33r5-xmm8-v6x5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-44267"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@enspirit/elo",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-03",
+   "summary": "Elo JavaScript emitter has sandbox escape to arbitrary Node.js / browser code execution via unfiltered `.constructor` member access"
+  },
+  {
+   "id": "GHSA-46pr-c5wc-xffx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92939"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.3",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2 crypto builtin loads attacker native code through setEngine"
+  },
+  {
+   "id": "GHSA-52fh-8v99-63c2",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-70470"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: Pyodide validator Unicode homoglyph bypass leads to RCE"
+  },
+  {
+   "id": "GHSA-62q6-4hv4-vjrw",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-53943"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ghost",
+     "ranges": [
+      {
+       "introduced": "4.0.0",
+       "fixed": "6.37.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-01",
+   "summary": "Ghost: Cache-poisoning XSS in Ghost frontend via x-ghost-preview header"
+  },
+  {
+   "id": "GHSA-66mm-25pp-rfff",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-77415"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "jsonata",
+     "ranges": [
+      {
+       "introduced": "2.0.0",
+       "fixed": "2.2.1"
+      }
+     ]
+    },
+    {
+     "name": "jsonata",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.8.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-21",
+   "summary": "JSONata vulnerable to Arbitrary Code Execution via crafted JSONata expressions"
+  },
+  {
+   "id": "GHSA-66wr-7vmr-p5jq",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-105863"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "payload",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.90.0"
+      }
+     ]
+    },
+    {
+     "name": "payload",
+     "ranges": [
+      {
+       "introduced": "4.0.0-canary.0",
+       "fixed": "4.0.0-canary.34"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Payload authentication token field handling issue"
+  },
+  {
+   "id": "GHSA-67c8-pqhq-4rmx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-102992"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "piscina",
+     "ranges": [
+      {
+       "introduced": "5.0.0",
+       "fixed": "5.3.2"
+      }
+     ]
+    },
+    {
+     "name": "piscina",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.9.4"
+      }
+     ]
+    },
+    {
+     "name": "piscina",
+     "ranges": [
+      {
+       "introduced": "6.0.0-rc.1",
+       "fixed": "6.0.0-rc.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "piscina: Prototype-pollution gadget in ThreadPool.options allows RCE via execArgv / loadBalancer / env"
+  },
+  {
+   "id": "GHSA-68mc-h6h8-79wj",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-50880"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "youtransfer",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "1.0.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-15",
+   "summary": "YouTransfer has an issue in the sendmail transport integration that allows arbitrary code execution"
+  },
+  {
+   "id": "GHSA-72qq-p3r5-f7wq",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-10032"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@a2ui/web_core",
+     "ranges": [
+      {
+       "introduced": "0.9.0",
+       "fixed": "0.10.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-02",
+   "summary": "@a2ui/web_core: `openUrl` permits `javascript:` URI execution via agent-supplied button actions"
+  },
+  {
+   "id": "GHSA-84c9-qqpq-2pq5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-77366"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "obsidian-tc",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.3.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-23",
+   "summary": "obsidian-tc tokens can access arbitrary configured vaults"
+  },
+  {
+   "id": "GHSA-85c8-ppgw-ccpr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-104849"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tinypool",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options"
+  },
+  {
+   "id": "GHSA-88f2-fpv8-89q2",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-62682"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: RCE via servers[].url -> unescaped request-URL template literal (with getBaseUrlFromSpecification)"
+  },
+  {
+   "id": "GHSA-88hf-g992-jg85",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92955"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2: Sandbox Escape (NodeVM)"
+  },
+  {
+   "id": "GHSA-98xx-8mx4-x7cm",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92941"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.3",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2 NodeVM can replace the host process TLS trust store"
+  },
+  {
+   "id": "GHSA-279x-mwfv-vcqv",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71319"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@nuxt/devtools",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.3.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-05",
+   "summary": "Unauthenticated Nuxt DevTools RPC allows arbitrary command execution on the developer's host"
+  },
+  {
+   "id": "GHSA-325j-mg25-8q58",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-61534"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "yayson",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.3.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-11",
+   "summary": "yayson: Prototype pollution in Store/LegacyStore deserialization"
+  },
+  {
+   "id": "GHSA-647f-g98j-qq25",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92937"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.6",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection"
+  },
+  {
+   "id": "GHSA-653q-5476-x79g",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71865"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: Import-time RCE via query parameter name -> computed-property-key injection in the zod cli"
+  },
+  {
+   "id": "GHSA-673q-mjm6-r5xr",
+   "ecosystem": "npm",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "16.0.0",
+       "fixed": "16.4.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-22",
+   "summary": "Next.js: Unauthenticated Remote Code Execution in `use cache` functions returning typed arrays"
+  },
+  {
+   "id": "GHSA-833v-v58w-294h",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-76807"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@doist/todoist-mcp",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "10.3.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-19",
+   "summary": "Todoist MCP Server: Browser DNS rebinding lets websites write and delete Todoist data through local MCP server"
+  },
+  {
+   "id": "GHSA-955m-rr6m-2f9v",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-76969"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@sap/cds-mtxs",
+     "ranges": [
+      {
+       "introduced": "4.0.1",
+       "fixed": "4.0.3"
+      }
+     ]
+    },
+    {
+     "name": "@sap/cds-mtxs",
+     "ranges": [
+      {
+       "introduced": "3.0.1",
+       "fixed": "3.9.7"
+      }
+     ]
+    },
+    {
+     "name": "@sap/cds-mtxs",
+     "ranges": [
+      {
+       "introduced": "2.0.2",
+       "fixed": "2.7.7"
+      }
+     ]
+    },
+    {
+     "name": "@sap/cds-mtxs",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.18.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "@sap/cds-mtx: Credential disclosure in multitenant applications using SAP Cloud Application Programming Model (CAP)"
+  },
+  {
+   "id": "GHSA-965c-763c-88jm",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-110862",
+    "CVE-2026-114607"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "better-auth",
+     "ranges": [
+      {
+       "introduced": "1.4.0-beta.18",
+       "fixed": "1.7.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-27",
+   "summary": "better-auth: OAuth state can be used as a Magic Link to sign in as another user"
+  },
+  {
+   "id": "GHSA-2464-fhr4-w9xw",
+   "ecosystem": "npm",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "10.0.0",
+       "fixed": "15.5.28"
+      }
+     ]
+    },
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "16.0.0",
+       "fixed": "16.4.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-22",
+   "summary": "Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SVG files are used"
+  },
+  {
+   "id": "GHSA-2933-q333-qg83",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48713"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "i18next-fs-backend",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.6.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-25",
+   "summary": "i18next-fs-backend vulnerable to prototype pollution via crafted missing-key string"
+  },
+  {
+   "id": "GHSA-2943-5xfg-gq5f",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-77414"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "jsonata",
+     "ranges": [
+      {
+       "introduced": "2.0.0",
+       "fixed": "2.2.1"
+      }
+     ]
+    },
+    {
+     "name": "jsonata",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.8.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-21",
+   "summary": "JSONata vulnerable to Arbitrary Code Execution via crafted JSONata expressions"
+  },
+  {
+   "id": "GHSA-3575-w9fc-c2j6",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71868"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: Import-time RCE via enum-typed default -> zod module-level template literal"
+  },
+  {
+   "id": "GHSA-3769-jgqc-cxm7",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69254"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: RCE via NodeVM Sandbox Escape in executeJavaScriptCode() nodeVMOptions Override"
+  },
+  {
+   "id": "GHSA-6437-gxhq-pqv8",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71864"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: Import-time RCE via header parameter name -> computed-property-key injection in the zod client"
+  },
+  {
+   "id": "GHSA-8686-vhfx-7r3j",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92957"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process"
+  },
+  {
+   "id": "GHSA-9752-mhqh-h34f",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-57140"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "1.6.0",
+       "fixed": "1.7.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "npm PraisonAI AgentOS exposes unauthenticated agent listing and invocation"
+  },
+  {
+   "id": "GHSA-c4hm-4h84-2cf3",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59726"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ruflo",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.16.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-24",
+   "summary": "ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments"
+  },
+  {
+   "id": "GHSA-c48m-32m9-vx93",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92951"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package"
+  },
+  {
+   "id": "GHSA-cfcw-xp6x-25gj",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-47698"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-17",
+   "summary": "vm2: Sandbox Breakout Using Dangerous Host Proto Mutators"
+  },
+  {
+   "id": "GHSA-crj3-q72p-ggqm",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-64670"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@waline/client",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.16.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-25",
+   "summary": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews"
+  },
+  {
+   "id": "GHSA-cv3r-c5h8-f4g5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-61560"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@zereight/mcp-gitlab",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.27"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-16",
+   "summary": "@zereight/mcp-gitlab: Unauthenticated arbitrary file read via `upload_markdown` enables PAT exfiltration and full account takeover"
+  },
+  {
+   "id": "GHSA-f2ph-cmg5-wxc8",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-114125"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "storybook",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "fixed": "8.6.19"
+      }
+     ]
+    },
+    {
+     "name": "storybook",
+     "ranges": [
+      {
+       "introduced": "9.0.0",
+       "fixed": "9.1.21"
+      }
+     ]
+    },
+    {
+     "name": "storybook",
+     "ranges": [
+      {
+       "introduced": "10.0.0",
+       "fixed": "10.6.2"
+      }
+     ]
+    },
+    {
+     "name": "storybook",
+     "ranges": [
+      {
+       "introduced": "11.0.0-alpha.0",
+       "fixed": "11.0.0-alpha.6"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/core",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "fixed": "8.6.19"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/core-server",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "fixed": "8.6.19"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/experimental-addon-test",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "fixed": "8.6.19"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/addon-vitest",
+     "ranges": [
+      {
+       "introduced": "9.0.0",
+       "fixed": "9.1.21"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/addon-vitest",
+     "ranges": [
+      {
+       "introduced": "10.0.0",
+       "fixed": "10.6.2"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/addon-vitest",
+     "ranges": [
+      {
+       "introduced": "11.0.0-alpha.0",
+       "fixed": "11.0.0-alpha.6"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/addon-mcp",
+     "ranges": [
+      {
+       "introduced": "10.6.0",
+       "fixed": "10.6.2"
+      }
+     ]
+    },
+    {
+     "name": "@storybook/addon-mcp",
+     "ranges": [
+      {
+       "introduced": "11.0.0-alpha.0",
+       "fixed": "11.0.0-alpha.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-21",
+   "summary": "Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites"
+  },
+  {
+   "id": "GHSA-f7hx-52q9-hcrf",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-105859"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "payload",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.90.0"
+      }
+     ]
+    },
+    {
+     "name": "payload",
+     "ranges": [
+      {
+       "introduced": "4.0.0-canary.0",
+       "fixed": "4.0.0-canary.34"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Payload: Unauthorized update to collection documents"
+  },
+  {
+   "id": "GHSA-f49m-vf83-692w",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48714"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "i18next-http-middleware",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.9.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-25",
+   "summary": "i18next-http-middleware: MissingKeyHandler does not reject keys whose segments contain prototype-polluting names"
+  },
+  {
+   "id": "GHSA-f65r-h4g3-3h9h",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48797"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@mcptoolshop/backpropagate",
+     "ranges": [
+      {
+       "introduced": "1.1.0",
+       "fixed": "1.2.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-26",
+   "summary": "Backpropagate: backprop ui --auth and backprop ui --share do not enforce authentication"
+  },
+  {
+   "id": "GHSA-fcqc-726x-5wfc",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92947"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2: Sandboxed code can read and write host-realm memory via Node's shared Buffer pool"
+  },
+  {
+   "id": "GHSA-fg9p-mrxr-hvq7",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-62681"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: RCE via OpenAPI path -> unescaped request-URL template literal (backtick breakout)"
+  },
+  {
+   "id": "GHSA-fm8p-53ww-hf6w",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-61742"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@bytebase/dbhub",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.22.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-24",
+   "summary": "DBHub HTTP transport DNS rebinding allows unauthenticated browser-origin SQL execution"
+  },
+  {
+   "id": "GHSA-g2v8-7jhw-pp8p",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-106501"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@backstage/plugin-scaffolder-backend",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.3.1"
+      }
+     ]
+    },
+    {
+     "name": "@backstage/plugin-scaffolder-backend",
+     "ranges": [
+      {
+       "introduced": "3.4.0",
+       "fixed": "3.4.1"
+      }
+     ]
+    },
+    {
+     "name": "@backstage/plugin-scaffolder-backend",
+     "ranges": [
+      {
+       "introduced": "4.0.0",
+       "fixed": "4.0.3"
+      }
+     ]
+    },
+    {
+     "name": "@backstage/plugin-scaffolder-backend",
+     "ranges": [
+      {
+       "introduced": "4.0.4",
+       "fixed": "4.1.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Backstage: Sensitive information exposure in Scaffolder"
+  },
+  {
+   "id": "GHSA-g6g7-pvmx-m74p",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59800"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "9router",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.4.44"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-02",
+   "summary": "9router: Missing Authorization and OS Command Injection"
+  },
+  {
+   "id": "GHSA-g6pc-6676-c23j",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-30121"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "remotion",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.0.410"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-15",
+   "summary": "Remotion: arbitrary file write vulnerability"
+  },
+  {
+   "id": "GHSA-g8mr-85jm-7xhm",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-53633"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@vitest/browser",
+     "ranges": [
+      {
+       "introduced": "5.0.0-beta.0",
+       "fixed": "5.0.0-beta.4"
+      }
+     ]
+    },
+    {
+     "name": "@vitest/browser",
+     "ranges": [
+      {
+       "introduced": "4.0.0",
+       "fixed": "4.1.8"
+      }
+     ]
+    },
+    {
+     "name": "@vitest/browser",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.2.5"
+      }
+     ]
+    },
+    {
+     "name": "vite-plus",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.1.24"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-15",
+   "summary": "Vitest Browser: Exposed Browser Mode API Can Proxy CDP and Overwrite Config Files, Leading to RCE"
+  },
+  {
+   "id": "GHSA-g32j-mmxr-gfq5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69251"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise RCE via TypeORM DataSource"
+  },
+  {
+   "id": "GHSA-gfj5-979r-92pw",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-58399"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@acastellon/auth",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.3.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "@acastellon/auth: Authentication bypass via spoofable headers in validateToken()"
+  },
+  {
+   "id": "GHSA-gg6r-gp4c-89hp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-114088"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "trigger.dev",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.5.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-02",
+   "summary": "Trigger.dev: V1 coordinator default-secret unauth Socket.IO"
+  },
+  {
+   "id": "GHSA-ghv9-86vm-4v8m",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-137199"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "cross-spawn",
+     "ranges": [
+      {
+       "introduced": "7.0.0",
+       "fixed": "7.1.0"
+      }
+     ]
+    },
+    {
+     "name": "cross-spawn",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "6.0.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-12-01",
+   "summary": "cross-spawn: Command injection on Windows when spawning batch files"
+  },
+  {
+   "id": "GHSA-gjq8-xm47-88rc",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92954"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.10.0",
+       "fixed": "3.11.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2: Host-returned Promise rejection can bypass vm2's unhandled-rejection hardening and terminate the host process"
+  },
+  {
+   "id": "GHSA-h85j-hv3c-qfgq",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92940"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.11.3",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2 exposes host HTTPS credentials and TLS traffic through globalAgent"
+  },
+  {
+   "id": "GHSA-hf3j-86p7-mfw8",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2025-4318"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@aws-amplify/codegen-ui-react",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.20.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-30",
+   "summary": "AWS Amplify Studio UI Component Properties Has an Input Validation Issue"
+  },
+  {
+   "id": "GHSA-hf57-cqmx-p4gr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-88062"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "omniroute",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.8.50"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-10",
+   "summary": " OmniRoute ACP Custom-Agent Remote Code Execution (RCE)"
+  },
+  {
+   "id": "GHSA-hp6v-6jw7-gv2f",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73302"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@budibase/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.38.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": " Budibase: OIDC SSO account takeover: incoming identity linked by email without checking email_verified"
+  },
+  {
+   "id": "GHSA-hrh2-vp3x-79xf",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-101894"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@xhmikosr/decompress",
+     "ranges": [
+      {
+       "introduced": "11.0.0",
+       "fixed": "11.1.4"
+      }
+     ]
+    },
+    {
+     "name": "@xhmikosr/decompress",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "10.2.2"
+      }
+     ]
+    },
+    {
+     "name": "decompress",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "4.2.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-29",
+   "summary": "@xhmikosr/decompress: Path traversal via symlink chain"
+  },
+  {
+   "id": "GHSA-j3hm-6rg5-mchv",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92946"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2: NodeVM `require.external` without an explicit `require.root` grants unrestricted host filesystem access and full RCE"
+  },
+  {
+   "id": "GHSA-j4f3-55x4-r6q2",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-57139"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "1.5.0",
+       "fixed": "1.7.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "npm PraisonAI MCPServer exposes unauthenticated HTTP tools/call"
+  },
+  {
+   "id": "GHSA-j6r7-6fhx-77wx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54052"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "n8n-mcp",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.56.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-14",
+   "summary": "n8n-MCP: Cross-tenant access to workflow version backups in multi-tenant HTTP deployments"
+  },
+  {
+   "id": "GHSA-jphh-m39h-6gwx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-49352"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "9router",
+     "ranges": [
+      {
+       "introduced": "0.2.21",
+       "fixed": "0.4.45"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-02",
+   "summary": "9router's Hardcoded Default fallback JWT Secret  Allows Authentication Bypass"
+  },
+  {
+   "id": "GHSA-jqcg-44mw-7w3h",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-90711"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "proxy-addr",
+     "ranges": [
+      {
+       "introduced": "1.1.0",
+       "fixed": "2.0.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet"
+  },
+  {
+   "id": "GHSA-jrc7-96c5-q579",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-85061"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "maplibre-gl",
+     "ranges": [
+      {
+       "introduced": "6.0.0",
+       "fixed": "6.4.1"
+      }
+     ]
+    },
+    {
+     "name": "maplibre-gl",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.24.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "MapLibre GL JS: XSS Sanitizer Bypass in DOM.sanitize() via Live NamedNodeMap Removal Skip"
+  },
+  {
+   "id": "GHSA-m5w8-4gq2-6f8x",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92960"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-17",
+   "summary": "vm2: NodeVM `builtin: ['*']` exposes `os` and `dns` — process-wide observability reads AND writes that hijack the host (sibling class of GHSA-9g8x-92q2-p28f)"
+  },
+  {
+   "id": "GHSA-m283-3h24-438v",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-47686"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-17",
+   "summary": "VM2 has Missing Error.cause Sanitization that Enables Sandbox Escape to RCE"
+  },
+  {
+   "id": "GHSA-mc8w-wjhw-45x5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-114516"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "ep_etherpad-lite",
+     "ranges": [
+      {
+       "introduced": "1.8.14",
+       "fixed": "3.3.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-20",
+   "summary": "Etherpad: Pre-auth arbitrary file read"
+  },
+  {
+   "id": "GHSA-mchm-gjx6-7h55",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-114139"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@sentry/nextjs",
+     "ranges": [
+      {
+       "introduced": "9.36.0",
+       "fixed": "9.47.2"
+      }
+     ]
+    },
+    {
+     "name": "@sentry/nextjs",
+     "ranges": [
+      {
+       "introduced": "10.0.0-alpha.0",
+       "fixed": "10.75.2"
+      }
+     ]
+    },
+    {
+     "name": "@sentry/nextjs",
+     "ranges": [
+      {
+       "introduced": "11.0.0-alpha.0",
+       "fixed": "11.0.0-rc.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-22",
+   "summary": "Sentry-Javascript: Middleware Bypass when using Tunnel route"
+  },
+  {
+   "id": "GHSA-mp2f-45pm-3cg9",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-53486"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@xhmikosr/decompress",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "10.2.1"
+      }
+     ]
+    },
+    {
+     "name": "@xhmikosr/decompress",
+     "ranges": [
+      {
+       "introduced": "11.0.0",
+       "fixed": "11.1.3"
+      }
+     ]
+    },
+    {
+     "name": "decompress",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "4.2.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "Decompress: Archive extraction can create files and links outside of the target directory"
+  },
+  {
+   "id": "GHSA-mqhr-6j6h-74p5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73407"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@budibase/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.38.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": " Budibase: Unauthenticated REST Datasource Credential Theft via Cross-Origin Auth Leak "
+  },
+  {
+   "id": "GHSA-mv8w-475r-vwqw",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59940"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "seroval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.5.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": "seroval: `seroval.fromJSON()` Promise resolver type confusion invokes attacker-controlled methods during deserialization"
+  },
+  {
+   "id": "GHSA-p4cg-3328-rvfg",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-72716"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-02",
+   "summary": "Orval: Import-time RCE via query-parameter default -> zod module-level template literal"
+  },
+  {
+   "id": "GHSA-p6vx-979v-rg4c",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-104846"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "seroval",
+     "ranges": [
+      {
+       "introduced": "0.12.0",
+       "fixed": "1.6.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "Seroval: `fromJSON()` Promise thenable assimilation invokes plugin-produced callables (bypass of GHSA-mv8w-475r-vwqw)"
+  },
+  {
+   "id": "GHSA-p8wg-vrv2-v86f",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-106445"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "handlebars",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "4.7.10"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-08",
+   "summary": "Handlebars: JavaScript Injection via Own Property Check Bypass"
+  },
+  {
+   "id": "GHSA-p63j-vcc4-9vmv",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73653"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@vitest/browser",
+     "ranges": [
+      {
+       "introduced": "4.0.0",
+       "fixed": "4.1.10"
+      }
+     ]
+    },
+    {
+     "name": "@vitest/browser",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.2.7"
+      }
+     ]
+    },
+    {
+     "name": "@vitest/browser",
+     "ranges": [
+      {
+       "introduced": "5.0.0-beta.1",
+       "fixed": "5.0.0-beta.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-21",
+   "summary": "@vitest/browser: Browser Mode provider commands bypass the file-access permission gate"
+  },
+  {
+   "id": "GHSA-p69m-4f92-2v84",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-57141"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.7.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: Remote Code Execution via Sandbox Escape in `codeMode` Tool"
+  },
+  {
+   "id": "GHSA-p293-qw3h-jr36",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-75604"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "13.4.0",
+       "fixed": "15.5.24"
+      }
+     ]
+    },
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "16.0.0",
+       "fixed": "16.3.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "Next.js: Unauthenticated Remote Code Execution on windows-hosted servers"
+  },
+  {
+   "id": "GHSA-p849-8hwh-84j9",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-52887"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@nocobase/plugin-notification-in-app-message",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.0.61"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-31",
+   "summary": "NocoBase: SQL injection in /api/myInAppChannels:list filter to PG-superuser RCE"
+  },
+  {
+   "id": "GHSA-pcrw-h46h-c93h",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-125120"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongoose",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "6.13.11"
+      }
+     ]
+    },
+    {
+     "name": "mongoose",
+     "ranges": [
+      {
+       "introduced": "7.0.0",
+       "fixed": "7.8.12"
+      }
+     ]
+    },
+    {
+     "name": "mongoose",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "fixed": "8.24.3"
+      }
+     ]
+    },
+    {
+     "name": "mongoose",
+     "ranges": [
+      {
+       "introduced": "9.0.0",
+       "fixed": "9.9.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-10",
+   "summary": "Mongoose: sanitizeFilter not applied on countDocuments"
+  },
+  {
+   "id": "GHSA-pf56-329r-95rw",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59891"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@sigstore/oci",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.7.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-21",
+   "summary": "Credential confusion in @sigstore/oci can leak registry credentials to an attacker-controlled registry"
+  },
+  {
+   "id": "GHSA-pq68-rvw4-xp4r",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-93605"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.12.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "vm2 contains a sandbox escape vulnerability"
+  },
+  {
+   "id": "GHSA-pq96-jpmf-w254",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-106102"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "quasar",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.22.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Quasar Framework: Stored/Reflected XSS via unescaped SSR meta tag rendering in getHead()"
+  },
+  {
+   "id": "GHSA-pqg4-j6r4-53mv",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-102422"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "shell-quote",
+     "ranges": [
+      {
+       "introduced": "1.8.4",
+       "fixed": "1.11.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-06",
+   "summary": "shell-quote: `quote()` command injection via a line terminator in a token after a `{ comment }` token"
+  },
+  {
+   "id": "GHSA-pqh8-4pj7-32xx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-77363"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "obsidian-tc",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.3.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-23",
+   "summary": "obsidian-tc HTTP transport lacks Origin/DNS-rebinding protection, enabling drive-by vault access on loopback"
+  },
+  {
+   "id": "GHSA-pw9m-5jxm-xr6h",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-53512"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "better-auth",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.6.11"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-07",
+   "summary": "Better Auth: OAuth refresh-token replay via missing client authentication on oidc-provider and mcp plugins"
+  },
+  {
+   "id": "GHSA-q6m5-f73j-m9mc",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54257"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "electron",
+     "ranges": [
+      {
+       "introduced": "42.3.1",
+       "fixed": "42.3.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-15",
+   "summary": "Electron: Buffer performs incorrect byte length calculations resulting in heap buffer under/overflow"
+  },
+  {
+   "id": "GHSA-q6x4-v3qx-85qw",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73300"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@budibase/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.38.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": " Budibase: SQL Injection via `multipleStatements: true`"
+  },
+  {
+   "id": "GHSA-q9v2-7m5w-4693",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-12866"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "expr-eval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "2.0.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-23",
+   "summary": "expr-eval vulnerable to Code Execution"
+  },
+  {
+   "id": "GHSA-qf28-8hc6-vwrp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-105844"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@payloadcms/plugin-import-export",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.88.0"
+      }
+     ]
+    },
+    {
+     "name": "@payloadcms/plugin-import-export",
+     "ranges": [
+      {
+       "introduced": "4.0.0-canary.0",
+       "fixed": "4.0.0-canary.27"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-06",
+   "summary": "Payload: Prototype pollution in Payload Import Export plugin"
+  },
+  {
+   "id": "GHSA-qgvm-j2hm-6m38",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-70478"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: Unauthenticated OAuth2 token refresh endpoint returns access tokens — enables token theft for any connected service"
+  },
+  {
+   "id": "GHSA-qhwx-74w5-xhxq",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92948"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.9.6",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-01",
+   "summary": "vm2: NodeVM builtin allowlist bypass via node:test.run() execArgv allows sandbox escape"
+  },
+  {
+   "id": "GHSA-qmhq-mh7j-xr7c",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-126837"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mongodb",
+     "ranges": [
+      {
+       "introduced": "3.3.3",
+       "fixed": "7.8.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-12-08",
+   "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain"
+  },
+  {
+   "id": "GHSA-qvfm-67h2-2qfx",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-55500"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "9router",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "0.4.71"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "9routers has Exposure of Sensitive Information and Unprotected Database Import/Export, Allowing Complete Credential Theft and Database Takeover"
+  },
+  {
+   "id": "GHSA-qvv5-jq5g-4cgg",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48063"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "baileys",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "6.7.22"
+      }
+     ]
+    },
+    {
+     "name": "@whiskeysockets/baileys",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "6.7.22"
+      }
+     ]
+    },
+    {
+     "name": "baileys",
+     "ranges": [
+      {
+       "introduced": "7.0.0-rc.1",
+       "fixed": "7.0.0-rc12"
+      }
+     ]
+    },
+    {
+     "name": "@whiskeysockets/baileys",
+     "ranges": [
+      {
+       "introduced": "7.0.0-rc.1",
+       "fixed": "7.0.0-rc12"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-10",
+   "summary": "Baileys has message upsert / hist sync spoofing and app state corruption when using maliciously crafted protocolMessage payload"
+  },
+  {
+   "id": "GHSA-qw6v-5fcf-5666",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54051"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "network-ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.9.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-19",
+   "summary": "Network-AI: Improper Neutralization of Special Elements used in an OS Command "
+  },
+  {
+   "id": "GHSA-qx66-fv34-fjm8",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-102989"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@tanstack/start-server-core",
+     "ranges": [
+      {
+       "introduced": "1.143.12",
+       "fixed": "1.169.39"
+      }
+     ]
+    },
+    {
+     "name": "@tanstack/react-start",
+     "ranges": [
+      {
+       "introduced": "1.143.12",
+       "fixed": "1.168.60"
+      }
+     ]
+    },
+    {
+     "name": "@tanstack/solid-start",
+     "ranges": [
+      {
+       "introduced": "1.143.12",
+       "fixed": "1.168.57"
+      }
+     ]
+    },
+    {
+     "name": "@tanstack/vue-start",
+     "ranges": [
+      {
+       "introduced": "1.143.12",
+       "fixed": "1.168.56"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-15",
+   "summary": "TanStack Router: Unauthenticated reflected XSS in TanStack Start server-function responses"
+  },
+  {
+   "id": "GHSA-r78r-rwrf-rjwp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-48814"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "network-ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.7.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-19",
+   "summary": "Network-AI: CVE-2026-46701 fix incomplete — empty default secret still authorizes all requests"
+  },
+  {
+   "id": "GHSA-r488-j9vj-wx3q",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-105857"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@payloadcms/plugin-form-builder",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.90.0"
+      }
+     ]
+    },
+    {
+     "name": "@payloadcms/plugin-form-builder",
+     "ranges": [
+      {
+       "introduced": "4.0.0-canary.0",
+       "fixed": "4.0.0-canary.34"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Payload Form Builder has an RCE issue"
+  },
+  {
+   "id": "GHSA-rg76-677x-56q9",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-71851"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "crypto-js",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-07",
+   "summary": "crypto-js: Insufficient Entropy in Cryptographic Secret Generation via Vulnerable CryptoJS Dependency Chain"
+  },
+  {
+   "id": "GHSA-rjg6-39jm-rgg4",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-67330"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@better-auth/scim",
+     "ranges": [
+      {
+       "introduced": "1.4.0-beta.27",
+       "fixed": "1.6.22"
+      }
+     ]
+    },
+    {
+     "name": "@better-auth/scim",
+     "ranges": [
+      {
+       "introduced": "1.7.0-beta.0",
+       "fixed": "1.7.0-beta.10"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": "@better-auth/scim: account takeover and stale access via SCIM provider-id collision"
+  },
+  {
+   "id": "GHSA-rvm3-566m-v7fv",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-103922"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@capacitor/android",
+     "ranges": [
+      {
+       "introduced": "6.0.0",
+       "fixed": "6.2.2"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/android",
+     "ranges": [
+      {
+       "introduced": "7.0.0",
+       "fixed": "7.6.9"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/ios",
+     "ranges": [
+      {
+       "introduced": "6.0.0",
+       "fixed": "6.2.2"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/ios",
+     "ranges": [
+      {
+       "introduced": "7.0.0",
+       "fixed": "7.6.9"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/android",
+     "ranges": [
+      {
+       "introduced": "8.5.0",
+       "fixed": "8.5.1"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/ios",
+     "ranges": [
+      {
+       "introduced": "8.5.0",
+       "fixed": "8.5.1"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/android",
+     "ranges": [
+      {
+       "introduced": "8.3.5",
+       "fixed": "8.4.3"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/ios",
+     "ranges": [
+      {
+       "introduced": "8.3.5",
+       "fixed": "8.4.3"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/android",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "lastAffected": "8.3.4"
+      }
+     ]
+    },
+    {
+     "name": "@capacitor/ios",
+     "ranges": [
+      {
+       "introduced": "8.0.0",
+       "lastAffected": "8.3.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "Capacitor Android and iOS: remote content can be loaded at the app origin via the internal HTTP proxy path"
+  },
+  {
+   "id": "GHSA-v5rq-49vh-5v5c",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-102829"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@simple-git/argv-parser",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.0.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "simple-git: `VISUAL` editor environment variable is omitted from unsafe editor detection"
+  },
+  {
+   "id": "GHSA-v8fg-2rw7-q452",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69240"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "sequelize",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "6.37.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-03",
+   "summary": "Sequelize: SQL Injection (Oracle DB)"
+  },
+  {
+   "id": "GHSA-v36f-rjg3-3v46",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-140004"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-12-01",
+   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message"
+  },
+  {
+   "id": "GHSA-v49j-62m6-pgrr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-105845"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "payload",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.88.0"
+      }
+     ]
+    },
+    {
+     "name": "payload",
+     "ranges": [
+      {
+       "introduced": "4.0.0-canary.0",
+       "fixed": "4.0.0-canary.27"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-06",
+   "summary": "Payload: SQL Injection in SQLite and Postgres"
+  },
+  {
+   "id": "GHSA-v667-gc2r-2xm7",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-55445"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@whyour/qinglong",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.20.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-20",
+   "summary": "Qinglong has an incomplete fix for CVE-2026-3965: Improper Authentication"
+  },
+  {
+   "id": "GHSA-vcvr-r3jv-pc5j",
+   "ecosystem": "npm",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "next",
+     "ranges": [
+      {
+       "introduced": "16.2.0",
+       "fixed": "16.3.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-30",
+   "summary": "Next.js: Remote Code Execution in next/og ImageResponse"
+  },
+  {
+   "id": "GHSA-vh45-f885-3848",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73567"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "sm-crypto",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.5.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": "sm-crypto: Predictable SM2 key generation in Node.js: default RNG uses Math.random + wall clock"
+  },
+  {
+   "id": "GHSA-vjc7-jrh9-9j86",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-59801",
+    "CVE-2026-62327",
+    "CVE-2026-62328"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "9router",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "0.4.41"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "9router has unauthenticated CRUD on /api/providers and Full API Key Leak via /api/usage/stats"
+  },
+  {
+   "id": "GHSA-vmmj-pfw7-fjwp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-57138"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "1.4.0",
+       "fixed": "1.7.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "npm PraisonAI codeMode sandbox escape via Function constructor"
+  },
+  {
+   "id": "GHSA-vmp7-252j-cwp7",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-61568"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@zereight/mcp-gitlab",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.30"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-15",
+   "summary": "@zereight/mcp-gitlab: DNS rebinding reaches local Streamable HTTP MCP transport"
+  },
+  {
+   "id": "GHSA-vmv7-4m6c-3cg5",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69255"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: CSV Agent Remote Code Execution via Pyodide Code Injection — Root Shell Verified"
+  },
+  {
+   "id": "GHSA-w4hw-qcx7-56pr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73414"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "shescape",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.14"
+      }
+     ]
+    },
+    {
+     "name": "shescape",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.0.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": "Shescape: Shell injection via unescaped parentheses on Windows with CMD"
+  },
+  {
+   "id": "GHSA-w4v6-g3wm-w36c",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-34507"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "openclaw",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2026.4.29"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-02",
+   "summary": "OpenClaw: QQBot admin commands could skip DM-only and allowFrom policy"
+  },
+  {
+   "id": "GHSA-w7jw-789q-3m8p",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-9277"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "shell-quote",
+     "ranges": [
+      {
+       "introduced": "1.1.0",
+       "fixed": "1.8.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-09",
+   "summary": "shell-quote quote() does not escape newlines in object .op values"
+  },
+  {
+   "id": "GHSA-w7mq-r738-x278",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54352"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@budibase/server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.39.9"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-22",
+   "summary": "Budibase has arbitrary file read by workspace-builder via PWA-zip symlink upload"
+  },
+  {
+   "id": "GHSA-w7x8-q2gp-5cgg",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73487"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Flowise Prompt Injection to RCE and SSRF via CSV/Airtable Agent Python Validator Bypass"
+  },
+  {
+   "id": "GHSA-w28w-gp39-m4p6",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-73299"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@prompty/core",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.1.5"
+      }
+     ]
+    },
+    {
+     "name": "@prompty/core",
+     "ranges": [
+      {
+       "introduced": "2.0.0-alpha.1",
+       "fixed": "2.0.0-beta.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-24",
+   "summary": "Prompty: Server-Side Template Injection to Remote Code Execution in the @prompty/core Nunjucks Renderer"
+  },
+  {
+   "id": "GHSA-w727-8j6c-2rj4",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-72717"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "orval",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "8.21.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "Orval: Import-time RCE via schema default -> zod module-level template literal"
+  },
+  {
+   "id": "GHSA-wg86-r78f-74mp",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69253"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise Sandbox Escape to RCE"
+  },
+  {
+   "id": "GHSA-wjwh-qqvp-g4p4",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92956"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "3.10.1",
+       "fixed": "3.11.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2 sandbox escape via WebAssembly.compileStreaming Promise species bypass"
+  },
+  {
+   "id": "GHSA-wmg3-h8mf-wgvr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-61459"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-server-kubernetes",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.9.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-10",
+   "summary": "mcp-server-kubernetes argument injection can expose Kubernetes cluster credentials"
+  },
+  {
+   "id": "GHSA-ww5h-9m49-7xx4",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-107722"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fast-jwt",
+     "ranges": [
+      {
+       "introduced": "6.2.0",
+       "fixed": "6.3.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-08",
+   "summary": "fast-jwt: Incomplete patch of CVE-2026-34950: Non-whitespace key-prefix re-enables RSA→HS256 algorithm confusion"
+  },
+  {
+   "id": "GHSA-x3hf-7cj6-3r4m",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69259"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise RCE via SQLite Record Manager Node"
+  },
+  {
+   "id": "GHSA-x6jw-m9v5-85vh",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-102828"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "simple-git",
+     "ranges": [
+      {
+       "introduced": "3.15.0",
+       "fixed": "4.0.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "simple-git unsafe-operation guard does not block trailer command configuration"
+  },
+  {
+   "id": "GHSA-x6vm-w76m-8j7g",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-69256"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flowise-components",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    },
+    {
+     "name": "flowise",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-04",
+   "summary": "Flowise: Remote Code Execution Vulnerability in CSVAgent"
+  },
+  {
+   "id": "GHSA-x34j-47hf-4xg7",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-108261"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tinacms",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.14.0"
+      }
+     ]
+    },
+    {
+     "name": "@tinacms/app",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.5.14"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-09",
+   "summary": "TinaCMS admin preview iframe loads an attacker-controlled origin from the URL fragment"
+  },
+  {
+   "id": "GHSA-x965-fc75-jpqh",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-92934"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vm2",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.11.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "vm2 sandbox escape to host RCE via revisited host-wrapped AggregateError bypassing Error sanitization cycle short-circuit"
+  },
+  {
+   "id": "GHSA-xggf-m53x-jc3f",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-95860"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "node-opcua",
+     "ranges": [
+      {
+       "introduced": "2.42.0",
+       "fixed": "2.180.0"
+      }
+     ]
+    },
+    {
+     "name": "node-opcua-address-space",
+     "ranges": [
+      {
+       "introduced": "2.42.0",
+       "fixed": "2.180.0"
+      }
+     ]
+    },
+    {
+     "name": "node-opcua-server",
+     "ranges": [
+      {
+       "introduced": "2.42.0",
+       "fixed": "2.180.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-10",
+   "summary": "node-opcua: Namespace-Level RBAC Fail-Open - Anonymous Write/Call Bypass via Unbound `DefaultRolePermissions"
+  },
+  {
+   "id": "GHSA-xmwj-c75x-6346",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54157"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "@lobehub/lobehub",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.57"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-16",
+   "summary": "LobeHub: Unauthenticated SSRF in `/webapi/proxy`"
+  },
+  {
+   "id": "GHSA-xqc2-xf4c-x3h3",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-126187"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "react-server-dom-parcel",
+     "ranges": [
+      {
+       "introduced": "19.0.0",
+       "fixed": "19.0.9"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-parcel",
+     "ranges": [
+      {
+       "introduced": "19.1.0",
+       "fixed": "19.1.10"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-parcel",
+     "ranges": [
+      {
+       "introduced": "19.2.0",
+       "fixed": "19.2.9"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-parcel",
+     "ranges": [
+      {
+       "introduced": "19.3.0",
+       "fixed": "19.3.1"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-turbopack",
+     "ranges": [
+      {
+       "introduced": "19.0.0",
+       "fixed": "19.0.9"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-turbopack",
+     "ranges": [
+      {
+       "introduced": "19.1.0",
+       "fixed": "19.1.10"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-turbopack",
+     "ranges": [
+      {
+       "introduced": "19.2.0",
+       "fixed": "19.2.9"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-turbopack",
+     "ranges": [
+      {
+       "introduced": "19.3.0",
+       "fixed": "19.3.1"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-webpack",
+     "ranges": [
+      {
+       "introduced": "19.0.0",
+       "fixed": "19.0.9"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-webpack",
+     "ranges": [
+      {
+       "introduced": "19.1.0",
+       "fixed": "19.1.10"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-webpack",
+     "ranges": [
+      {
+       "introduced": "19.2.0",
+       "fixed": "19.2.9"
+      }
+     ]
+    },
+    {
+     "name": "react-server-dom-webpack",
+     "ranges": [
+      {
+       "introduced": "19.3.0",
+       "fixed": "19.3.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-10",
+   "summary": "React: Unauthenticated Remote Code Execution in React Server Components"
+  },
+  {
+   "id": "GHSA-xv26-6w52-cph6",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-54466"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "websocket-driver",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.7.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-15",
+   "summary": "websocket-driver: Message corruption via abuse of protocol length headers"
+  },
+  {
+   "id": "GHSA-2jq4-q6vv-4cp3",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57571"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "crawl4ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.9.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "Crawl4AI: Arbitrary file write (path traversal) in crawler downloads can lead to RCE"
+  },
+  {
+   "id": "GHSA-2pq5-3q89-j7cc",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55615"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langroid",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.65.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "Langroid: Neo4jChatAgent executes LLM-generated Cypher without validation (prompt-to-Cypher injection; config-conditional RCE), mirroring the SQLChatAgent bug fixed in CVE-2026-25879"
+  },
+  {
+   "id": "GHSA-2vh9-42vm-xmv2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2025-66455"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lmdeploy",
+     "ranges": [
+      {
+       "introduced": "0.9.2",
+       "fixed": "0.16.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-18",
+   "summary": "LMDeploy has Remote Code Execution by Pickle Deserialization via handle_zmq_recv in lmdeploy/lmdeploy/pytorch/disagg/conn/engine_conn.py"
+  },
+  {
+   "id": "GHSA-2xv2-w8cq-5gxw",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61447"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonaiagents",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.6.78"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-08",
+   "summary": "PraisonAI: CodeAgent Executes LLM-Generated Code Without Sandboxing and Leaks All Environment Secrets"
+  },
+  {
+   "id": "GHSA-3qf3-8w2g-rqmx",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2024-33663",
+    "CVE-2026-85394"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "python-jose",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.5.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "python-jose algorithm confusion guard bypassed by DER-encoded public keys"
+  },
+  {
+   "id": "GHSA-3r7g-mq96-7hhc",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-134019"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "tables",
+     "ranges": [
+      {
+       "introduced": "0",
+       "lastAffected": "3.11.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-30",
+   "summary": "PyTables: Remote code execution via auto-unpickled HDF5 attributes"
+  },
+  {
+   "id": "GHSA-4mvj-m6j5-pmf7",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-71428"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "unstructured",
+     "ranges": [
+      {
+       "introduced": "0.4.7",
+       "fixed": "0.24.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-03",
+   "summary": "unstructured: Server-Side Request Forgery in the URL-based partitioning"
+  },
+  {
+   "id": "GHSA-4xpc-pv4p-pm3w",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-49468"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "litellm",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.84.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-16",
+   "summary": "LiteLLM: Authentication Bypass via Host Header Injection"
+  },
+  {
+   "id": "GHSA-5cc2-282f-jjq2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-15925"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "snowflake-connector-python",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.18.1"
+      }
+     ]
+    },
+    {
+     "name": "snowflake-connector-python",
+     "ranges": [
+      {
+       "introduced": "4.0.0",
+       "fixed": "4.7.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-16",
+   "summary": "Snowflake Connector for Python improperly verifies TLS hostnames"
+  },
+  {
+   "id": "GHSA-5h8j-6crg-7rmw",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2025-59953"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lmdeploy",
+     "ranges": [
+      {
+       "introduced": "0.9.1",
+       "fixed": "0.10.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-16",
+   "summary": "LMdeploy has Remote Code Execution by Pickle Deserialization via zmq_rpc.call_and_response() in InterLM/lmdeploy"
+  },
+  {
+   "id": "GHSA-5hxg-r395-fqxx",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-64825"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "homeassistant",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2026.6.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-21",
+   "summary": "Home Assistant Core vulnerable to Path Traversal via backup upload during onboarding"
+  },
+  {
+   "id": "GHSA-5x8w-8jj5-q52h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-112398"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pillow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "13.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-23",
+   "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution"
+  },
+  {
+   "id": "GHSA-6g6r-q6gw-w8fg",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55536"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.58"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-25",
+   "summary": "PraisonAI has a Browser Server WebSocket origin validation bypass via unanchored regex (patch bypass of CVE-2026-40289 / GHSA-8x8f-54wf-vv92)"
+  },
+  {
+   "id": "GHSA-6hp3-vr39-rqw8",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-48705"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "monai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.6.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-27",
+   "summary": "MONAILabel Server Crash and Silent Inference Corruption via Crafted DICOM (pydicom DS/IS Validation Bypass)"
+  },
+  {
+   "id": "GHSA-6jp4-8v48-cc5v",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-117601"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "electrum",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.8.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-28",
+   "summary": "Electrum: Malicious server can replace a just-broadcast tx and try to trick user into RBF-ing it"
+  },
+  {
+   "id": "GHSA-6q48-6c7w-9gw2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-144304"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "certifi",
+     "ranges": [
+      {
+       "introduced": "2019.03.09",
+       "fixed": "2026.10.18"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-20",
+   "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys"
+  },
+  {
+   "id": "GHSA-6v38-4h7w-rj9h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-96760"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "authlib",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.9.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-27",
+   "summary": "Authlib: empty signatures validation in JWS JSON deserialization"
+  },
+  {
+   "id": "GHSA-6wvf-77m9-58rm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-37004"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "litellm",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.83.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-27",
+   "summary": "LiteLLM vulnerable to server-side template injection in the /prompts/test endpoint"
+  },
+  {
+   "id": "GHSA-6x6h-qqr7-855w",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61736"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lightrag-hku",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.5.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-20",
+   "summary": "LightRAG: CORS Wildcard + Credentials Enables Any-Origin Credentialed Requests"
+  },
+  {
+   "id": "GHSA-6xc5-4r68-67fc",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-54760"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langroid",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.65.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "Langroid: SQLChatAgent dangerous-function blocklist can be bypassed with quoted or schema-qualified pg_read_file calls"
+  },
+  {
+   "id": "GHSA-6xmv-cjr5-w3q8",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-63469"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fastapi-code-generator",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-09",
+   "summary": "fastapi-code-generator: Import-time RCE via response status-code key -> unescaped @app.get(..., responses={...}) dict"
+  },
+  {
+   "id": "GHSA-7gwp-5pfp-969j",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-64849"
+   ],
+   "severity": "HIGH",
+   "kev": true,
+   "packages": [
+    {
+     "name": "mlflow",
+     "ranges": [
+      {
+       "introduced": "3.10.0",
+       "fixed": "3.15.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-17",
+   "summary": "MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS rebinding)"
+  },
+  {
+   "id": "GHSA-7pm4-56h2-5rxr",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-5366"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "prefect",
+     "ranges": [
+      {
+       "introduced": "3.1.11",
+       "fixed": "3.6.25"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-20",
+   "summary": "Prefect has Git Flag Injection via commit_sha and directories Parameters Leading to Remote Code Execution (RCE)"
+  },
+  {
+   "id": "GHSA-8g5g-8vmr-9782",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-112403"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pillow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "13.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-20",
+   "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode"
+  },
+  {
+   "id": "GHSA-8j86-h8gg-797p",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2025-65720"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "gpt-researcher",
+     "ranges": [
+      {
+       "introduced": "0.14.5",
+       "lastAffected": "0.14.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-16",
+   "summary": "GPT Researcher MCP STDIO configuration allows remote command execution"
+  },
+  {
+   "id": "GHSA-8qpj-27x8-pwpq",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-10561"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.10.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-06",
+   "summary": "Langflow: PythonREPLComponent executes unsandboxed Python code, enabling authenticated RCE and privilege escalation"
+  },
+  {
+   "id": "GHSA-8qrg-7j2f-rf2h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-56260",
+    "CVE-2026-56261",
+    "CVE-2026-56262",
+    "CVE-2026-56263",
+    "CVE-2026-56264",
+    "CVE-2026-56265",
+    "CVE-2026-56266"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "crawl4ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-21",
+   "summary": "Crawl4AI: authentication bypass vulnerability due to a hardcoded default JWT signing key in the Docker API server"
+  },
+  {
+   "id": "GHSA-8vh3-g2qg-2h2c",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55640"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nextcloud-mcp-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.117.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-25",
+   "summary": "nextcloud-mcp-server: Unauthenticated `POST /webhooks/nextcloud` allows arbitrary vector data deletion when `WEBHOOK_SECRET` is unset ( default )"
+  },
+  {
+   "id": "GHSA-9gw6-46qc-99vr",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-48039"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "meta-ads-mcp",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.109"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-11",
+   "summary": "Meta Ads MCP: Unauthenticated HTTP MCP Tool Execution Leaks Operator Meta Access Token"
+  },
+  {
+   "id": "GHSA-9jpv-c7p4-997x",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-45579"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "dirac",
+     "ranges": [
+      {
+       "introduced": "6",
+       "fixed": "8.0.79"
+      }
+     ]
+    },
+    {
+     "name": "dirac",
+     "ranges": [
+      {
+       "introduced": "8.1.0a1",
+       "fixed": "9.0.22"
+      }
+     ]
+    },
+    {
+     "name": "dirac",
+     "ranges": [
+      {
+       "introduced": "9.1.0",
+       "fixed": "9.1.10"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-13",
+   "summary": "DIRAC is vulnerable to RCE in RequestManager due to eval on untrusted input"
+  },
+  {
+   "id": "GHSA-9mp3-24cc-77mg",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61445"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.78"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-08",
+   "summary": "PraisonAI: AICoder Arbitrary File Write and Command Execution via LLM Tool Calls"
+  },
+  {
+   "id": "GHSA-9v8h-qqgm-4m35",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "severity": "CRITICAL",
+   "kev": true,
+   "packages": [
+    {
+     "name": "brotli",
+     "ranges": [
+      {
+       "introduced": "1.0.3",
+       "fixed": "1.2.1"
+      }
+     ]
+    },
+    {
+     "name": "brotlicffi",
+     "ranges": [
+      {
+       "introduced": "1.0.3",
+       "fixed": "1.2.1.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-22",
+   "summary": "Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package"
+  },
+  {
+   "id": "GHSA-9x8x-crjq-g64h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-77359"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "jupyter-mcp-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-20",
+   "summary": "Jupyter MCP Server: Browser DNS rebinding can hijack the Jupyter backend through management routes"
+  },
+  {
+   "id": "GHSA-26p8-2jq9-3vq9",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-116692"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mlflow",
+     "ranges": [
+      {
+       "introduced": "3.12.0rc0",
+       "fixed": "3.17.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-27",
+   "summary": "MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer deserialization importing caller-placed artifact modules"
+  },
+  {
+   "id": "GHSA-29w3-p9w9-wc47",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57145"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.61"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: Arbitrary File Read/Write via `multiedit` Tool Without Path Validation"
+  },
+  {
+   "id": "GHSA-36p7-vc44-83pf",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-45833"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "chromadb",
+     "ranges": [
+      {
+       "introduced": "0.4.17",
+       "lastAffected": "1.5.9"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-12",
+   "summary": "ChromaDB has a code injection vulnerability"
+  },
+  {
+   "id": "GHSA-49f7-whx5-4256",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-58473"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "cognee",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.5.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-07",
+   "summary": "Cognee allows non-superusers to overwrite global LLM configuration"
+  },
+  {
+   "id": "GHSA-62m9-f875-rqw6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-102894"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "gpustack",
+     "ranges": [
+      {
+       "introduced": "0.7.1",
+       "fixed": "2.2.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-10",
+   "summary": "GPUStack: SAML callback trusts an unverified SAMLResponse, allowing authentication bypass and account takeover"
+  },
+  {
+   "id": "GHSA-73cv-556c-w3g6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-49257"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-pinot-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-26",
+   "summary": "mcp-pinot: Unauthenticated tool invocation via default oauth_enabled=False + host 0.0.0.0 bind"
+  },
+  {
+   "id": "GHSA-82r6-8w77-94w6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-63374"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "anyio",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.14.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-18",
+   "summary": "AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing"
+  },
+  {
+   "id": "GHSA-84hp-mqvj-3p8h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-50027"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-memory-service",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "10.67.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-02",
+   "summary": "mcp-memory-service: Missing Authentication on Document API Endpoints Allows Unauthenticated Memory Read/Write/Delete"
+  },
+  {
+   "id": "GHSA-93qj-5q5v-3c2h",
+   "ecosystem": "PyPI",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pantheon-agents",
+     "ranges": [
+      {
+       "introduced": "0.6.1",
+       "fixed": "0.6.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-26",
+   "summary": "Trojanized pantheon-agents 0.6.1 and 0.6.2 on PyPI ship a credential stealer (supply-chain account compromise)"
+  },
+  {
+   "id": "GHSA-94f4-hr76-p5j6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-48746"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vllm",
+     "ranges": [
+      {
+       "introduced": "0.3.0",
+       "fixed": "0.22.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-16",
+   "summary": "vLLM: OpenAI auth bypass"
+  },
+  {
+   "id": "GHSA-98x5-vq43-vc5p",
+   "ecosystem": "PyPI",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "semantic-router",
+     "ranges": [
+      {
+       "introduced": "0.1.8",
+       "fixed": "0.1.15"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-26",
+   "summary": "semantic-router exposed to compromised litellm wheel (CVE-2026-42208) via unbounded transitive pin"
+  },
+  {
+   "id": "GHSA-284h-m62q-gf8w",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-78676"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "gitpython",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.1.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "GitPython: Dormant multi-line git-config values are corrupted into live injected directives (e.g. core.hooksPath) on any unrelated GitConfigParser write, enabling RCE"
+  },
+  {
+   "id": "GHSA-332p-7hrc-92wf",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-112393"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pillow",
+     "ranges": [
+      {
+       "introduced": "2.0.0",
+       "fixed": "13.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-21",
+   "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO"
+  },
+  {
+   "id": "GHSA-365w-hqf6-vxfg",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-56260",
+    "CVE-2026-56261",
+    "CVE-2026-56262",
+    "CVE-2026-56263",
+    "CVE-2026-56264",
+    "CVE-2026-56265",
+    "CVE-2026-56266"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "crawl4ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-16",
+   "summary": "Crawl4AI: Multiple Docker API Vulnerabilities - File Write, SSRF, Auth Bypass, XSS, JS Execution"
+  },
+  {
+   "id": "GHSA-892r-p3jq-jp24",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57116"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "4.2.1",
+       "fixed": "4.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: AgentOS remains unauthenticated after incomplete fix version and allows remote agent invocation"
+  },
+  {
+   "id": "GHSA-2943-9672-r45w",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-33264"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apache-airflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.3.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-07",
+   "summary": "Apache Airflow allows code execution through unsafe serialized DAG deserialization"
+  },
+  {
+   "id": "GHSA-2956-977x-2w3r",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-67429"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flyto-core",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.26.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-30",
+   "summary": "Flyto2 Core: Arbitrary file write via image.download (and other file-writing modules)"
+  },
+  {
+   "id": "GHSA-4869-x4pr-q22x",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57125"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.59"
+      }
+     ]
+    },
+    {
+     "name": "praisonaiagents",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: Unauthenticated RCE via Jobs API + Approval Bypass "
+  },
+  {
+   "id": "GHSA-7488-6r32-c95q",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-59822"
+   ],
+   "severity": "HIGH",
+   "kev": true,
+   "packages": [
+    {
+     "name": "litellm",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.84.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-22",
+   "summary": "LiteLLM: MCP Authentication Bypass via OAuth2 Passthrough Fallback"
+  },
+  {
+   "id": "GHSA-7587-9684-52r6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-115324"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mem0ai",
+     "ranges": [
+      {
+       "introduced": "0.1.117",
+       "fixed": "1.0.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-22",
+   "summary": "mem0ai Databricks vector store vulnerable to SQL injection"
+  },
+  {
+   "id": "GHSA-c39v-8hrw-h448",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-56104"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "chainlit",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.10.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-22",
+   "summary": "Chainlit contains a session hijacking vulnerability"
+  },
+  {
+   "id": "GHSA-ccv6-r384-xp75",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55447"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.9.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-19",
+   "summary": "Langflow: BaseFileComponent-based nodes arbitrary file read with RCE exploit"
+  },
+  {
+   "id": "GHSA-cf6m-vc3m-7cgm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-8505"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "1.7.0",
+       "fixed": "1.9.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "Langflow: Unauthenticated Flow Execution via Webhook Authentication Bypass"
+  },
+  {
+   "id": "GHSA-cwj8-7gp2-ggcw",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57147"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai-platform",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.1.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "praisonai-platform: default JWT signing secret 'dev-secret-change-me' enables token forgery"
+  },
+  {
+   "id": "GHSA-f4vv-55c2-5789",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61740"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lightrag-hku",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.5.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-20",
+   "summary": "LightRAG is Vulnerable to Authentication Bypass: hardcoded DEFAULT_TOKEN_SECRET and public /auth-status defeat LIGHTRAG_API_KEY protection"
+  },
+  {
+   "id": "GHSA-f8c7-rwf9-fmgm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-111057"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mercury",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.2.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-19",
+   "summary": "Mercury: Unauthenticated Remote Code Execution in /api/terminals - access control bypass"
+  },
+  {
+   "id": "GHSA-f8rf-rcrx-h6r9",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-137189"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "jupyter-mcp-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.1.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-30",
+   "summary": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix"
+  },
+  {
+   "id": "GHSA-f38v-77qj-h4jq",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57148"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai-platform",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.1.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "praisonai-platform 0.1.4 still boots on the hardcoded JWT secret dev-secret-change-me (default-open production guard)"
+  },
+  {
+   "id": "GHSA-f65r-h4g3-3h9h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-48797"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "backpropagate",
+     "ranges": [
+      {
+       "introduced": "1.1.0",
+       "fixed": "1.2.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-26",
+   "summary": "Backpropagate: backprop ui --auth and backprop ui --share do not enforce authentication"
+  },
+  {
+   "id": "GHSA-fcw5-x6j4-ccmp",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-44727"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "jupyter-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.20.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "Jupyter Server: Stored XSS in `NbconvertFileHandler` / `NbconvertPostHandler` via missing `sandbox` CSP "
+  },
+  {
+   "id": "GHSA-ffc3-869f-jxw9",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-102268"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pyjwt",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.14.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-29",
+   "summary": "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard"
+  },
+  {
+   "id": "GHSA-fq2m-6wqh-x44g",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57131"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: Jobs API exposes agent-execution endpoints with no authentication "
+  },
+  {
+   "id": "GHSA-frch-4w6v-q5xx",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-85734"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lightrag-hku",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.5.5"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-22",
+   "summary": "lightrag-hku: No Rate Limiting on /login Endpoint Allows Brute-Force Attacks"
+  },
+  {
+   "id": "GHSA-g5f9-3xfg-p9mf",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61732"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "decepticon-core",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.1.17"
+      }
+     ]
+    },
+    {
+     "name": "decepticon",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.1.17"
+      }
+     ]
+    },
+    {
+     "name": "decepticon-sdk",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.1.17"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-24",
+   "summary": "Decepticon: Role-boundary forgery via ChatML special-token literals in web crawl output composed into LLM context"
+  },
+  {
+   "id": "GHSA-g6j7-pffp-8whg",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61444",
+    "CVE-2026-62176"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.78"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "PraisonAI: Code Injection via f-string Interpolation in Deploy API Server Generation"
+  },
+  {
+   "id": "GHSA-gfv3-m769-5xm3",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-53998"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "arize-phoenix",
+     "ranges": [
+      {
+       "introduced": "13.0.0",
+       "fixed": "15.7.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-17",
+   "summary": "Phoenix: Format String Injection in applyChatTemplate"
+  },
+  {
+   "id": "GHSA-gg2p-37pv-v7fq",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-18948"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "feast",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.67.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-10",
+   "summary": "Feast vulnerable to arbitrary code execution via unsafe deserialization of dill-serialized UDFs"
+  },
+  {
+   "id": "GHSA-gj9m-f8ph-pmhr",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-102895"
+   ],
+   "severity": "CRITICAL",
+   "kev": true,
+   "packages": [
+    {
+     "name": "gpustack",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.2.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-09",
+   "summary": "GPUStack: Authentication bypass via trusted loopback source (reverse-proxy TCP peer or X-GPUStack-Real-IP header) grants unauthenticated admin"
+  },
+  {
+   "id": "GHSA-h4mw-j7qp-8mwm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-96620"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "claude-agent-sdk",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.2.121"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-16",
+   "summary": "Claude Agent SDK: Argument Injection via resume Option Allows Arbitrary Command Execution"
+  },
+  {
+   "id": "GHSA-h8m9-jgf8-vwvp",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-100169",
+    "CVE-2026-59151"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "prowler-cloud",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.30.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-11",
+   "summary": "Prowler: SAML Domain Claiming Enables Cross-Tenant Account Takeover"
+  },
+  {
+   "id": "GHSA-h667-4jj2-cgv4",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-63470"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fastapi-code-generator",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-09",
+   "summary": "fastapi-code-generator: Call-time RCE via operation summary -> unescaped route-handler docstring"
+  },
+  {
+   "id": "GHSA-hq85-5cpj-mr62",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-119327"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "uv",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.13.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-20",
+   "summary": "uv's bundled CA store trusts an emSign root whose intermediate CA keys are compromised"
+  },
+  {
+   "id": "GHSA-hxpf-9xvq-wph8",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57496"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "netlicensing-mcp",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.1.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "netlicensing-mcp: REST Path Traversal Bypasses Token Redaction"
+  },
+  {
+   "id": "GHSA-j4hj-7hfh-g2f4",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57127"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "praisonai: recipe serve auth middleware silently disables itself when no secret is set"
+  },
+  {
+   "id": "GHSA-jhr6-gm9c-rqjv",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-68770"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "sentence-transformers",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.6.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-31",
+   "summary": "sentence-transformers local model loading bypasses trust_remote_code and executes custom Python"
+  },
+  {
+   "id": "GHSA-jqmf-mx4f-hfr6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-114107"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vibe-trading-ai",
+     "ranges": [
+      {
+       "introduced": "0.1.0",
+       "fixed": "0.1.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-02",
+   "summary": "Vibe-Trading LLM-callable tools permit command execution, code injection, and SSRF"
+  },
+  {
+   "id": "GHSA-jrrm-9hc7-2v3h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-62674"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "omnigent",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.3.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-02",
+   "summary": "Omnigent: Shared Agent Bundle Overwrite Leads to Authenticated Runner RCE"
+  },
+  {
+   "id": "GHSA-jrw6-7x4q-w25j",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-54569"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "senaite-core",
+     "ranges": [
+      {
+       "introduced": "2.0.0",
+       "lastAffected": "2.6.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-26",
+   "summary": "senaite.core Vulnerable to Eval Injection and Missing Authorization"
+  },
+  {
+   "id": "GHSA-jx74-cqjv-2c67",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-67426"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flyto-core",
+     "ranges": [
+      {
+       "introduced": "2.26.6",
+       "fixed": "2.26.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-30",
+   "summary": "Flyto2 Core: Unauthenticated flyto-verification /run: callback_url SSRF and internal runner-secret exfiltration"
+  },
+  {
+   "id": "GHSA-jxw3-mjmx-3pqm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-9205"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.10.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-05",
+   "summary": "Langflow: Weak Fernet Key via random.seed()"
+  },
+  {
+   "id": "GHSA-m4m7-4cw8-62j6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61667"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "dirac",
+     "ranges": [
+      {
+       "introduced": "6",
+       "fixed": "8.0.79"
+      }
+     ]
+    },
+    {
+     "name": "dirac",
+     "ranges": [
+      {
+       "introduced": "8.1.0a1",
+       "fixed": "9.0.22"
+      }
+     ]
+    },
+    {
+     "name": "dirac",
+     "ranges": [
+      {
+       "introduced": "9.1.0",
+       "fixed": "9.1.10"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-13",
+   "summary": "DIRAC is vulnerable to RCE in FileCatalog DatasetManager via SQL injection + eval"
+  },
+  {
+   "id": "GHSA-m4rf-3fr8-xwx3",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-79675"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nltk",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.10.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-01",
+   "summary": "NLTK: JVM argument injection bypass via per-call options in the NLTK Stanford wrappers (incomplete fix of CVE-2026-12841)"
+  },
+  {
+   "id": "GHSA-m4w4-3r8h-jw98",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-35002"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "agno",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.3.24"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-27",
+   "summary": "Agno: Arbitrary code execution via `eval()` on `field_type` in `FunctionCall`"
+  },
+  {
+   "id": "GHSA-mw6r-2hvm-4rp2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55546"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "qwed-mcp",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.2.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-25",
+   "summary": "qwed-mcp has Unsafe SymPy `parse_expr()` Remote Code Execution via Unsanitized Math Expression Input"
+  },
+  {
+   "id": "GHSA-p2mm-64f6-gmpp",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-63471"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fastapi-code-generator",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-09",
+   "summary": "fastapi-code-generator: Import-time RCE via route path -> unescaped @app.get('...') decorator"
+  },
+  {
+   "id": "GHSA-p34x-fmph-9fjx",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-77312"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "flyto-core",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.26.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-20",
+   "summary": "Flyto2 Core: Arbitrary file write via unguarded data.*/file.* modules (incomplete fix of CVE-2026-67429)"
+  },
+  {
+   "id": "GHSA-p75f-6fp4-p57w",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57124"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "4.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: Missing Authentication for Critical Function and Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') in praisonai"
+  },
+  {
+   "id": "GHSA-phv5-334h-mxcw",
+   "ecosystem": "PyPI",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "motioneye",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.44.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-23",
+   "summary": "motionEye Partial Authentication Bypass: Unauthenticated Admin Credential Theft via Path Traversal"
+  },
+  {
+   "id": "GHSA-pr85-w493-9w3x",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55209"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "resdata",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "6.2.9"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-18",
+   "summary": "resdata has Classic Buffer Overflow, Improper Validation of Array Index, NULL Pointer Dereference and Out-of-bounds Read"
+  },
+  {
+   "id": "GHSA-q9p7-wqxg-mrhc",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-54769"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langroid",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.65.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "Langroid: Sandbox Escape to Remote Code Execution via Incomplete `eval()` Mitigation in TableChatAgent"
+  },
+  {
+   "id": "GHSA-q63x-9pfm-mjx4",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-56121"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "feast",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.63.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-24",
+   "summary": "Feast vulnerable to unsafe deserialization RCE in registry server via UDF proto"
+  },
+  {
+   "id": "GHSA-qf38-jq28-3ccq",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-50203"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apache-airflow-providers-sftp",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.8.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-17",
+   "summary": "Apache Airflow SFTP provider: Path traversal in SFTPHook.retrieve_directory"
+  },
+  {
+   "id": "GHSA-qrpv-q767-xqq2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55255"
+   ],
+   "severity": "HIGH",
+   "kev": true,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.9.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-19",
+   "summary": "Langflow: IDOR Vulnerability in `/api/v1/responses` Endpoint Allows Authenticated Attackers to Access Another User's Flow"
+  },
+  {
+   "id": "GHSA-qxjp-w3pj-48m7",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-53753"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "crawl4ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.8.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-16",
+   "summary": "Crawl4AI: AST Sandbox Escape via gi_frame.f_back Chain - Pre-Auth RCE in Docker API"
+  },
+  {
+   "id": "GHSA-qxvg-h7q2-hcxh",
+   "ecosystem": "PyPI",
+   "cves": [],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "motioneye",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.44.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-23",
+   "summary": "motionEye: LFI → pass‑the‑hash admin → unsafe restore → unauth action exec (RCE)"
+  },
+  {
+   "id": "GHSA-r3cw-c95m-wfh9",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-46488"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "motioneye",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.44.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-22",
+   "summary": "motionEye: Authentication possible via password hash"
+  },
+  {
+   "id": "GHSA-r82h-mqw3-fc56",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55247"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "plone-app-event",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.2.4"
+      }
+     ]
+    },
+    {
+     "name": "plone-app-event",
+     "ranges": [
+      {
+       "introduced": "6.0.0a1",
+       "fixed": "6.0.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-28",
+   "summary": "plone.app.event vulnerable to denial of service via iCalendar import"
+  },
+  {
+   "id": "GHSA-r253-r9jw-qg44",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57572"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "crawl4ai",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.9.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "Crawl4AI: Unauthenticated RCE via Chromium launch-argument injection in browser_config.extra_args"
+  },
+  {
+   "id": "GHSA-rcr2-hggw-43wm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55211"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "surfio",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.0.19"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-18",
+   "summary": "surfio has an out-of-bounds read"
+  },
+  {
+   "id": "GHSA-rhp5-r9x4-f5g2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-78683"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nltk",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.10.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "NLTK: Unsafe Pickle Deserialization in TransitionParser Allows Remote Code Execution"
+  },
+  {
+   "id": "GHSA-rqfv-2mw9-78g2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-59971"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mysql-mcp-server",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.4.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-11",
+   "summary": "MySQL MCP Server: Missing Origin/Host Validation in SSE Transport Enables Unauthenticated SQL Execution (DNS Rebinding / Direct Exposure)"
+  },
+  {
+   "id": "GHSA-rr49-f9g6-c9r5",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57149"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "plone-app-portlets",
+     "ranges": [
+      {
+       "introduced": "7.0.0",
+       "fixed": "7.0.2"
+      }
+     ]
+    },
+    {
+     "name": "plone-app-portlets",
+     "ranges": [
+      {
+       "introduced": "6.0.0",
+       "fixed": "6.0.4"
+      }
+     ]
+    },
+    {
+     "name": "plone-app-portlets",
+     "ranges": [
+      {
+       "introduced": "5.0.0",
+       "fixed": "5.0.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-23",
+   "summary": "plone.app.portlets Vulnerable to Remote Code Execution via TALES Injection"
+  },
+  {
+   "id": "GHSA-rrxg-g2pf-6hh4",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-59178"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "esphome-device-builder",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.12"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-14",
+   "summary": "ESPHome Device Builder: Renamed auth env vars silently disable dashboard authentication on upgrade"
+  },
+  {
+   "id": "GHSA-rv4m-xm3f-3ccq",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-111058"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mercury",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.2.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-19",
+   "summary": "Mercury: Unauthenticated Remote Code Execution via /api/kernels"
+  },
+  {
+   "id": "GHSA-rxw2-pc8j-vxwm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-52830"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "fast-mcp-telegram",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.19.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-02",
+   "summary": "fast-mcp-telegram: Bearer token path traversal bypasses reserved Telegram session protection"
+  },
+  {
+   "id": "GHSA-v2f8-6655-7grj",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-114108"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "vibe-trading-ai",
+     "ranges": [
+      {
+       "introduced": "0.1.0",
+       "fixed": "0.1.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-02",
+   "summary": "Vibe-Trading FastAPI endpoints permit unauthenticated access, file upload, and an RCE chain"
+  },
+  {
+   "id": "GHSA-v2wp-frmc-5q3v",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55166"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lemur",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.9.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-25",
+   "summary": "Lemur: ACME SSRF + creator-equality IDOR lead to AWS IAM/PKI compromise"
+  },
+  {
+   "id": "GHSA-v4jc-pm6r-3vj8",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-47103"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "python-statemachine",
+     "ranges": [
+      {
+       "introduced": "3.0.0",
+       "fixed": "3.2.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "python-statemachine SCXML <data expr> Eval Injection"
+  },
+  {
+   "id": "GHSA-v5ff-9q35-q26f",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-48519"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.9.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-16",
+   "summary": "Langflow: Unauthenticated RCE in Shareable Playgrounds"
+  },
+  {
+   "id": "GHSA-v9pv-5gc8-w2m6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-96639"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pillow",
+     "ranges": [
+      {
+       "introduced": "11.0.0",
+       "fixed": "13.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-22",
+   "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions"
+  },
+  {
+   "id": "GHSA-v798-mcc6-2m3m",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-7873"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "1.0.0",
+       "fixed": "1.10.1.rc0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-30",
+   "summary": "Langflow: Code Injection Vulnerability in Code Validation Endpoint"
+  },
+  {
+   "id": "GHSA-w3fx-mc44-mf6j",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-45018"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "chainlit",
+     "ranges": [
+      {
+       "introduced": "2.4.0rc0",
+       "fixed": "2.12.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-25",
+   "summary": "Chainlit has command injection via MCP stdio transport that allows unauthenticated remote code execution"
+  },
+  {
+   "id": "GHSA-w5f2-9q9c-ff4h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-105192"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "lmcache",
+     "ranges": [
+      {
+       "introduced": "0.3.9",
+       "fixed": "0.5.6"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-16",
+   "summary": "LMCache: Remote code execution via unsafe deserialization in multiprocess mode transport"
+  },
+  {
+   "id": "GHSA-w794-rj3p-xv45",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-105697"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "1.1.2",
+       "fixed": "1.10.3"
+      }
+     ]
+    },
+    {
+     "name": "langflow-base",
+     "ranges": [
+      {
+       "introduced": "0.1.2",
+       "fixed": "0.10.3"
+      }
+     ]
+    },
+    {
+     "name": "lfx",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.10.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-07",
+   "summary": "Langflow: OS command injection (RCE) via arbitrary command in MCP stdio server configuration"
+  },
+  {
+   "id": "GHSA-w889-685w-c8fh",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-112900"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "pillow",
+     "ranges": [
+      {
+       "introduced": "2.6.0",
+       "fixed": "13.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-10-21",
+   "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE"
+  },
+  {
+   "id": "GHSA-wrhw-j3f9-8vc6",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-77244"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-atlassian",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "0.22.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-22",
+   "summary": "[mcp-atlassian] Authentication bypass in HTTP transport: AtlassianOpaqueTokenVerifier accepts any non-empty token"
+  },
+  {
+   "id": "GHSA-wx4m-69m9-gx3m",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-91130"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "homeassistant",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2026.7.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-22",
+   "summary": "Home Assistant: XSS in Statistics Graph Card"
+  },
+  {
+   "id": "GHSA-x2rj-828p-hx9m",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61539"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "xinference",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.7.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-21",
+   "summary": "Xinference vulnerable to remote code execution via unsafe `eval()` in Llama3 tool-call parsing"
+  },
+  {
+   "id": "GHSA-x5g3-w747-2h8q",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55248"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "plone-app-portlets",
+     "ranges": [
+      {
+       "introduced": "7.0.0",
+       "fixed": "7.0.2"
+      }
+     ]
+    },
+    {
+     "name": "plone-app-portlets",
+     "ranges": [
+      {
+       "introduced": "6.0.0",
+       "fixed": "6.0.4"
+      }
+     ]
+    },
+    {
+     "name": "plone-app-portlets",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "5.0.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-28",
+   "summary": "plone.app.portlets vulnerable to denial of service via RSS feed portlet"
+  },
+  {
+   "id": "GHSA-x8cv-xmq7-p8xp",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57118"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonaiagents",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI AgentTeam.launch exposes unauthenticated remote agent listing and invocation endpoints"
+  },
+  {
+   "id": "GHSA-x8q7-6c7m-52gw",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-128138"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nltk",
+     "ranges": [
+      {
+       "introduced": "3.10.3",
+       "fixed": "3.10.4"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-19",
+   "summary": "NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments"
+  },
+  {
+   "id": "GHSA-x99w-6fgc-pmfw",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-79657"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "nltk",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.10.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-08",
+   "summary": "NLTK: Allowlisted pickle loaders still permit code execution in current source"
+  },
+  {
+   "id": "GHSA-x223-p2gf-v735",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-55450"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "langflow",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.9.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-17",
+   "summary": "Langflow: Unauthenticated file upload leads to DoS (space exhaustion) and information leak"
+  },
+  {
+   "id": "GHSA-x227-pf99-vffg",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-57123"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "praisonaiagents",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.6.59"
+      }
+     ]
+    }
+   ],
+   "published": "2026-06-18",
+   "summary": "PraisonAI: MCP SSE transport binds 0.0.0.0 with no authentication and no Origin validation; bundled SecurityConfig is never wired in"
+  },
+  {
+   "id": "GHSA-x585-4vv8-2mh2",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-100397"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "rucio",
+     "ranges": [
+      {
+       "introduced": "1.14.0.post1",
+       "fixed": "35.9.1"
+      }
+     ]
+    },
+    {
+     "name": "rucio",
+     "ranges": [
+      {
+       "introduced": "36.0.0rc1",
+       "fixed": "38.6.1"
+      }
+     ]
+    },
+    {
+     "name": "rucio",
+     "ranges": [
+      {
+       "introduced": "39.0.0rc1",
+       "fixed": "40.4.2"
+      }
+     ]
+    },
+    {
+     "name": "rucio",
+     "ranges": [
+      {
+       "introduced": "41.0.0rc1",
+       "fixed": "41.1.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-11-13",
+   "summary": "Rucio: Unauthenticated administrator impersonation through SSH challenge tokens"
+  },
+  {
+   "id": "GHSA-xcw4-53cc-hv32",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-59163"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mnemosyne-memory",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.10.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-18",
+   "summary": "Mnemosyne has JWT signature verification bypass sync server that allows authentication bypass"
+  },
+  {
+   "id": "GHSA-xhhm-f6hp-2qwj",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-61594"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "djust",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-09-16",
+   "summary": "djust has an authorization bypass on the WebSocket/SSE mount path"
+  },
+  {
+   "id": "GHSA-xm98-3vcf-fph7",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-53710"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "mcp-contextforge-gateway",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "1.0.2"
+      }
+     ]
+    }
+   ],
+   "published": "2026-08-24",
+   "summary": "mcp-contextforge-gateway has RestrictedPython sandbox bypass via getattr builtin in python_sandbox_server"
   }
  ]
 }

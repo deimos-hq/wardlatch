@@ -387,12 +387,6 @@
    "reviewBy": "2027-05-14"
   },
   {
-   "key": "CVE-2026-133469",
-   "reason": "self-hosted server, appliance or CMS (Vates Xen Orchestra) with no Wardlatch check; out of scope — Wardlatch checks a developer's own Mac/Linux machine (D2, owner confirmed 2026-12-07)",
-   "runsOn": "server",
-   "reviewBy": "2027-06-23"
-  },
-  {
    "key": "CVE-2026-133968",
    "reason": "self-hosted server, appliance or CMS (Project MONAI Label) with no Wardlatch check; out of scope — Wardlatch checks a developer's own Mac/Linux machine (D2, owner confirmed 2026-12-07)",
    "runsOn": "server",

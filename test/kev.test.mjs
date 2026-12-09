@@ -60,8 +60,9 @@ test('K2 an incident whose CVE CISA lists carries exactly that row; one CISA doe
   // phase 2 part 9 (9 Dec 2026): tomcat-2026-08 (CVE-2026-34486)
   // phase 2 part 10 (9 Dec 2026): gitea-2026-08 (CVE-2026-60004)
   // phase 2 part 11 (9 Dec 2026): teamcity-2026-08 and kestra-2026-09 (judged by image tag)
-  assert.equal(carried, 43);
-  assert.deepEqual(Object.keys(SNAP.listed).sort(), ['brotli-2026-10', 'chrome-2026-11', 'gitea-2026-08', 'gitlab-2026-10', 'gpustack-2026-11', 'kestra-2026-09', 'langflow-2026-08', 'linux-kernel', 'litellm-2026-11', 'macos-2026-11', 'mlflow-2026-08', 'php-2026-10', 'plex-2026-10', 'ray-2026-08', 'screenconnect-2026-09', 'sshole-2026-11', 'starlette-2026-06', 'strapi-2026-10', 'teamcity-2026-08', 'tomcat-2026-08', 'wordpress-core-2026-11']);
+  // phase 3 (9 Dec 2026): ghsa-critical carries Xen Orchestra's (CVE-2026-133469, through its npm package; declined as a server until then)
+  assert.equal(carried, 44);
+  assert.deepEqual(Object.keys(SNAP.listed).sort(), ['brotli-2026-10', 'chrome-2026-11', 'ghsa-critical', 'gitea-2026-08', 'gitlab-2026-10', 'gpustack-2026-11', 'kestra-2026-09', 'langflow-2026-08', 'linux-kernel', 'litellm-2026-11', 'macos-2026-11', 'mlflow-2026-08', 'php-2026-10', 'plex-2026-10', 'ray-2026-08', 'screenconnect-2026-09', 'sshole-2026-11', 'starlette-2026-06', 'strapi-2026-10', 'teamcity-2026-08', 'tomcat-2026-08', 'wordpress-core-2026-11']);
 });
 
 test('K3 the line names CISA\'s vendor and product (Google Brotli, not Node.js), both dates and the catalog link', () => {

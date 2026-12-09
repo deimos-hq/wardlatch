@@ -13,6 +13,16 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
 
 ### Added
 
+- **Phase 3, beyond CVEs: GitHub's critical advisories.** A coverage source `osv-ghsa` (read from the same two OSV
+  archives in the same pass): GitHub's npm and PyPI advisories in the window that GitHub rates critical or whose CVE is
+  in CISA's catalog, 304 of them (the owner's choice, 9 Dec 2026: the rule Linux uses; high and lower are a general
+  dependency audit, left to `npm audit` and `pip-audit`). A generated incident `ghsa-critical` names the 296 no other
+  incident names: a lockfile pin inside an affected range is EXPOSED, each range naming its own advisory. Pre-release
+  bounds are read as their release and post-release fixes as after it; a range with no end is every release from its
+  start, never "before nothing"; a bound the generator cannot read stops it. A lockfile range with a last affected
+  release and no fix no longer says "fixed in undefined". An advisory is named by its GHSA id or by one of its CVE
+  numbers; Xen Orchestra's CVE-2026-133469, declined as a server product, is now named through its npm package.
+
 - **Phase 3, beyond CVEs: malicious packages.** A coverage source `osv-malicious` (OSV's MAL- records for npm and
   PyPI, both archives read whole: 12,923 records in the window) and a generated incident `malicious-packages` that
   names every one: EXPOSED for a listed release (or any release when the record says every release; an open range

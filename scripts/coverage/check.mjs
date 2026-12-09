@@ -22,7 +22,7 @@ export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const SNAPSHOT = join(ROOT, 'test', 'support', 'fixtures', 'coverage-snapshot.json');
 export const DECLINED = join(ROOT, 'scripts', 'coverage', 'declined.json');
 export const INCIDENTS = join(ROOT, 'lib', 'incidents');
-export const SOURCES = ['apple-macos', 'cisa-kev', 'cert-vu', 'osv-ubuntu', 'osv-malicious'];
+export const SOURCES = ['apple-macos', 'cisa-kev', 'cert-vu', 'osv-ubuntu', 'osv-malicious', 'osv-ghsa'];
 export const MAX_AGE_DAYS = 31;
 /** Where a declined item's flawed code runs: a server or appliance, the machine a person uses (an app, agent, desktop or
  *  the OS itself), both, or not yet known. */
@@ -131,6 +131,15 @@ export function items(snapshot) {
   for (const m of snapshot.malicious ?? []) {
     out.set(m.id, { key: m.id, source: 'osv-malicious', component: `${m.ecosystem} ${m.packages.map((p) => p.name).join(', ')}`, impact: 'a package OSV lists as malicious', classes: new Set(['malicious']), releases: [] });
   }
+  // GitHub's advisories for npm and PyPI rated critical or in CISA's catalog (scripts/coverage/ghsa.mjs): one item per
+  // advisory, keyed by its GHSA id, named by that id or one of its CVE numbers. One advisory can be in both archives.
+  for (const g of snapshot.ghsa ?? []) {
+    const it = out.get(g.id);
+    const classes = ['dependency', ...(g.kev ? ['exploited'] : [])];
+    const component = `${g.ecosystem} ${g.packages.map((p) => p.name).join(', ')}`;
+    if (it) { for (const c of classes) it.classes.add(c); it.component += `; ${component}`; continue; }
+    out.set(g.id, { key: g.id, aliases: g.cves, source: 'osv-ghsa', component, impact: `GitHub rates it ${g.severity.toLowerCase() || 'unrated'}${g.kev ? ', in CISA\'s catalog' : ''}${g.cves.length ? ` (${g.cves.join(', ')})` : ''}`, classes: new Set(classes), releases: [] });
+  }
   return [...out.values()].map((i) => ({ ...i, classes: [...i.classes].sort() }));
 }
 
@@ -149,6 +158,18 @@ export function incomplete(snapshot, today) {
       if (!(x.entries > 0) || x.entries !== x.records) why.push(`osv-malicious: the ${eco} archive holds ${x.entries} entries and ${x.records} records were read`);
       const kept = (snapshot.malicious ?? []).filter((i) => i.ecosystem === eco).length;
       if (kept !== x.inScope) why.push(`osv-malicious: ${kept} ${eco} records kept, ${x.inScope} were in scope`);
+    }
+  }
+  const g = src.get('osv-ghsa');
+  if (g) {
+    // the same two archives, read for GitHub's advisories: each read to its end, every advisory in scope kept
+    const arch = new Map((g.archives ?? []).map((x) => [x.ecosystem, x]));
+    for (const eco of ['npm', 'PyPI']) {
+      const x = arch.get(eco);
+      if (!x) { why.push(`osv-ghsa: the ${eco} archive was not read`); continue; }
+      if (!(x.entries > 0) || x.entries !== x.records) why.push(`osv-ghsa: the ${eco} archive holds ${x.entries} entries and ${x.records} records were read`);
+      const kept = (snapshot.ghsa ?? []).filter((i) => i.ecosystem === eco).length;
+      if (kept !== x.inScope) why.push(`osv-ghsa: ${kept} ${eco} advisories kept, ${x.inScope} were in scope`);
     }
   }
   const a = src.get('apple-macos');
@@ -193,11 +214,13 @@ export function incomplete(snapshot, today) {
   return why;
 }
 
-/** Every CVE number, and every OSV MAL- id (phase 3), named in an incident file: Map id → [incident ids]. */
+/** An id an item can be named by: a CVE number, an OSV MAL- id or a GitHub advisory id (phase 3). */
+export const ID_RE = /CVE-\d{4}-\d{4,}|MAL-\d{4}-\d+|GHSA-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{4}/g;
+/** Every CVE number, OSV MAL- id and GHSA id named in an incident file: Map id → [incident ids]. */
 export function namedCves(dir = INCIDENTS) {
   const named = new Map();
   for (const f of readdirSync(dir).filter((n) => n.endsWith('.json')).sort()) {
-    for (const c of new Set(readFileSync(join(dir, f), 'utf8').match(/CVE-\d{4}-\d{4,}|MAL-\d{4}-\d+/g) ?? [])) named.set(c, [...(named.get(c) ?? []), f.replace(/\.json$/, '')]);
+    for (const c of new Set(readFileSync(join(dir, f), 'utf8').match(ID_RE) ?? [])) named.set(c, [...(named.get(c) ?? []), f.replace(/\.json$/, '')]);
   }
   return named;
 }
@@ -225,8 +248,10 @@ export function check({ snapshot, named, declined, today }) {
   }
   const res = { named: [], declined: [], gaps: [] };
   for (const i of inScope) {
-    const cve = /^(CVE|MAL)-/.test(i.key) ? i.key : '';
-    if (cve && named.has(cve)) res.named.push({ ...i, incidents: named.get(cve) });
+    // an item is named by its own id, or (a GitHub advisory) by one of its CVE numbers: an incident that names the CVE
+    // covers the advisory that carries it
+    const cve = [i.key, ...(i.aliases ?? [])].find((k) => /^(CVE|MAL|GHSA)-/.test(k) && named.has(k)) ?? '';
+    if (cve) res.named.push({ ...i, incidents: named.get(cve) });
     else if (dec.has(i.key)) res.declined.push({ ...i, decline: dec.get(i.key) });
     else res.gaps.push(i);
   }
@@ -251,6 +276,7 @@ export function report(r) {
   out.push(`sources read (snapshot of ${r.read}, window from ${r.since}):`);
   const said = (s) => (s.id === 'apple-macos' ? `(index rows ${s.indexRows}, back to ${s.indexOldest}; ${s.macReleasesInWindow ?? s.macosReleasesInWindow} Mac releases read in the window${Array.isArray(s.skipped) ? `, ${s.skipped.length} rows for other Apple devices skipped` : ""})`
     : s.id === 'osv-ubuntu' ? `(${s.records} of ${s.entries} records read; ${s.inScope} in scope: the kernel or a desktop package, Ubuntu priority high or critical, or in CISA's catalog)`
+    : s.id === 'osv-ghsa' ? `(${(s.archives ?? []).map((x) => `${x.ecosystem}: ${x.records} of ${x.entries} records read, ${x.inScope} GitHub advisories in the window rated critical or in CISA's catalog`).join('; ')})`
     : s.id === 'osv-malicious' ? `(${(s.archives ?? []).map((x) => `${x.ecosystem}: ${x.records} of ${x.entries} records read, ${x.inScope} MAL- records in the window`).join('; ')})`
     : s.id === 'cert-vu' ?`(${s.months?.length} monthly listings, ${s.months?.[0]} to ${s.months?.at(-1)}; ${s.notesRead} notes read, ${s.inClass} in the equivalence class)`
       : `(catalog ${s.catalogVersion}, ${s.read} of ${s.count} rows read; ${s.inWindow} added in the window)`);
