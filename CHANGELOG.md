@@ -13,6 +13,13 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
 
 ### Added
 
+- **Phase 3, beyond CVEs: malicious packages.** A coverage source `osv-malicious` (OSV's MAL- records for npm and
+  PyPI, both archives read whole: 12,923 records in the window) and a generated incident `malicious-packages` that
+  names every one: EXPOSED for a listed release (or any release when the record says every release; an open range
+  from the first release wins over a version list, as OSV reads it), REVIEW for another release of a listed name,
+  never SAFE. The `lockfiles` check now walks Python lockfiles too when an incident has a PyPI rule; lockfile readers
+  look names up in a Set. The daily sweep files one issue for all malicious-record gaps, as it does for Ubuntu's.
+
 - **Linux kernel on Ubuntu** (`linux-kernel`): the running kernel, read from `/proc/version_signature`, against
   Ubuntu's own fixed version for its kernel package, for the 2,044 kernel flaws Ubuntu rates high or critical (or CISA
   lists as exploited: two) published since 9 Jun 2026, in every standard Ubuntu release from 16.04 to 26.10 and every

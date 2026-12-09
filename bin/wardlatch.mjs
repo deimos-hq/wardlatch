@@ -929,18 +929,26 @@ for (const inc of chosen) {
     // Read-only: the lockfiles of the projects under the folders searched, as text (lib/lockfiles.mjs). Nothing in a
     // project is run or imported, node_modules is not opened, and no registry is asked.
     const denied = [...lockedRoots], links = [], deep = [];
-    const found = lockfilesUnder(searchable, LOCK_DEPTH, denied, links, { deep });
+    // npm's lockfiles, and (phase 3, malicious-packages) Python's when the incident has a PyPI rule: each walk once
+    const walks = [[inc.lockfiles, undefined], ...(inc.pyLockfiles ? [[inc.pyLockfiles, pyLockKind]] : [])].filter(([rule]) => rule);
+    const found = [];
     const read = [];
-    for (const f of found) {
-      const r = checkLockfile(f, inc.lockfiles);
-      if (r.read) read.push(f.path);
-      for (const row of r.rows) {
-        results.push({ incident: inc.id, kind: 'lockfile', file: f.path, ...row });
-        print(row.status, `${row.what}  ${short(f.path)}`);
-        note({ EXPOSED: '31', SAFE: '2' }[row.status] ?? '33', row.reason);
-        if (row.status === 'EXPOSED') note('2', `fix: ${row.fix}`);
+    for (const [rule, kindOf] of walks) {
+      const these = lockfilesUnder(searchable, LOCK_DEPTH, denied, links, { deep, ...(kindOf ? { kindOf } : {}) });
+      found.push(...these);
+      for (const f of these) {
+        const r = checkLockfile(f, rule);
+        if (r.read) read.push(f.path);
+        for (const row of r.rows) {
+          results.push({ incident: inc.id, kind: 'lockfile', file: f.path, ...row });
+          print(row.status, `${row.what}  ${short(f.path)}`);
+          note({ EXPOSED: '31', SAFE: '2' }[row.status] ?? '33', row.reason);
+          if (row.status === 'EXPOSED' || (row.status === 'REVIEW' && row.fix)) note('2', `fix: ${row.fix}`);
+        }
       }
     }
+    // a folder closed to both walks is listed once
+    for (const l of [denied, links, deep]) l.splice(0, l.length, ...new Set(l));
     gaps(results, inc, 'lockfile', denied, { links, deep, levels: LOCK_DEPTH });
     const files = (n) => `${n} lockfile${n === 1 ? '' : 's'}`;
     // nothing pinned, nothing unread and no folder closed: the all-clear names the folders walked and every lockfile read

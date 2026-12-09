@@ -37,6 +37,7 @@ export function lintText(file, text) {
  */
 export const CLASSIFIED = [
   ['lib/lockfiles.mjs', "const name = typeof e.name === 'string' ? e.name", 'harmless', 'e is a package entry inside a lockfile (its JSON "name" field), not a file on disk'],
+  ['lib/lockfiles.mjs', 'names.has(', 'harmless', 'package names read from a lockfile\'s text against an incident\'s list (a Set, for the malicious-package lists): names in a file, not files on disk'],
   ['lib/macos.mjs', 'v.held.includes(x.name)', 'harmless', 'certificate names read from a trust store, not files on disk'],
   ['lib/owners.mjs', 'names.has(70)', 'harmless', 'a map of user ids, not file names'],
   ['lib/brotli.mjs', 'PACKAGE_DIRS.has(e.name)', 'harmless', 'a skip list: a folder named in another spelling is walked, never skipped'],

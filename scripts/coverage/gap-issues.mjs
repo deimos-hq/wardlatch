@@ -62,6 +62,20 @@ export function ubuntuBody(gs, { read, since } = {}) {
   ].join('\n');
 }
 
+/** OSV's malicious-package records (phase 3): dozens a day, settled by one regeneration, so they share one issue too. */
+export const MALICIOUS_KEY = 'osv-malicious';
+export const maliciousOnly = (g) => g.source === 'osv-malicious';
+export function maliciousBody(gs, { read, since } = {}) {
+  return [
+    `The daily coverage sweep (snapshot read ${read ?? '?'}, window from ${since ?? '?'}) found ${gs.length} record${gs.length === 1 ? '' : 's'} in OSV's malicious-package data (npm and PyPI) that the malicious-packages incident does not name yet. OSV publishes such records every day, so they are held here in one issue rather than one each.`,
+    '',
+    ...gs.slice(0, 100).map((g) => `- ${g.key}: ${g.component}`),
+    ...(gs.length > 100 ? [`- and ${gs.length - 100} more`] : []),
+    '',
+    'Next: regenerate the list and commit it: `node scripts/coverage/refresh.mjs`, then `node scripts/coverage/malicious-incident.mjs` (docs/COVERAGE-PROTOCOL.md). This issue is reopened by the sweep while any such record stays a gap.',
+  ].join('\n');
+}
+
 export function plan(result, existing) {
   if (!result?.complete) throw new Error(`the coverage check was not a complete read (${(result?.why ?? ['no result']).join('; ')}): no issues filed`);
   const find = (key) => existing.find((i) => typeof i.title === 'string' && i.title.startsWith(prefixOf(key)));
@@ -72,7 +86,9 @@ export function plan(result, existing) {
   };
   const grouped = classFirst((result.gaps ?? []).filter(ubuntuOnly));
   const one = grouped.length ? [act(UBUNTU_KEY, `Coverage gap: ${UBUNTU_KEY} (${grouped.length} item${grouped.length === 1 ? '' : 's'}, linux)`, ubuntuBody(grouped, result))] : [];
-  return [...one, ...classFirst((result.gaps ?? []).filter((g) => !ubuntuOnly(g))).map((g) => {
+  const mal = classFirst((result.gaps ?? []).filter(maliciousOnly));
+  if (mal.length) one.push(act(MALICIOUS_KEY, `Coverage gap: ${MALICIOUS_KEY} (${mal.length} record${mal.length === 1 ? '' : 's'}, malicious)`, maliciousBody(mal, result)));
+  return [...one, ...classFirst((result.gaps ?? []).filter((g) => !ubuntuOnly(g) && !maliciousOnly(g))).map((g) => {
     return act(g.key, titleOf(g), bodyOf(g, result));
   })];
 }

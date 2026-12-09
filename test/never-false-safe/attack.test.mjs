@@ -297,7 +297,7 @@ test('Am mutation proof: A1, A3, A5, A6 and A7/A8 fail on planted mutations of l
     assert.deepEqual(cl({ path: p, kind }, RSC), { read: true, rows: [] }, 'mutant survived: A7 (yarn)');
     caught.push('A7 yarn');
   }
-  get = await mutatedLib(T.dir, 'lockfiles.mjs', "if (at && name !== at && names.includes(at)) pins.push({ name: at, version: '' });", '');
+  get = await mutatedLib(T.dir, 'lockfiles.mjs', "if (at && name !== at && names.has(at)) pins.push({ name: at, version: '' });", '');
   {
     const { checkLockfile: cl } = await get('lockfiles.mjs');
     const [kind, name, text] = CASES['npm v3: react-server-dom-webpack installed from a fork'];
