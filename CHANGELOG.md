@@ -11,6 +11,8 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-12
+
 ### Added
 
 - **`solarwinds-whd-2026-12`: SolarWinds Web Help Desk, CVE-2025-26399** (unauthenticated AjaxProxy code execution,
@@ -41,6 +43,24 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
   generated incidents regenerated from it, so `malicious-packages` names 25 new OSV malicious packages and
   `linux-kernel` now names CVE-2026-43284 (Dirty Frag) itself. PAN-OS CVE-2026-0342 and FortiAnalyzer/FortiManager
   CVE-2026-147577 are declined as network appliances, and IIS CVE-2026-105519 as a Windows product.
+
+- **`vite-2026-12`: Vite, CVE-2026-140097** (CISA KEV since 11 Dec 2026, due 14 Dec): anyone who can reach a Vite
+  dev server can run code on it. Read from lockfiles: vite 4.0.0 up to 6.4.6, 7.3.8, 8.1.7, 8.2.6 or 8.3.7, and
+  vite-plus below 1.5.1. The ranges come from Vite's own advisory, GHSA-p4f5-76q4-ffq7, because it is a repository
+  advisory that is not in GitHub's Advisory Database, so `npm audit` reports nothing for it (checked 12 Dec 2026: 18
+  advisories against vite 6.0.0, none of them this one; none against 8.3.6). The advisory names 8.2.5 as fixed, but
+  8.2.5 was never published to npm; the fix text says 8.2.6. A dev server is only reachable when started with
+  `--host` or `server.host`.
+- **`cpython-ssl-2026-12`: Python's ssl module, CVE-2026-19553 (PSF-2026-44) and CVE-2026-19552**, a new kind of check
+  (`pyssl`) that asks each Python how it behaves rather than which version it reports, because Apple patches
+  `/usr/bin/python3` without changing its version. Offline (memory buffers, no connection), run with `-I -S` and no
+  proxy or CA settings; a control call must succeed or the copy is UNKNOWN; every Python it does not run gets its own
+  line with the command to check it by hand. On a Mac running macOS 27.2.1, 12 Dec 2026: Apple's 3.9.6 and
+  python.org's 3.14.6 fail both, Homebrew's 3.15.0 fails CVE-2026-19552 only.
+- **A test of its own for `pyca-cryptography-2026-03`**, the one incident that had none: the edges of each range,
+  a look-alike package name, and that the ranges match the advisory.
+- **Coverage gap round of 12 Dec 2026.** Both snapshots refreshed to KEV catalog 2026.12.11; the generated incidents
+  regenerated (`linux-kernel` now 2,153 CVEs). The decline of CVE-2026-10520 is removed: it left the window.
 
 ## [1.0.0] - 2026-12-10
 
@@ -2968,7 +2988,8 @@ Published 05:14 UTC. npm `gitHead`: `4d4f295`. The first release.
 npm also lists `0.0.0-stage` (21 October, 05:13 UTC), a 331-byte, two-file placeholder from npm's staged publishing,
 described on npm as a "Temporary package placeholder". It is not a release and holds none of Wardlatch's code.
 
-[Unreleased]: https://github.com/deimos-hq/wardlatch/compare/v1.0.0...main
+[Unreleased]: https://github.com/deimos-hq/wardlatch/compare/v1.0.1...main
+[1.0.1]: https://github.com/deimos-hq/wardlatch/releases/tag/v1.0.1
 [1.0.0]: https://github.com/deimos-hq/wardlatch/releases/tag/v1.0.0
 [0.1.19]: https://github.com/deimos-hq/wardlatch/releases/tag/v0.1.19
 [0.1.18]: https://github.com/deimos-hq/wardlatch/releases/tag/v0.1.18
