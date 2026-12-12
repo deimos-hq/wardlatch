@@ -200,12 +200,6 @@
    "reviewBy": "2027-02-11"
   },
   {
-   "key": "CVE-2026-10520",
-   "reason": "network appliance, device firmware or hypervisor: not software on the Mac or Linux machine Wardlatch checks",
-   "runsOn": "server",
-   "reviewBy": "2027-03-27"
-  },
-  {
    "key": "CVE-2026-106931",
    "reason": "network appliance, device firmware or hypervisor: not software on the Mac or Linux machine Wardlatch checks",
    "runsOn": "server",

@@ -1,0 +1,52 @@
+{
+  "id": "vite-2026-12",
+  "type": "lockfiles",
+  "title": "Vite 4.0.0 to before 6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7: anyone who can reach a dev server can run code on it (CVE-2026-140097)",
+  "date": "2026-12-11",
+  "fixPublished": {
+    "date": "2026-11-10",
+    "source": "Vite's advisory GHSA-p4f5-76q4-ffq7, published 10 Nov 2026 on its repository (fixed in 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7; vite-plus 1.5.1)"
+  },
+  "kev": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendorProject": "Vite",
+      "product": "Vite",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14"
+    }
+  ],
+  "summary": "Vite's advisory GHSA-p4f5-76q4-ffq7 (CVE-2026-140097, critical, CWE-116): through the `__vite-browser-external` virtual module, an unauthenticated caller who can reach a Vite dev server can inject code through crafted module identifiers and run it on that machine. Affected: vite from 4.0.0 through 6.4.5, 7.0.0 through 7.3.7, 8.0.0 through 8.1.6, 8.2.0 through 8.2.4 and 8.3.0 through 8.3.6, and vite-plus through 1.5.0. CISA added it to its catalog of exploited flaws on 11 Dec 2026. On 12 Dec 2026 the advisory was not yet in GitHub's reviewed advisory database, so `npm audit` did not report it (checked with a lockfile pinning vite 8.3.6); the ranges here are taken from Vite's own advisory. Wardlatch reads the version a project's lockfile pins; it does not contact a dev server.",
+  "advisory": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140097",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+  ],
+  "lockfiles": {
+    "packages": [
+      {
+        "name": "vite",
+        "source": "Vite's advisory GHSA-p4f5-76q4-ffq7, CVE-2026-140097, which CISA lists as exploited",
+        "ranges": [
+          { "introduced": "4.0.0", "fixed": "6.4.6" },
+          { "introduced": "7.0.0", "fixed": "7.3.8" },
+          { "introduced": "8.0.0", "fixed": "8.1.7" },
+          { "introduced": "8.2.0", "fixed": "8.2.5" },
+          { "introduced": "8.3.0", "fixed": "8.3.7" }
+        ],
+        "fix": "Update vite to the fixed release of its line (6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7) or later and install. Until then, do not expose the dev server: drop `--host` and `server.host`, so it listens on this machine only. If a dev server was reachable from a network, treat that machine as compromised: rotate the keys and tokens it could read (.env files, cloud credentials, GitHub and AI API tokens)."
+      },
+      {
+        "name": "vite-plus",
+        "source": "Vite's advisory GHSA-p4f5-76q4-ffq7, CVE-2026-140097, which CISA lists as exploited",
+        "ranges": [
+          { "introduced": "0.0.0", "fixed": "1.5.1" }
+        ],
+        "fix": "Update vite-plus to 1.5.1 or later and install. Until then, do not expose its dev server to a network. If it was reachable, rotate the keys and tokens that machine could read."
+      }
+    ]
+  },
+  "safeText": "no lockfile pins vite or vite-plus in a range Vite's advisory names",
+  "notCovered": "What is installed in node_modules or running now (a lockfile says what an install would fetch); a project with no lockfile; a copy of Vite bundled inside another tool; whether a dev server is reachable from a network, which this check does not test; Bun's lockfiles, which are named and not read."
+}

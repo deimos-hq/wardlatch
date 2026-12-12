@@ -64,8 +64,9 @@ test('K2 an incident whose CVE CISA lists carries exactly that row; one CISA doe
   // sweep of 9 Dec 2026: CISA listed a third kernel flaw (CVE-2026-52910, BPF reuseport), already named by linux-kernel
   // 11 Dec 2026: solarwinds-whd-2026-12 (CVE-2025-26399, listed 9 Mar 2026, before the sweep's window)
   // coverage gap round of 11 Dec 2026: teamcity-2026-12 (CVE-2026-136858, listed 10 Dec 2026)
-  assert.equal(carried, 47);
-  assert.deepEqual(Object.keys(SNAP.listed).sort(), ['brotli-2026-10', 'chrome-2026-11', 'ghsa-critical', 'gitea-2026-08', 'gitlab-2026-10', 'gpustack-2026-11', 'kestra-2026-09', 'langflow-2026-08', 'linux-kernel', 'litellm-2026-11', 'macos-2026-11', 'mlflow-2026-08', 'php-2026-10', 'plex-2026-10', 'ray-2026-08', 'screenconnect-2026-09', 'solarwinds-whd-2026-12', 'sshole-2026-11', 'starlette-2026-06', 'strapi-2026-10', 'teamcity-2026-08', 'teamcity-2026-12', 'tomcat-2026-08', 'wordpress-core-2026-11']);
+  // coverage gap #113 (12 Dec 2026): vite-2026-12 (CVE-2026-140097, listed 11 Dec 2026)
+  assert.equal(carried, 48);
+  assert.deepEqual(Object.keys(SNAP.listed).sort(), ['brotli-2026-10', 'chrome-2026-11', 'ghsa-critical', 'gitea-2026-08', 'gitlab-2026-10', 'gpustack-2026-11', 'kestra-2026-09', 'langflow-2026-08', 'linux-kernel', 'litellm-2026-11', 'macos-2026-11', 'mlflow-2026-08', 'php-2026-10', 'plex-2026-10', 'ray-2026-08', 'screenconnect-2026-09', 'solarwinds-whd-2026-12', 'sshole-2026-11', 'starlette-2026-06', 'strapi-2026-10', 'teamcity-2026-08', 'teamcity-2026-12', 'tomcat-2026-08', 'vite-2026-12', 'wordpress-core-2026-11']);
 });
 
 test('K3 the line names CISA\'s vendor and product (Google Brotli, not Node.js), both dates and the catalog link', () => {
