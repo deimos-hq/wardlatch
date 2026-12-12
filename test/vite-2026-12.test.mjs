@@ -41,7 +41,7 @@ test('VT1 the last affected release of every line is EXPOSED, with exit code 1',
 });
 
 test('VT2 each fix, and releases before the range, are not EXPOSED', () => {
-  for (const v of ['3.2.11', '6.4.6', '7.3.8', '8.1.7', '8.2.5', '8.3.7', '8.4.0', '9.0.0']) assert.ok(!run('vite', v).exposed, `vite ${v}`);
+  for (const v of ['3.2.11', '6.4.6', '7.3.8', '8.1.7', '8.2.5', '8.2.6', '8.3.7', '8.4.0', '9.0.0']) assert.ok(!run('vite', v).exposed, `vite ${v}`);
 });
 
 test('VT3 vite-plus through 1.5.0 is EXPOSED; 1.5.1 is not; a look-alike name is not read as vite', () => {

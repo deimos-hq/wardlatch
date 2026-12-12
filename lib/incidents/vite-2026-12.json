@@ -1,11 +1,11 @@
 {
   "id": "vite-2026-12",
   "type": "lockfiles",
-  "title": "Vite 4.0.0 to before 6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7: anyone who can reach a dev server can run code on it (CVE-2026-140097)",
+  "title": "Vite 4.0.0 to before 6.4.6, 7.3.8, 8.1.7, 8.2.6 or 8.3.7: anyone who can reach a dev server can run code on it (CVE-2026-140097)",
   "date": "2026-12-11",
   "fixPublished": {
     "date": "2026-11-10",
-    "source": "Vite's advisory GHSA-p4f5-76q4-ffq7, published 10 Nov 2026 on its repository (fixed in 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7; vite-plus 1.5.1)"
+    "source": "Vite's advisory GHSA-p4f5-76q4-ffq7, published 10 Nov 2026 on its repository (fixed in 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7; vite-plus 1.5.1). 8.2.5 was never published to npm: on that line the first fixed release on npm is 8.2.6 (9 Nov 2026), checked 12 Dec 2026"
   },
   "kev": [
     {
@@ -35,7 +35,7 @@
           { "introduced": "8.2.0", "fixed": "8.2.5" },
           { "introduced": "8.3.0", "fixed": "8.3.7" }
         ],
-        "fix": "Update vite to the fixed release of its line (6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7) or later and install. Until then, do not expose the dev server: drop `--host` and `server.host`, so it listens on this machine only. If a dev server was reachable from a network, treat that machine as compromised: rotate the keys and tokens it could read (.env files, cloud credentials, GitHub and AI API tokens)."
+        "fix": "Update vite to the fixed release of its line (6.4.6, 7.3.8, 8.1.7, 8.2.6 or 8.3.7) or later and install. Until then, do not expose the dev server: drop `--host` and `server.host`, so it listens on this machine only. If a dev server was reachable from a network, treat that machine as compromised: rotate the keys and tokens it could read (.env files, cloud credentials, GitHub and AI API tokens)."
       },
       {
         "name": "vite-plus",

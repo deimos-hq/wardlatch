@@ -1,0 +1,20 @@
+{
+  "id": "cpython-ssl-2026-12",
+  "type": "pyssl",
+  "title": "Python's ssl module asked directly: a TLS connection with no hostname checks none (CVE-2026-19553), and get_server_certificate never checks the host (CVE-2026-19552)",
+  "date": "2026-12-12",
+  "fixPublished": {
+    "date": "2026-09-30",
+    "source": "the Python Software Foundation's advisory PSF-2026-44 (CVE-2026-19553), 30 Sep 2026, fixed in CPython's maintained branches; CVE-2026-19552 was published 9 Nov 2026 with fixes on CPython's main branch, not yet in a release this check has seen"
+  },
+  "summary": "Two flaws in CPython's ssl module where a missing input is read as a pass. CVE-2026-19553 (PSF-2026-44): SSLContext.wrap_bio() with hostname checking on did not require a hostname, and with none it checked no hostname at all instead of raising ValueError. CVE-2026-19552: ssl.get_server_certificate(addr, ca_certs=...) verifies the certificate chain against ca_certs but never that the certificate belongs to the host. Apple's own /usr/bin/python3 is Python 3.9, past its end of life and patched by Apple without changing its version, so a version number proves nothing here. Wardlatch therefore asks each Python directly, offline (memory buffers only: no connection is made), with a control call that must succeed. It runs the copies it trusts (the first python3 on PATH, compiled copies, /usr/bin/python3) with -I -S, so no installed package's startup code runs, and lists every copy it did not run.",
+  "advisory": "https://osv.dev/vulnerability/PSF-2026-44",
+  "sources": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-19553",
+    "https://osv.dev/vulnerability/CVE-2026-19552",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-19553"
+  ],
+  "fix": "Update this Python to a release with the fixes (for CVE-2026-19553, a CPython release from after 30 Sep 2026 on a maintained branch; Homebrew's python@3.15 3.15.0 already refuses). Apple's /usr/bin/python3 is updated only by Apple: until it is, do not use it for TLS in your own code. In your own code, pass server_hostname to every wrap_bio and wrap_socket call, and replace ssl.get_server_certificate(..., ca_certs=...) with a connection from ssl.create_default_context(cafile=...), which checks the host.",
+  "safeText": "every Python checked refuses a TLS object with no hostname, and its get_server_certificate checks the host",
+  "notCovered": "Pythons Wardlatch does not run (each is listed), virtual environments (never run: a cloned repository can ship a fake bin/python), Pythons bundled inside apps, and whether any program on this machine actually calls wrap_bio without a hostname or get_server_certificate with ca_certs: this checks the library's behaviour, not its callers."
+}

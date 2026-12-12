@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'lib', 'incidents');
 const incidents = readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => ({ file: f, ...JSON.parse(readFileSync(join(DIR, f), 'utf8')) }));
-const TYPES = ['sshd', 'trust', 'binaries', 'workflows', 'secrets', 'wordpress', 'installs', 'bundled', 'headers', 'lockfiles', 'iocs', 'macos', 'claudecode', 'apple-cve', 'linux-kernel', 'ubuntu-packages', 'wordpress-core'];
+const TYPES = ['sshd', 'trust', 'binaries', 'workflows', 'secrets', 'wordpress', 'installs', 'bundled', 'headers', 'lockfiles', 'iocs', 'macos', 'claudecode', 'apple-cve', 'linux-kernel', 'ubuntu-packages', 'wordpress-core', 'pyssl'];
 const https = (u) => typeof u === 'string' && new URL(u).protocol === 'https:';
 // the start of a date window: an explicit instant in UTC, to the second (lib/workflows.mjs windowStart reads only this)
 const INSTANT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
@@ -55,6 +55,7 @@ test('every incident has the fields its check reads, named after its file', () =
       if (i.dockerDigestPrefixes || i.dockerTags) assert.ok(i.dockerFix);
     }
     if (i.type === 'headers') assert.ok(i.fix && i.notCovered);
+    if (i.type === 'pyssl') assert.ok(i.fix && i.notCovered && i.safeText, `${i.id}: texts`);
     if (i.type === 'macos') {
       // 0.1.18: one entry per line Apple names, each fix a version, each CVE one the incident's kev rows carry
       assert.ok(i.fix && i.fixFrozen && i.olderNote && i.olderFix && i.notCovered, `${i.id}: texts`);

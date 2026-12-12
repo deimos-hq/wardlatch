@@ -28,6 +28,7 @@ import { safe, saw, withdrawUnreceipted } from '../lib/report.mjs';
 import { escapeHidden, escapeJsonHidden } from '../lib/escape.mjs';
 import { trustFix, readMacosRelease, appleVersionLabel, appleNote, appleFixState, appleUnknownNote, appleFileCheck, appleSystemRow, appleCveRow, backupRows, certPemReviewRow, macosUpdateRow } from '../lib/macos.mjs';
 import { checkSshole } from '../lib/sshd.mjs';
+import { checkPySsl } from '../lib/pyssl.mjs';
 import { checkLinuxKernel, checkUbuntuPackages } from '../lib/ubuntu.mjs';
 import { lockfilesUnder, checkLockfile, pyLockKind, LOCK_DEPTH, NOT_WALKED as LOCK_NOT_WALKED } from '../lib/lockfiles.mjs';
 import { measure as measureReach, lines as reachLines, toJson as reachJson } from '../lib/reach.mjs';
@@ -654,6 +655,19 @@ for (const inc of chosen) {
     results.push(row);
     print(r.status, r.reason);
     if (r.status === 'EXPOSED' || r.status === 'REVIEW') note('2', `${r.status === 'EXPOSED' ? 'fix' : 'check'}: ${inc.fix}`);
+    note('2', `not covered: ${inc.notCovered}`);
+  }
+
+  // 12 Dec 2026: CPython's ssl module asked how it behaves (lib/pyssl.mjs), offline: memory buffers, no connection
+  if (inc.type === 'pyssl') {
+    let rows;
+    try { rows = await checkPySsl(inc); } catch (e) { rows = [{ status: 'UNKNOWN', what: 'Python', reason: `this check stopped on an error, so Python's ssl module was not checked: ${String(e?.message ?? e).slice(0, 160)}` }]; }
+    for (const r of rows) {
+      results.push({ incident: inc.id, kind: 'pyssl', ...r, fix: r.status === 'EXPOSED' ? inc.fix : undefined });
+      print(r.status, r.what);
+      note({ EXPOSED: '31', SAFE: '2' }[r.status] ?? '33', r.reason);
+    }
+    if (rows.some((r) => r.status === 'EXPOSED')) note('2', `fix: ${inc.fix}`);
     note('2', `not covered: ${inc.notCovered}`);
   }
 
