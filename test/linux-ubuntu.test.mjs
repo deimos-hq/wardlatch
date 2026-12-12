@@ -64,8 +64,8 @@ const noble = (sig, extra = {}) => machine({ '/etc/os-release': 'ID=ubuntu\nVERS
 test('linux-kernel: below a fix is EXPOSED, names the version, the exploited flaws first', () => {
   const r = checkLinuxKernel(kernel, { platform: 'linux', arch: 'x64', read: noble('Ubuntu 6.8.0-145.145-generic 6.8.12'), now: NOW });
   assert.equal(r.status, 'EXPOSED');
-  assert.match(r.reason, /below 6\.8\.0-151\.151/);
-  assert.match(r.fix, /6\.8\.0-151\.151 or later/);
+  assert.match(r.reason, /below 6\.8\.0-155\.155/);
+  assert.match(r.fix, /6\.8\.0-155\.155 or later/);
   // control: the same machine at the newest version the data holds is not EXPOSED
   assert.notEqual(checkLinuxKernel(kernel, { platform: 'linux', arch: 'x64', read: noble('Ubuntu 6.8.0-155.155-generic 6.8.12'), now: NOW }).status, 'EXPOSED');
 });
