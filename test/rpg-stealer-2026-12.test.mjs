@@ -51,6 +51,11 @@ test('R2 a renamed copy: an Apple name on a program outside Apple\'s folders is 
   // nor can a path that climbs out of a system folder, or a comment
   const h5 = fresh(); agent(h5, 'com.apple.z.plist', plist('com.apple.z', ['/usr/bin/../../tmp/z'], '<!-- <key>Program</key><string>/usr/bin/true</string> -->'));
   assert.deepEqual(st(h5), [['REVIEW', 'com.apple.z.plist']]);
+  // comments that leave the marks of another behind, or never end, hide nothing that starts
+  const h7 = fresh(); agent(h7, 'com.apple.w.plist', plist('com.apple.w', ['/tmp/w'], '<!<!-- a -->-- <key>Program</key><string>/tmp/v</string> <!-- b --><!-- <key>Program</key><string>/usr/bin/true</string> -->'));
+  assert.match(checkIocs(R, { home: h7 }).rows[0].reason, /starts \/tmp\/v,/);
+  const h8 = fresh(); agent(h8, 'com.apple.u.plist', '<plist><dict><!-- <key>Program</key><string>/usr/bin/true</string>');
+  assert.deepEqual(st(h8), [['REVIEW', 'com.apple.u.plist']]);
   // the control: Apple's own program under an Apple name is quiet
   const h6 = fresh(); agent(h6, 'com.apple.ok.plist', plist('com.apple.ok', ['/usr/bin/true']));
   assert.deepEqual(st(h6), []);
