@@ -11,6 +11,14 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
 
 ## [Unreleased]
 
+### Added
+
+- **RPG Stealer** (`rpg-stealer-2026-12`), the Mac malware posing as a Chrome update that Jamf Threat Labs described on
+  29 Dec 2026. The files and folders Jamf names are `EXPOSED`. Because a new build can change its names, three shapes a
+  renamed copy would keep are `REVIEW`: an Apple name on a LaunchAgent whose program is not in one of macOS's own
+  folders, a program in `~/Library` that is handed the path of another, and the agent's two state files under any folder
+  name. It reads files only, and finding nothing is not proof that a Mac is clean.
+
 ## [1.2.2] - 2026-12-29
 
 ### Changed

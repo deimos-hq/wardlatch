@@ -786,7 +786,7 @@ for (const inc of chosen) {
     }
     if (r.rows.some((x) => x.status === 'EXPOSED')) note('2', `fix: ${inc.iocs.fix}`);
     else if (r.rows.some((x) => x.status === 'REVIEW')) note('2', `check: ${inc.iocs.reviewFix}`);
-    if (!r.rows.length) allClear(results, inc, 'ioc', `${inc.safeText} (looked in ${r.searched.length} place${r.searched.length === 1 ? '' : 's'}: the editors' extension folders, cached extension packages, authorized_keys, the dropped files' paths and the temp folders)`, r.searched, undefined, { why: 'this check reads the home folder\'s editor, ssh and LaunchAgent folders and the temp folders, and --paths does not add to them' });
+    if (!r.rows.length) allClear(results, inc, 'ioc', `${inc.safeText} (looked in ${r.searched.length} place${r.searched.length === 1 ? '' : 's'}: ${inc.iocs.places ?? "the editors' extension folders, cached extension packages, authorized_keys, the dropped files' paths and the temp folders"})`, r.searched, undefined, { why: 'this check reads the home folder\'s editor, ssh and LaunchAgent folders and the temp folders, and --paths does not add to them' });
     note('2', `not covered: ${inc.notCovered}`);
   }
 
