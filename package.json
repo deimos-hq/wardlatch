@@ -1,6 +1,6 @@
 {
   "name": "wardlatch",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Security check for macOS and Linux: runtimes trusting revoked or leaked CA keys, vulnerable versions, swapped binaries. Local, no telemetry. npx wardlatch@latest",
   "type": "module",
   "bin": {
