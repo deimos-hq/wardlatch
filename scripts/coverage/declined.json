@@ -309,12 +309,6 @@
    "reviewBy": "2027-08-11"
   },
   {
-   "key": "CVE-2026-12569",
-   "reason": "self-hosted server or CMS extension with no Wardlatch check; not chosen for an incident (D2: widen scope to servers?)",
-   "runsOn": "server",
-   "reviewBy": "2027-06-10"
-  },
-  {
    "key": "CVE-2026-129243",
    "reason": "self-hosted server, appliance or CMS (OSGeo GeoServer) with no Wardlatch check; out of scope — Wardlatch checks a developer's own Mac/Linux machine (D2, owner confirmed 2026-12-07)",
    "runsOn": "server",
@@ -494,12 +488,6 @@
    "reason": "network appliance, device firmware or hypervisor: not software on the Mac or Linux machine Wardlatch checks",
    "runsOn": "server",
    "reviewBy": "2027-08-04"
-  },
-  {
-   "key": "CVE-2026-20230",
-   "reason": "network appliance, device firmware or hypervisor: not software on the Mac or Linux machine Wardlatch checks",
-   "runsOn": "server",
-   "reviewBy": "2027-04-25"
   },
   {
    "key": "CVE-2026-20316",
@@ -1806,6 +1794,42 @@
    "reason": "self-hosted server, appliance or CMS (Quantum CatDV Server) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
    "runsOn": "server",
    "reviewBy": "2027-05-09"
+  },
+  {
+   "key": "CVE-2020-15175",
+   "reason": "self-hosted server, appliance or CMS (GLPI, a self-hosted IT asset web app) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-10"
+  },
+  {
+   "key": "CVE-2026-52728",
+   "reason": "self-hosted server, appliance or CMS (GenericObject, a plugin for the self-hosted GLPI web app) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-11"
+  },
+  {
+   "key": "CVE-2026-139968",
+   "reason": "self-hosted server, appliance or CMS (Six Apart Movable Type) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-12"
+  },
+  {
+   "key": "CVE-2026-149358",
+   "reason": "self-hosted server, appliance or CMS (CAREL boss building and refrigeration supervisors) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-13"
+  },
+  {
+   "key": "CVE-2026-152654",
+   "reason": "self-hosted server, appliance or CMS (SonicWall SMA1000 appliances) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-14"
+  },
+  {
+   "key": "CVE-2026-155261",
+   "reason": "self-hosted server, appliance or CMS (Rocket Terminal Emulator Web Edition, a web server) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-15"
   }
  ]
 }
