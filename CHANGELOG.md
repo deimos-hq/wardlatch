@@ -11,6 +11,13 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
 
 ## [Unreleased]
 
+### Changed
+
+- **The lists are current to 29 Dec 2026.** `ghsa-critical` now names `vnu-jar` on npm (the Nu Html Checker,
+  CVE-2026-161211, in CISA's catalog of exploited flaws since 29 Dec 2026): below 26.12.22, its checker run as a web
+  service lets anyone who can reach it run commands on that machine. GitHub's advisory says the command-line checker by
+  itself is not affected, so an `EXPOSED` here says a project pins an affected release, not that you run the service.
+
 ## [1.2.1] - 2026-12-24
 
 ### Fixed

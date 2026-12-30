@@ -1,6 +1,6 @@
 {
- "read": "2026-12-24T15:55:05Z",
- "since": "2026-06-24",
+ "read": "2026-12-29T23:53:53Z",
+ "since": "2026-06-29",
  "sources": [
   {
    "id": "apple-macos",
@@ -277,18 +277,18 @@
     }
    ],
    "bodies": 37,
-   "readSha256": "6c813e7ba46dc0f1990fee4ef9aaa026a3de664612090697880ebe554eb8cef4"
+   "readSha256": "8c9d29e4762a66b8f001f0b44bbfaeb8253b1de0daa32425f57cbb6cafeee651"
   },
   {
    "id": "cisa-kev",
    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-   "catalogVersion": "2026.12.23",
-   "dateReleased": "2026-12-23T17:48:01.4745Z",
-   "count": 1867,
-   "read": 1867,
-   "inWindow": 240,
+   "catalogVersion": "2026.12.29",
+   "dateReleased": "2026-12-29T17:48:43.0698Z",
+   "count": 1874,
+   "read": 1874,
+   "inWindow": 245,
    "bodies": 1,
-   "readSha256": "b8968fea7b8fc15cc070ce5ace41fd4a026850133ea1565519b05775b3dd2485"
+   "readSha256": "b2dede3023798cc09e6301e21ffa4ea5e2d46e4767bf0450f14c891f4c89b331"
   },
   {
    "id": "cert-vu",
@@ -311,10 +311,10 @@
   {
    "id": "osv-ubuntu",
    "url": "https://osv-vulnerabilities.storage.googleapis.com/Ubuntu/all.zip",
-   "entries": 82245,
-   "records": 82245,
-   "inScope": 2233,
-   "recordsSha256": "1acce0409600f304ba08b99b68ca11521884ec9e2a94b03d148443163d90aa83"
+   "entries": 83238,
+   "records": 83238,
+   "inScope": 2245,
+   "recordsSha256": "ccac43b129d8389ce6104f961a5839a289221f69e84d512874c40a141ad3fa71"
   },
   {
    "id": "osv-malicious",
@@ -324,18 +324,18 @@
     {
      "ecosystem": "npm",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip",
-     "entries": 234852,
-     "records": 234852,
-     "inScope": 16724,
-     "recordsSha256": "643c9c2da26ed467bd96a27c3cd0ac3649b60046a53e1c566893fcb149aba79e"
+     "entries": 235015,
+     "records": 235015,
+     "inScope": 16840,
+     "recordsSha256": "5e6221a172ad68d8154f74eec00a1158cb6ea7b090e6ff54c30f175e7ba58fce"
     },
     {
      "ecosystem": "PyPI",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
-     "entries": 27453,
-     "records": 27453,
-     "inScope": 1892,
-     "recordsSha256": "cdcc019b78cc0989f4ff5447903986fa251e3a09e2d66d347f080108da8099b3"
+     "entries": 27497,
+     "records": 27497,
+     "inScope": 1925,
+     "recordsSha256": "030beb27d5b45b63a2e95d034a0f8b36c3829749872eddd1a537e55e1d986bac"
     }
    ]
   },
@@ -348,18 +348,18 @@
     {
      "ecosystem": "npm",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip",
-     "entries": 234852,
-     "records": 234852,
-     "recordsSha256": "643c9c2da26ed467bd96a27c3cd0ac3649b60046a53e1c566893fcb149aba79e",
-     "inScope": 416
+     "entries": 235015,
+     "records": 235015,
+     "recordsSha256": "5e6221a172ad68d8154f74eec00a1158cb6ea7b090e6ff54c30f175e7ba58fce",
+     "inScope": 417
     },
     {
      "ecosystem": "PyPI",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
-     "entries": 27453,
-     "records": 27453,
-     "recordsSha256": "cdcc019b78cc0989f4ff5447903986fa251e3a09e2d66d347f080108da8099b3",
-     "inScope": 289
+     "entries": 27497,
+     "records": 27497,
+     "recordsSha256": "030beb27d5b45b63a2e95d034a0f8b36c3829749872eddd1a537e55e1d986bac",
+     "inScope": 292
     }
    ]
   },
@@ -367,14 +367,14 @@
    "id": "chrome-releases",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
    "scope": "desktop posts: Google rates it critical, says it is exploited in the wild, or CISA lists it",
-   "total": 6564,
+   "total": 6565,
    "read": 375,
-   "oldest": "2026-06-17",
-   "inWindow": 367,
-   "desktop": 81,
+   "oldest": "2026-06-18",
+   "inWindow": 356,
+   "desktop": 79,
    "inScope": 174,
    "bodies": 15,
-   "readSha256": "04bab62eb945532603a6fb4f0b80778012c04b37c300630cc5c48cff5fa32a30"
+   "readSha256": "30033d0748dc78872afe3a6aa3b21770e66c6d63a759e8c6454572b0df81ef7d"
   },
   {
    "id": "gitlab-releases",
@@ -382,11 +382,11 @@
    "scope": "CVSS 9.0 or more in GitLab's section, rated Critical in its table, or in CISA's catalog",
    "entries": 117,
    "oldest": "2023-05-23",
-   "inWindow": 22,
-   "pagesRead": 22,
+   "inWindow": 21,
+   "pagesRead": 21,
    "inScope": 11,
-   "bodies": 23,
-   "readSha256": "69371895301677392fba963d84a9d06c07ae9502862cf5eb1adbbbb56834895d"
+   "bodies": 22,
+   "readSha256": "07d7b75c29f7ef624124a4477404104f88f9deadae87a94aeed471a3bba2ca56"
   }
  ],
  "apple": [
@@ -24001,6 +24001,62 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2020-15175",
+   "vendorProject": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendorProject": "CAREL",
+   "product": "boss Supervisors",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "vendorProject": "Validator",
+   "product": "Nu.Validator",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendorProject": "pluginsGLPI",
+   "product": "GenericObject",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendorProject": "Six Apart",
+   "product": "Movable Type",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
+   "name": "Six Apart Movable Type Code Injection Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendorProject": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "vendorProject": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
+  },
+  {
    "cve": "CVE-2026-125615",
    "vendorProject": "Six Apart",
    "product": "Movable Type",
@@ -25903,22 +25959,6 @@
    "dateAdded": "2026-06-29",
    "dueDate": "2026-07-02",
    "name": "SimpleHelp Authentication Bypass Vulnerability"
-  },
-  {
-   "cve": "CVE-2026-12569",
-   "vendorProject": "PTC",
-   "product": "Windchill and FlexPLM",
-   "dateAdded": "2026-06-25",
-   "dueDate": "2026-06-28",
-   "name": "PTC Windchill and FlexPLM Improper Input Validation Vulnerability"
-  },
-  {
-   "cve": "CVE-2026-20230",
-   "vendorProject": "Cisco",
-   "product": "Unified Communications Manager",
-   "dateAdded": "2026-06-25",
-   "dueDate": "2026-06-28",
-   "name": "Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability"
   }
  ],
  "cert": [
@@ -31562,6 +31602,1116 @@
    "published": "2026-12-16"
   },
   {
+   "cve": "CVE-2026-146241",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-23"
+  },
+  {
+   "cve": "CVE-2026-146252",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146258",
+   "priority": "critical",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146259",
+   "priority": "critical",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146262",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146264",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146265",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146271",
+   "priority": "critical",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146272",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146273",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146274",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146275",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146285",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146286",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146287",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146289",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146294",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146304",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146305",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146308",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146310",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146325",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146326",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146330",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146331",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146336",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146339",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146340",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146341",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146342",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146343",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146366",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146370",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146371",
+   "priority": "critical",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146372",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146373",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146376",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146390",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-146394",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-156710",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-156713",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-156717",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-156728",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-156739",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-156755",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157358",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157363",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157367",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157387",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157389",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157391",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157400",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157415",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157425",
+   "priority": "critical",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157429",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157440",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157441",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157451",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157452",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157453",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157454",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157455",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157460",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157467",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157469",
+   "priority": "critical",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157471",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157480",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157481",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157490",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157494",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157495",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157501",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157503",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157508",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157513",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157517",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157527",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157529",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157530",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157534",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157541",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157545",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157551",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157552",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157559",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157561",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157562",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157566",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157574",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157576",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157585",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157594",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157596",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157597",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157598",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157599",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157600",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157603",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157606",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157612",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157638",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157639",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157643",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157651",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157659",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157664",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157671",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157678",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157680",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157692",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-22"
+  },
+  {
+   "cve": "CVE-2026-157694",
+   "priority": "high",
+   "kev": false,
+   "kernel": true,
+   "packages": [
+    "linux"
+   ],
+   "published": "2026-12-23"
+  },
+  {
    "cve": "CVE-2026-17523",
    "priority": "high",
    "kev": false,
@@ -31602,916 +32752,6 @@
    "published": "2026-06-19"
   },
   {
-   "cve": "CVE-2026-52912",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52914",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52916",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52918",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52919",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52923",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52924",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52926",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52930",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52933",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52934",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52943",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52946",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52947",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52950",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52951",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52954",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52955",
-   "priority": "critical",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52958",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52968",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52969",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52973",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52976",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52987",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52989",
-   "priority": "critical",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52991",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52992",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52993",
-   "priority": "critical",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52996",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-52998",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53002",
-   "priority": "critical",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53005",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53006",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53010",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53011",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53016",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53021",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53024",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53029",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53031",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53033",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53036",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53040",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53043",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53046",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53050",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53054",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53055",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53068",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53071",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53072",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53081",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53085",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53086",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53090",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53095",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53130",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-24"
-  },
-  {
-   "cve": "CVE-2026-53136",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53145",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53148",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53151",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53153",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53159",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53170",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53171",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53172",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53173",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53175",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53176",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53178",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53182",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53183",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53185",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53186",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53192",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53193",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53196",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53198",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53212",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53215",
-   "priority": "critical",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53224",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53235",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53239",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53240",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53250",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53254",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53256",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53259",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53260",
-   "priority": "critical",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53262",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53264",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
    "cve": "CVE-2026-53266",
    "priority": "high",
    "kev": true,
@@ -32520,86 +32760,6 @@
     "linux"
    ],
    "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53269",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53270",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53275",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53276",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53277",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-25"
-  },
-  {
-   "cve": "CVE-2026-53281",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-26"
-  },
-  {
-   "cve": "CVE-2026-53286",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-26"
-  },
-  {
-   "cve": "CVE-2026-53300",
-   "priority": "high",
-   "kev": false,
-   "kernel": true,
-   "packages": [
-    "linux"
-   ],
-   "published": "2026-06-26"
   },
   {
    "cve": "CVE-2026-53354",
@@ -169040,10 +169200,7 @@
    "packages": [
     {
      "name": "forge-gas-diff",
-     "versions": [
-      "1.0.0",
-      "1.0.1"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-08-07"
@@ -169054,9 +169211,7 @@
    "packages": [
     {
      "name": "gas-diff-core",
-     "versions": [
-      "1.0.0"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-08-07"
@@ -175417,7 +175572,8 @@
     {
      "name": "@divineubg/divine",
      "versions": [
-      "1.0.5"
+      "1.0.5",
+      "1.1.3"
      ]
     }
    ],
@@ -211185,10 +211341,7 @@
    "packages": [
     {
      "name": "animatecss-tailwind-presets",
-     "versions": [
-      "1.0.0",
-      "2.0.3"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-10-19"
@@ -211889,7 +212042,8 @@
       "4.1.7",
       "4.1.70",
       "4.1.8",
-      "4.1.9"
+      "4.1.9",
+      "5.0.14"
      ]
     }
    ],
@@ -220568,9 +220722,7 @@
    "packages": [
     {
      "name": "habibih-bailys",
-     "versions": [
-      "7.3.2"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-10-27"
@@ -231178,9 +231330,7 @@
    "packages": [
     {
      "name": "baileys-clean",
-     "versions": [
-      "7.3.2"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-11-11"
@@ -235140,6 +235290,7 @@
     {
      "name": "@callmewanz/bails",
      "versions": [
+      "0.0.0-stage",
       "1.0.0"
      ]
     }
@@ -241490,39 +241641,7 @@
    "packages": [
     {
      "name": "sanka-baileyss",
-     "versions": [
-      "1.8.4",
-      "2.4.4",
-      "2.4.5",
-      "2.4.6",
-      "2.4.7",
-      "2.4.8",
-      "2.4.9",
-      "2.5.0",
-      "2.5.1",
-      "2.5.2",
-      "2.5.3",
-      "2.5.4",
-      "2.5.5",
-      "2.5.6",
-      "2.5.7",
-      "2.6.2",
-      "2.6.3",
-      "2.6.4",
-      "2.6.5",
-      "2.6.6",
-      "2.6.7",
-      "2.6.8",
-      "2.6.9",
-      "2.7.0",
-      "2.7.1",
-      "2.7.2",
-      "2.7.3",
-      "2.7.4",
-      "2.7.5",
-      "2.7.6",
-      "2.7.7"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-11-25"
@@ -241534,6 +241653,7 @@
     {
      "name": "@lekzyoung/baileys",
      "versions": [
+      "0.0.0-stage",
       "1.0.0"
      ]
     }
@@ -248598,10 +248718,7 @@
    "packages": [
     {
      "name": "@gwnshop/baileys",
-     "versions": [
-      "1.0.3",
-      "1.0.7-rc.2"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-06"
@@ -250020,9 +250137,7 @@
    "packages": [
     {
      "name": "ai-persona-sdk",
-     "versions": [
-      "1.0.0"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-11-26"
@@ -250113,9 +250228,7 @@
    "packages": [
     {
      "name": "databse-json",
-     "versions": [
-      "2.1.2"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-10"
@@ -250179,9 +250292,7 @@
    "packages": [
     {
      "name": "passport-platform",
-     "versions": [
-      "0.1.0"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-10"
@@ -250192,9 +250303,7 @@
    "packages": [
     {
      "name": "research-service-setup",
-     "versions": [
-      "1.0.1"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-10"
@@ -250271,12 +250380,10 @@
    "packages": [
     {
      "name": "@lendkxa/baileys",
-     "versions": [
-      "0.1.0"
-     ]
+     "versions": null
     }
    ],
-   "published": "2026-12-07"
+   "published": "2026-12-28"
   },
   {
    "id": "MAL-2026-21775",
@@ -250295,16 +250402,10 @@
    "packages": [
     {
      "name": "@whatsva/baileys-interactive-message",
-     "versions": [
-      "4.2.12",
-      "4.2.13",
-      "4.2.14",
-      "4.2.15",
-      "4.2.16"
-     ]
+     "versions": null
     }
    ],
-   "published": "2026-12-05"
+   "published": "2026-12-28"
   },
   {
    "id": "MAL-2026-21777",
@@ -250676,19 +250777,10 @@
    "packages": [
     {
      "name": "log-input",
-     "versions": [
-      "1.0.0",
-      "1.0.1",
-      "1.0.2",
-      "1.0.3",
-      "1.0.4",
-      "1.0.5",
-      "1.0.6",
-      "1.0.7"
-     ]
+     "versions": null
     }
    ],
-   "published": "2026-12-09"
+   "published": "2026-12-28"
   },
   {
    "id": "MAL-2026-21822",
@@ -250718,13 +250810,10 @@
    "packages": [
     {
      "name": "@habibicox10/zapo-id",
-     "versions": [
-      "1.10.0",
-      "1.10.1"
-     ]
+     "versions": null
     }
    ],
-   "published": "2026-12-11"
+   "published": "2026-12-28"
   },
   {
    "id": "MAL-2026-21825",
@@ -250732,9 +250821,7 @@
    "packages": [
     {
      "name": "@rizzkezi/baileys",
-     "versions": [
-      "3.3.10"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -250756,12 +250843,10 @@
    "packages": [
     {
      "name": "danzvip",
-     "versions": [
-      "1.0.0"
-     ]
+     "versions": null
     }
    ],
-   "published": "2026-12-10"
+   "published": "2026-12-28"
   },
   {
    "id": "MAL-2026-21828",
@@ -250780,9 +250865,7 @@
    "packages": [
     {
      "name": "@gwnshop/zapo",
-     "versions": [
-      "1.0.3"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -251338,7 +251421,10 @@
      "name": "@exla/rudder",
      "versions": [
       "5.1.49",
-      "5.1.57"
+      "5.1.57",
+      "6.0.0",
+      "6.2.0",
+      "6.4.0"
      ]
     }
    ],
@@ -251839,9 +251925,7 @@
    "packages": [
     {
      "name": "7bitsoft",
-     "versions": [
-      "9.9.9"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -251852,9 +251936,7 @@
    "packages": [
     {
      "name": "betspace-core-ui",
-     "versions": [
-      "9.9.9"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -251865,10 +251947,7 @@
    "packages": [
     {
      "name": "softswiss",
-     "versions": [
-      "9.9.10",
-      "9.9.9"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -251879,9 +251958,7 @@
    "packages": [
     {
      "name": "softswiss-core-ui",
-     "versions": [
-      "9.9.9"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -252085,9 +252162,7 @@
    "packages": [
     {
      "name": "bootstrapper-takata",
-     "versions": [
-      "2.55.55"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-16"
@@ -252963,9 +253038,7 @@
    "packages": [
     {
      "name": "@itsliam/cielle",
-     "versions": [
-      "1.0.1"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-17"
@@ -253495,9 +253568,7 @@
    "packages": [
     {
      "name": "@itsliam/ciellevip01",
-     "versions": [
-      "1.0.3"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-20"
@@ -254564,6 +254635,8 @@
      "name": "forge-webapp-helpers",
      "versions": [
       "1.0.0",
+      "1.0.4",
+      "1.0.6",
       "1.0.7",
       "1.0.8"
      ]
@@ -255324,9 +255397,7 @@
    "packages": [
     {
      "name": "@vinzzstarid/baileys",
-     "versions": [
-      "7.0.4"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-23"
@@ -255418,11 +255489,7 @@
    "packages": [
     {
      "name": "mzazibaileys",
-     "versions": [
-      "2.3.0",
-      "2.3.1",
-      "2.3.2"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-24"
@@ -255433,9 +255500,7 @@
    "packages": [
     {
      "name": "ip-simple-helper",
-     "versions": [
-      "1.0.0"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-24"
@@ -255485,11 +255550,7 @@
    "packages": [
     {
      "name": "mtsso-token-exchange",
-     "versions": [
-      "1.0.0",
-      "3.4.0",
-      "99.0.0"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-24"
@@ -255506,6 +255567,1438 @@
     }
    ],
    "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22333",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "dsh-whaley",
+     "versions": [
+      "0.6.0",
+      "0.6.1"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22334",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@khafaxyz2010/baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22335",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@vantaloom/plugin-conversations",
+     "versions": [
+      "3.3.0-win32-x64",
+      "3.3.4-win32-x64"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22336",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "dsh-plugin-realtime-agent",
+     "versions": [
+      "0.0.3"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22337",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "grayswan-forge-debug-utils",
+     "versions": [
+      "1.0.3"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22338",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mtsso-client-credentials",
+     "versions": [
+      "10.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22339",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mtsso-moa-feature-probe",
+     "versions": [
+      "10.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22340",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "sophia-ctf-probe-7f3c",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22349",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@gcss/win32-x64",
+     "versions": [
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22352",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@zervonexdev/baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22353",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@tfnb666/taffy-ver",
+     "versions": [
+      "1.0.39",
+      "1.0.50",
+      "1.0.55"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22356",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "awan-baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22357",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "oh-my-gigabytes-win32-x64",
+     "versions": [
+      "0.4.0",
+      "0.4.1"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22359",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "epismo",
+     "versions": [
+      "1.42.0"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22361",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "ati-scrolls-popups",
+     "versions": [
+      "9.10.10"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22362",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "fanza-baileys",
+     "versions": [
+      "7.3.2",
+      "7.3.3"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22363",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "relax.7",
+     "versions": [
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.13",
+      "0.1.14",
+      "0.1.15",
+      "0.1.9"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22364",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "supunfernando-bail",
+     "versions": [
+      "0.0.27",
+      "0.0.28",
+      "0.0.30",
+      "0.0.33"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22365",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "vega-player-demos",
+     "versions": [
+      "4.7.13"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22376",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@rudyrustam/cobalt",
+     "versions": [
+      "6.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22377",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@rixxcodexyz/baileys",
+     "versions": [
+      "7.3.1",
+      "7.3.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22378",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@shvmkj/shipsy-child-canary",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22379",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@usaa-grp-payments-web-experience/bk-aem-tools",
+     "versions": [
+      "9.9.10"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22381",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "magpie-privacy-jp",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22383",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@apmixbot/dsh-api-gateway",
+     "versions": [
+      "0.2.1-rc.2"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22384",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@xsat34/baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22385",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@xyora/baileys",
+     "versions": [
+      "3.4.1"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22386",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "apmixbot",
+     "versions": [
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22387",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "cintaa-baileys",
+     "versions": [
+      "0.0.0-stage",
+      "1.0.0",
+      "1.0.1",
+      "1.0.10",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "3.0.0",
+      "3.5.0",
+      "3.5.2"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22388",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "gxinztech-baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22390",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@shvmkj/shipsy-parent-canary",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22391",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "bitget-wallet-skill",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22392",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "low-code-service",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22393",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "shipsy-helper",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22394",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "zwplayervue3",
+     "versions": [
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22",
+      "1.0.23",
+      "1.0.24",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.28",
+      "1.0.29",
+      "1.0.30",
+      "1.0.31",
+      "1.0.32",
+      "1.0.33",
+      "1.0.34",
+      "1.0.35",
+      "1.0.36",
+      "1.1.0",
+      "1.1.1",
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22395",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ahmedsamir1zzx/baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22396",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ahmedsamir1zzx/baileys-pro",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22397",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ahmedsamir1zzx/ffmpeg-installer",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22398",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ahmedsamir1zzx/file-type",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22399",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ask123/idam-baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22400",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ask123/idam-probe-j17",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22401",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "asset-sync-rules",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22402",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "aster-img",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22403",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "aster-img-bin",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22404",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "aster-img-config",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22405",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsondatabase-v",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22406",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsondb-v",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22407",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsondbparser-v",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22408",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "refreshlibse",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22409",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "refreshlibset",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22411",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@id-verne/bb-browser",
+     "versions": [
+      "2026.1225.122415",
+      "2026.1226.145050"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22412",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@mnemon-dev/mneko",
+     "versions": [
+      "1.0.0-win32-x64"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22413",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@sudotoptesting/bc-gist-ba4377",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22414",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "habibi-cloud-baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22415",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "habibi-codex-baileys",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22416",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mywa_server",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22417",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mywava",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22418",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "online-array",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22419",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "sandbox_mywava",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22420",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "sonic-trading-lab",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22421",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "types_test",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22422",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "waapico",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22423",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "waapico_multidevice",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22424",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "whatshay",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22425",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "whatsva",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22426",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "whatsvamd",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22427",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "whatsvi",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22428",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "assets-sync",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22429",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "fast-http-proxy",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22430",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "pixel-shell-assets-c5ee22",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22431",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "bfin-utils",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22432",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@bmhlabs/postcss-motion-scale",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22433",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "animatecss-tailwind-keyframes",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22434",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "motion-helpers-compat",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22435",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "tailwind-animora",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22436",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "tailwind-kinetica",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22437",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "tailwind-kinetics",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22438",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "tailwindcss-motion-extras",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22439",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@xsat34/libsignal",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22440",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@xsat34/telekaf",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22441",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@huangshuisheng/components",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22442",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@huangshuisheng/hooks",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22443",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@huangshuisheng/icons-svg",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22444",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@huangshuisheng/icons-vue",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22445",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "babel-plugin-import-billd",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22446",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "billd-cli",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22447",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "billd-deploy",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22448",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "billd-html-webpack-plugin",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22449",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "billd-scss",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22450",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "billd-ui",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22451",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "billd-utils",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22452",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "ldcloud-deploy",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22453",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@lendofficial/baileys",
+     "versions": [
+      "0.1.1"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22454",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@lendtod/baileys",
+     "versions": [
+      "0.1.5"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22455",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@minatotechx/minato-baileys",
+     "versions": [
+      "0.1.0",
+      "0.1.1"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22456",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@pasqua-dev/baileys",
+     "versions": [
+      "2.1.1"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22457",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@semi-bot/semi-theme-vtest1798559758",
+     "versions": [
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22458",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mcp-everything-kit",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22459",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mcp-filesystem-kit",
+     "versions": [
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22460",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mcp-memory-kit",
+     "versions": [
+      "1.0.0",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22461",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mcp-sequential-thinking-kit",
+     "versions": [
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22468",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "today-init",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22469",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@xiven/baileys",
+     "versions": [
+      "1.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22470",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@zahidtechx/awan-baileys",
+     "versions": [
+      "1.0.3",
+      "1.0.4"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22471",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "agentpost-cache-check",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22472",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "ucm-portal",
+     "versions": [
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22473",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "agentpost-review-cache",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22474",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "betspace",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22475",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsonc-edit",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22476",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsonc-format",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22477",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsonc-parser-int",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22478",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "jsonc-scanner",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22479",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "sofort",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22480",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "user-profile-api-client",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22481",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@rosyn/whats",
+     "versions": [
+      "0.1.10"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22482",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "nulxzy",
+     "versions": [
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
   },
   {
    "id": "MAL-2024-12373",
@@ -280137,7 +281630,8 @@
       "1.0.5",
       "1.1.0",
       "1.1.1",
-      "1.1.3"
+      "1.1.3",
+      "1.3.0"
      ]
     }
    ],
@@ -282113,6 +283607,503 @@
     }
    ],
    "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22341",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "alkosw4r",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22342",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "acme-internal",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22343",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "adalflow",
+     "versions": [
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22344",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "adalflow-common",
+     "versions": [
+      "0.1798155361.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22345",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "adalflow-runtime",
+     "versions": [
+      "0.1798150875.0",
+      "0.1798153140.0",
+      "0.1798153224.0",
+      "0.1798153762.0",
+      "0.1798154024.0",
+      "0.499485.0",
+      "0.499486.0"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22346",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "zz-probe-387217693",
+     "versions": [
+      "0.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-24"
+  },
+  {
+   "id": "MAL-2026-22347",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "bitget-wallet-cli",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22348",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "bitget-wallet-skill",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22350",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "bitget-wallet-mcp",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22351",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "bitget-wallet-skill-cli",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22354",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "centaur-sdk",
+     "versions": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22355",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "swiftfetch",
+     "versions": [
+      "2.34.2",
+      "2.34.3"
+     ]
+    }
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "id": "MAL-2026-22358",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "httpfetch",
+     "versions": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22360",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "pkgdiagpygl6ybc",
+     "versions": [
+      "0.0.1",
+      "0.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-26"
+  },
+  {
+   "id": "MAL-2026-22366",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "centaur-sdk-py",
+     "versions": [
+      "0.0.2",
+      "0.1.2",
+      "0.2.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22367",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-alternative",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22368",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-down",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22369",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-fixtures",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22370",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-invoice-creation",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22371",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-off",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22372",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-payment-statuses",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22373",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "heleket-sanctions",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22374",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "legacy-heleket-gateway",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22375",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "usdt-invoice-no-kyc",
+     "versions": [
+      "1.0.1",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.3.1",
+      "1.3.2"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22380",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "tg-rizzu-sync",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-27"
+  },
+  {
+   "id": "MAL-2026-22382",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "ya-dlsc0rd",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22389",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "hbhelper",
+     "versions": [
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.3.5"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22410",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "ebay-order-management-python-sdk",
+     "versions": [
+      "0.0.1",
+      "0.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-28"
+  },
+  {
+   "id": "MAL-2026-22462",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "mcp-duckduckgo-kit",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22463",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "mcp-fetch-kit",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22464",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "mcp-git-kit",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22465",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "mcp-time-kit",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22466",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "real-useragent",
+     "versions": [
+      "1.1.7"
+     ]
+    }
+   ],
+   "published": "2026-12-29"
   }
  ],
  "ghsa": [
@@ -288429,6 +290420,28 @@
    "summary": "survey-pdf Upgraded jsPDF Version Due to Security Vulnerability"
   },
   {
+   "id": "GHSA-h42g-x9f9-rgvr",
+   "ecosystem": "npm",
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "severity": "CRITICAL",
+   "kev": true,
+   "packages": [
+    {
+     "name": "vnu-jar",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "26.12.22"
+      }
+     ]
+    }
+   ],
+   "published": "2026-12-28",
+   "summary": "Validator has remote code execution in the checker service through request-supplied schemas"
+  },
+  {
    "id": "GHSA-h85j-hv3c-qfgq",
    "ecosystem": "npm",
    "cves": [
@@ -288638,7 +290651,9 @@
   {
    "id": "GHSA-hmvv-g278-4x95",
    "ecosystem": "npm",
-   "cves": [],
+   "cves": [
+    "CVE-2026-159421"
+   ],
    "severity": "CRITICAL",
    "kev": false,
    "packages": [
@@ -291662,7 +293677,9 @@
   {
    "id": "GHSA-v5f6-vr9p-5pr6",
    "ecosystem": "npm",
-   "cves": [],
+   "cves": [
+    "CVE-2026-159417"
+   ],
    "severity": "CRITICAL",
    "kev": false,
    "packages": [
@@ -295428,6 +297445,15 @@
        "fixed": "1.2.1.0"
       }
      ]
+    },
+    {
+     "name": "pyarrow",
+     "ranges": [
+      {
+       "introduced": "0.14.0",
+       "fixed": "26.0.1"
+      }
+     ]
     }
    ],
    "published": "2026-10-22",
@@ -298564,6 +300590,28 @@
    "summary": "Apache Airflow SSH and SFTP providers disable host-key verification by default"
   },
   {
+   "id": "GHSA-p87c-hmgx-wg42",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-41041"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apache-gravitino",
+     "ranges": [
+      {
+       "introduced": "1.0.0",
+       "fixed": "1.2.1"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-13",
+   "summary": "Apache Gravitino has URL path injection via unencoded user-supplied identifiers"
+  },
+  {
    "id": "GHSA-p462-prxw-mjx4",
    "ecosystem": "PyPI",
    "cves": [
@@ -298855,6 +300903,28 @@
    ],
    "published": "2026-05-18",
    "summary": "SGLang's multimodal generation runtime has an unauthenticated path traversal vulnerability"
+  },
+  {
+   "id": "GHSA-qx5v-jm63-wqfj",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-24013"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apache-iotdb",
+     "ranges": [
+      {
+       "introduced": "1.3.3",
+       "fixed": "2.0.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "Apache IoTDB has an Authentication Bypass by Spoofing vulnerability"
   },
   {
    "id": "GHSA-qxjp-w3pj-48m7",
@@ -299201,6 +301271,28 @@
    ],
    "published": "2026-09-08",
    "summary": "NLTK: Unsafe Pickle Deserialization in TransitionParser Allows Remote Code Execution"
+  },
+  {
+   "id": "GHSA-rpg4-r93p-w6gg",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-24014"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apache-iotdb",
+     "ranges": [
+      {
+       "introduced": "1.3.3",
+       "fixed": "2.0.8"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-06",
+   "summary": "Apache IoTDB uses uploaded Trigger JAR name to build a file path without sufficient validation"
   },
   {
    "id": "GHSA-rqfv-2mw9-78g2",
@@ -302719,24 +304811,9 @@
  ],
  "chromeReleases": [
   {
-   "v": "149.0.7827.200",
-   "date": "2026-06-25",
-   "channel": "Stable Channel"
-  },
-  {
-   "v": "150.0.7871.46",
-   "date": "2026-06-24",
-   "channel": "Early Stable"
-  },
-  {
    "v": "150.0.7871.46",
    "date": "2026-06-30",
    "channel": "Stable Channel"
-  },
-  {
-   "v": "150.0.7871.47",
-   "date": "2026-06-24",
-   "channel": "Early Stable"
   },
   {
    "v": "150.0.7871.47",
