@@ -1,0 +1,73 @@
+{
+  "id": "rpg-stealer-2026-12",
+  "type": "iocs",
+  "title": "RPG Stealer: Mac malware posing as a Chrome update (Jamf, 29 Dec)",
+  "date": "2026-12-29",
+  "fixPublished": {
+    "date": null,
+    "why": "malware, not a flaw with a fixed version"
+  },
+  "summary": "On 29 December 2026 Jamf Threat Labs described RPG Stealer, a Mac stealer and remote access tool that poses as a Chrome updater. A web page asks the reader to paste a curl command into Terminal; the command downloads a loader that was signed with a real Apple Developer ID (Apple has since revoked it), which installs an agent, a watchdog that restarts it, and a LaunchAgent with an Apple name. Jamf says it collects browser logins and cookies, the keychain, crypto wallets, password managers, SSH and cloud keys, and the credentials of tools such as Claude Code, Codex, Gemini, Cursor and GitHub Copilot, and lets its operator use the victim's logged-in browser sessions out of sight. Wardlatch looks for the files and folders Jamf names, by path. Names are easy to change, so it also reads the LaunchAgents in the home folder for two shapes a renamed copy would keep (an Apple name on a program that is not in an Apple folder, and one program in ~/Library handed the path of another), and looks for the agent's two state files under any other folder name; those are REVIEW, not a verdict. It reads files only, runs nothing it finds and reads no process list. No CVE number applies.",
+  "advisory": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/",
+  "sources": [],
+  "safeText": "none of the files Jamf names, and nothing shaped like a renamed copy, found",
+  "notCovered": "This is a search for known signs, not proof that a Mac is clean: a later build can use other names and places. Also not looked at: running programs, code signatures and network connections; the crontab line the agent can add; the loader itself, which is downloaded to /tmp/chrome and may be gone after a restart; folders macOS keeps closed to this program; other users of the machine; LaunchAgents and LaunchDaemons outside the home folder.",
+  "iocs": {
+    "places": "the paths Jamf names, the home folder's LaunchAgents and the folders in Application Support",
+    "files": [
+      {
+        "path": "~/Library/Application Support/Chrome.Updater",
+        "why": "the folder the stealer installs its agent in, and keeps its state and stolen copies in"
+      },
+      {
+        "path": "~/Library/Application Support/com.apple.systemservices.launcher",
+        "why": "the folder of its watchdog, which restarts the agent whenever it is stopped; the Apple name is borrowed"
+      },
+      {
+        "path": "~/Library/LaunchAgents/com.apple.systemservices.launcher.plist",
+        "readLabel": true,
+        "why": "the LaunchAgent the loader installs to start the watchdog"
+      },
+      {
+        "path": "~/Library/LaunchAgents/Chrome.Updater.plist",
+        "readLabel": true,
+        "why": "the LaunchAgent the agent writes for itself when it runs without the loader"
+      },
+      {
+        "path": "~/Library/LaunchAgents/Chrome.Updater.watch.plist",
+        "readLabel": true,
+        "why": "the LaunchAgent of an earlier build's watchdog"
+      },
+      {
+        "path": "~/Library/Logs/Chrome.Updater.log",
+        "why": "the log the agent keeps"
+      },
+      {
+        "path": "~/Library/HTTPStorages/Chrome.Updater",
+        "why": "the network storage folder macOS makes once the agent has connected out"
+      }
+    ],
+    "userAgents": {
+      "dir": "~/Library/LaunchAgents",
+      "appleRe": "^com\\.apple\\.",
+      "system": [
+        "/System/",
+        "/usr/bin/",
+        "/usr/sbin/",
+        "/usr/libexec/",
+        "/bin/",
+        "/sbin/",
+        "/Library/Apple/"
+      ]
+    },
+    "stateFiles": {
+      "dir": "~/Library/Application Support",
+      "names": [
+        ".agent.lock",
+        ".instance.json"
+      ]
+    },
+    "fix": "Treat this Mac as compromised. Take it off the network first. Then, from another device you trust, not this Mac: change your passwords, starting with email and banking; sign out of all sessions, because stolen cookies work without a password; replace the API keys, SSH keys and tokens this Mac held, those of AI tools included; and if you use a crypto wallet, move the funds to a new wallet with a new recovery phrase. To remove it, stop the watchdog before the agent, or it comes back: launchctl bootout gui/$(id -u)/com.apple.systemservices.launcher, then delete the files listed here and check crontab -l for a line ending in --daemon. Its operator had a shell on the machine, so erasing the Mac and reinstalling macOS is the safer end. Keep a copy of the listed files first if you mean to report it.",
+    "reviewFix": "This is a shape the stealer uses, and other software can have it too. Look at the program it names: codesign -dv --verbose=2 <path> prints who signed it. If you don't know the program, or an Apple name was not signed by Apple, take the Mac off the network and have it looked at before you use it for passwords."
+  }
+}
