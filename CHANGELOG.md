@@ -11,12 +11,18 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-29
+
 ### Changed
 
-- **The lists are current to 29 Dec 2026.** `ghsa-critical` now names `vnu-jar` on npm (the Nu Html Checker,
-  CVE-2026-161211, in CISA's catalog of exploited flaws since 29 Dec 2026): below 26.12.22, its checker run as a web
-  service lets anyone who can reach it run commands on that machine. GitHub's advisory says the command-line checker by
-  itself is not affected, so an `EXPOSED` here says a project pins an affected release, not that you run the service.
+- **`vnu-jar` on npm below 26.12.22 is now `EXPOSED`** (the Nu Html Checker, CVE-2026-161211). CISA listed it as exploited
+  on 29 Dec 2026. When its checker runs as a web service, anyone who can reach it can run commands on that machine.
+  GitHub's advisory says the command-line checker by itself is not affected, so an `EXPOSED` here means a project pins an
+  affected release, not that you run the service. 1.2.1 and earlier print `SAFE` for such a project: run again.
+- **The lists are current to 29 Dec 2026.** 149 more malicious npm and PyPI package names, critical advisories for
+  `apache-gravitino` and `apache-iotdb` on PyPI, and Ubuntu's newest kernel records. Some malicious packages were listed
+  by version and are now listed whole, so any version of them reads `EXPOSED`.
+- The README's counts match the lists again.
 
 ## [1.2.1] - 2026-12-24
 
@@ -3156,7 +3162,8 @@ Published 05:14 UTC. npm `gitHead`: `4d4f295`. The first release.
 npm also lists `0.0.0-stage` (21 October, 05:13 UTC), a 331-byte, two-file placeholder from npm's staged publishing,
 described on npm as a "Temporary package placeholder". It is not a release and holds none of Wardlatch's code.
 
-[Unreleased]: https://github.com/deimos-hq/wardlatch/compare/v1.2.1...main
+[Unreleased]: https://github.com/deimos-hq/wardlatch/compare/v1.2.2...main
+[1.2.2]: https://github.com/deimos-hq/wardlatch/releases/tag/v1.2.2
 [1.2.1]: https://github.com/deimos-hq/wardlatch/releases/tag/v1.2.1
 [1.2.0]: https://github.com/deimos-hq/wardlatch/releases/tag/v1.2.0
 [1.1.0]: https://github.com/deimos-hq/wardlatch/releases/tag/v1.1.0
