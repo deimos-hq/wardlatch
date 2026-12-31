@@ -607,12 +607,6 @@
    "reviewBy": "2027-06-13"
   },
   {
-   "key": "CVE-2026-48558",
-   "reason": "self-hosted server or CMS extension with no Wardlatch check; not chosen for an incident (D2: widen scope to servers?)",
-   "runsOn": "server",
-   "reviewBy": "2027-07-17"
-  },
-  {
    "key": "CVE-2026-48908",
    "reason": "self-hosted server or CMS extension with no Wardlatch check; not chosen for an incident (D2: widen scope to servers?)",
    "runsOn": "server",
@@ -1830,6 +1824,54 @@
    "reason": "self-hosted server, appliance or CMS (Rocket Terminal Emulator Web Edition, a web server) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
    "runsOn": "server",
    "reviewBy": "2027-05-15"
+  },
+  {
+   "key": "CVE-2026-107101",
+   "reason": "self-hosted server, appliance or CMS (Trellix HX Console, the endpoint-security management appliance) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-16"
+  },
+  {
+   "key": "CVE-2026-107105",
+   "reason": "self-hosted server, appliance or CMS (Trellix HX Console, the endpoint-security management appliance) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-17"
+  },
+  {
+   "key": "CVE-2026-13403",
+   "reason": "self-hosted server, appliance or CMS (Trellix HX Console, the endpoint-security management appliance) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-18"
+  },
+  {
+   "key": "CVE-2026-149566",
+   "reason": "self-hosted server, appliance or CMS (Broadcom VMware vCenter, sendmail workflow) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-19"
+  },
+  {
+   "key": "CVE-2026-160616",
+   "reason": "self-hosted server, appliance or CMS (PaperCut NG/MF print server; its Application Server also runs on Mac and Linux: fixed in 26.0.8, 25.0.15) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-20"
+  },
+  {
+   "key": "CVE-2026-160618",
+   "reason": "self-hosted server, appliance or CMS (PaperCut NG/MF print server; its Application Server also runs on Mac and Linux: fixed in 26.0.8, 25.0.15) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-21"
+  },
+  {
+   "key": "CVE-2026-160619",
+   "reason": "self-hosted server, appliance or CMS (PaperCut NG/MF print server; its Application Server also runs on Mac and Linux: fixed in 26.0.8, 25.0.15) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-22"
+  },
+  {
+   "key": "CVE-2026-94182",
+   "reason": "self-hosted server, appliance or CMS (PaperCut NG/MF print server; its Application Server also runs on Mac and Linux: fixed in 26.0.7, 25.0.14) with no Wardlatch check; D2 (owner confirmed 2026-12-07)",
+   "runsOn": "server",
+   "reviewBy": "2027-05-23"
   }
  ]
 }
