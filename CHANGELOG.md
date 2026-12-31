@@ -19,6 +19,15 @@ each one's `gitHead`), and 0.1.3 onwards were built and attested by the release 
   folders, a program in `~/Library` that is handed the path of another, and the agent's two state files under any folder
   name. It reads files only, and finding nothing is not proof that a Mac is clean.
 
+### Changed
+
+- **The lists are current to 31 Dec 2026.** 54 more malicious npm and PyPI package names, and four more critical
+  advisories for PyPI: `apache-airflow-providers-fab` (new here, below 3.7.3), `google-adk` below 2.5.0, `homeassistant`
+  below 2026.7.0 and `sglang` from 0.4.0 to before 1.0.0. 1.2.2 and earlier do not know them: run again after updating.
+- **Not checked, and recorded as such:** eight flaws CISA listed as exploited on 30 Dec 2026, in Trellix HX Console, VMware
+  vCenter and PaperCut NG/MF. They are self-hosted servers, which Wardlatch does not check. PaperCut's server also runs on
+  Mac and Linux: if you run one, follow PaperCut's bulletin of 29 Dec 2026, because Wardlatch will not tell you.
+
 ## [1.2.2] - 2026-12-29
 
 ### Changed

@@ -1,13 +1,13 @@
 {
   "id": "chrome-releases",
   "type": "installs",
-  "title": "Google Chrome: the 171 flaws Google rated critical or exploited since 2026-06-29",
+  "title": "Google Chrome: the 151 flaws Google rated critical or exploited since 2026-07-01",
   "date": "2026-12-17",
   "fixPublished": {
     "date": null,
-    "why": "each of the 171 flaws has its own day, from Google's posts of 2026-06-29 to 2026-12-17: versionFiles.fixTable.fixes[].date"
+    "why": "each of the 151 flaws has its own day, from Google's posts of 2026-07-01 to 2026-12-17: versionFiles.fixTable.fixes[].date"
   },
-  "summary": "Google's Chrome Releases blog lists the security fixes of every Chrome update. From 2026-06-29 to 2026-12-17 its desktop posts (Stable, Extended Stable and Early Stable) name 171 flaws, not counted in another check, that Google rates critical or CISA lists as exploited. This check reads the version of Chrome that is installed (the app's Info.plist on a Mac, dpkg's record on Debian and Ubuntu), never starts it, and compares it with the first fixed build of each flaw on that version's release line. A version below any of them is EXPOSED and the check names the flaws it lacks. A version on a newer line than every fixed one is SAFE for a flaw only if Google published a build of that line, at or below it, after the fix: Chrome's Early Stable builds can ship before a fix, and then the answer is REVIEW.",
+  "summary": "Google's Chrome Releases blog lists the security fixes of every Chrome update. From 2026-07-01 to 2026-12-17 its desktop posts (Stable, Extended Stable and Early Stable) name 151 flaws, not counted in another check, that Google rates critical or CISA lists as exploited. This check reads the version of Chrome that is installed (the app's Info.plist on a Mac, dpkg's record on Debian and Ubuntu), never starts it, and compares it with the first fixed build of each flaw on that version's release line. A version below any of them is EXPOSED and the check names the flaws it lacks. A version on a newer line than every fixed one is SAFE for a flaw only if Google published a build of that line, at or below it, after the fix: Chrome's Early Stable builds can ship before a fix, and then the answer is REVIEW.",
   "advisory": "https://chromereleases.googleblog.com/",
   "sources": [
     "https://chromereleases.googleblog.com/feeds/posts/default"
@@ -18,29 +18,9 @@
       "product": "Google Chrome",
       "vendor": "Google",
       "scope": "Google rated critical or exploited",
-      "since": "2026-06-29T00:00:00Z",
+      "since": "2026-07-01T00:00:00Z",
       "latestText": "Google's latest builds in the snapshot are Stable 159.0.8154.112 and Extended Stable 156.0.8078.159: update Chrome and relaunch it",
       "fixes": [
-        {"cve":"CVE-2026-13774","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13775","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13776","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13777","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13778","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13779","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13780","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13781","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13782","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13783","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13784","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13785","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13786","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13787","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-13788","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-14398","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-14417","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-14419","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-14420","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
-        {"cve":"CVE-2026-14427","severity":"Critical","date":"2026-06-30","fixed":{"150":"150.0.7871.46"}},
         {"cve":"CVE-2026-15112","severity":"Critical","date":"2026-07-08","fixed":{"150":"150.0.7871.114"}},
         {"cve":"CVE-2026-15129","severity":"Critical","date":"2026-07-08","fixed":{"150":"150.0.7871.114"}},
         {"cve":"CVE-2026-15764","severity":"Critical","date":"2026-07-14","fixed":{"150":"150.0.7871.124"}},
@@ -194,8 +174,6 @@
         {"cve":"CVE-2026-155242","severity":"Critical","date":"2026-12-17","fixed":{"156":"156.0.8078.159","159":"159.0.8154.112"}}
       ],
       "releases": [
-        {"v": "150.0.7871.46", "date": "2026-06-30"},
-        {"v": "150.0.7871.47", "date": "2026-06-30"},
         {"v": "150.0.7871.100", "date": "2026-07-07"},
         {"v": "150.0.7871.101", "date": "2026-07-07"},
         {"v": "150.0.7871.114", "date": "2026-07-08"},
@@ -363,8 +341,8 @@
   "safeText": "no Google Chrome found in the places this check reads",
   "notCovered": "Flaws Google rates high, medium or low (Chrome's own updater fixes them with the same builds); Chrome's beta, dev and canary channels; Chrome installed by snap, Flatpak or an RPM; Chromium and the browsers built on it (chrome-2026-11 reads Brave, Vivaldi and Edge for its own flaw); ChromeOS, Android and iOS; Windows. A flaw before the window is not named here; a Chrome older than the window's builds lacks the window's fixes and is EXPOSED for them.",
   "fixesFrom": {
-    "read": "2026-12-29T23:53:53Z",
-    "window": "2026-06-29",
+    "read": "2026-12-31T08:30:15Z",
+    "window": "2026-07-01",
     "note": "versionFiles.fixTable: written by scripts/coverage/chrome-incident.mjs from the coverage snapshot"
   }
 }

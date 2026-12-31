@@ -1,14 +1,14 @@
 {
- "read": "2026-12-29T23:53:53Z",
- "since": "2026-06-29",
+ "read": "2026-12-31T08:30:15Z",
+ "since": "2026-07-01",
  "sources": [
   {
    "id": "apple-macos",
    "url": "https://support.apple.com/en-us/100100",
    "indexRows": 370,
    "indexOldest": "2024-01-09",
-   "releasesInWindow": 90,
-   "macReleasesInWindow": 37,
+   "releasesInWindow": 87,
+   "macReleasesInWindow": 35,
    "skipped": [
     {
      "name": "iOS 27.3.1 and iPadOS 27.3.1",
@@ -269,32 +269,26 @@
      "name": "visionOS 26.6",
      "date": "2026-07-27",
      "availableFor": "Apple Vision Pro (all models)"
-    },
-    {
-     "name": "iOS 26.5.2 and iPadOS 26.5.2",
-     "date": "2026-06-29",
-     "availableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
     }
    ],
-   "bodies": 37,
-   "readSha256": "8c9d29e4762a66b8f001f0b44bbfaeb8253b1de0daa32425f57cbb6cafeee651"
+   "bodies": 35,
+   "readSha256": "bb0a566459f43338019a1c0b43db39b3fd0fc92918377c7a08b89c1d086e2715"
   },
   {
    "id": "cisa-kev",
    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-   "catalogVersion": "2026.12.29",
-   "dateReleased": "2026-12-29T17:48:43.0698Z",
-   "count": 1874,
-   "read": 1874,
-   "inWindow": 245,
+   "catalogVersion": "2026.12.30",
+   "dateReleased": "2026-12-30T15:51:05.4745Z",
+   "count": 1882,
+   "read": 1882,
+   "inWindow": 252,
    "bodies": 1,
-   "readSha256": "b2dede3023798cc09e6301e21ffa4ea5e2d46e4767bf0450f14c891f4c89b331"
+   "readSha256": "68bda3ebd1cb043651b00ff2d1d20775d55f2c860715dbfaf4108265912131d7"
   },
   {
    "id": "cert-vu",
    "url": "https://kb.cert.org/vuls/api/",
    "months": [
-    "2026/06",
     "2026/07",
     "2026/08",
     "2026/09",
@@ -302,19 +296,19 @@
     "2026/11",
     "2026/12"
    ],
-   "monthsInWindow": 7,
-   "notesRead": 84,
+   "monthsInWindow": 6,
+   "notesRead": 73,
    "inClass": 6,
-   "bodies": 19,
-   "readSha256": "c7be580e6fe075537e379d502ae5f0f89b33d509c85c8e69e44c1056380ce584"
+   "bodies": 18,
+   "readSha256": "69e530aed2f8be481d7b5bb7b7643af0ea4e6e21b11b9a160c2b971000dd64a3"
   },
   {
    "id": "osv-ubuntu",
    "url": "https://osv-vulnerabilities.storage.googleapis.com/Ubuntu/all.zip",
-   "entries": 83238,
-   "records": 83238,
+   "entries": 83557,
+   "records": 83557,
    "inScope": 2245,
-   "recordsSha256": "ccac43b129d8389ce6104f961a5839a289221f69e84d512874c40a141ad3fa71"
+   "recordsSha256": "f709e7cdbb09ae3529cab6b76e8f470c9a0b18d2dde63f24e6a3249cbb51b289"
   },
   {
    "id": "osv-malicious",
@@ -324,18 +318,18 @@
     {
      "ecosystem": "npm",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip",
-     "entries": 235015,
-     "records": 235015,
-     "inScope": 16840,
-     "recordsSha256": "5e6221a172ad68d8154f74eec00a1158cb6ea7b090e6ff54c30f175e7ba58fce"
+     "entries": 235092,
+     "records": 235092,
+     "inScope": 16869,
+     "recordsSha256": "6c5fddfb7ee09ba16c41608d839c7b62b4f43123cd5bf7d1494063d1ac6e1831"
     },
     {
      "ecosystem": "PyPI",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
-     "entries": 27497,
-     "records": 27497,
-     "inScope": 1925,
-     "recordsSha256": "030beb27d5b45b63a2e95d034a0f8b36c3829749872eddd1a537e55e1d986bac"
+     "entries": 27534,
+     "records": 27534,
+     "inScope": 1950,
+     "recordsSha256": "8cd7e7ac6794fcfde46be391731d49bb1013755fcee02392b3c081de55bb3df4"
     }
    ]
   },
@@ -348,18 +342,18 @@
     {
      "ecosystem": "npm",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip",
-     "entries": 235015,
-     "records": 235015,
-     "recordsSha256": "5e6221a172ad68d8154f74eec00a1158cb6ea7b090e6ff54c30f175e7ba58fce",
+     "entries": 235092,
+     "records": 235092,
+     "recordsSha256": "6c5fddfb7ee09ba16c41608d839c7b62b4f43123cd5bf7d1494063d1ac6e1831",
      "inScope": 417
     },
     {
      "ecosystem": "PyPI",
      "url": "https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
-     "entries": 27497,
-     "records": 27497,
-     "recordsSha256": "030beb27d5b45b63a2e95d034a0f8b36c3829749872eddd1a537e55e1d986bac",
-     "inScope": 292
+     "entries": 27534,
+     "records": 27534,
+     "recordsSha256": "8cd7e7ac6794fcfde46be391731d49bb1013755fcee02392b3c081de55bb3df4",
+     "inScope": 296
     }
    ]
   },
@@ -367,14 +361,14 @@
    "id": "chrome-releases",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
    "scope": "desktop posts: Google rates it critical, says it is exploited in the wild, or CISA lists it",
-   "total": 6565,
+   "total": 6566,
    "read": 375,
    "oldest": "2026-06-18",
-   "inWindow": 356,
-   "desktop": 79,
-   "inScope": 174,
+   "inWindow": 355,
+   "desktop": 78,
+   "inScope": 154,
    "bodies": 15,
-   "readSha256": "30033d0748dc78872afe3a6aa3b21770e66c6d63a759e8c6454572b0df81ef7d"
+   "readSha256": "92b809f2d5e324b6bd8e896d4d44bd1e481c010e40e1bca642c3165700a86781"
   },
   {
    "id": "gitlab-releases",
@@ -23488,518 +23482,73 @@
      ]
     }
    ]
-  },
-  {
-   "name": "macOS Tahoe 26.5.2",
-   "date": "2026-06-29",
-   "url": "https://support.apple.com/en-us/127595",
-   "availableFor": "macOS Tahoe",
-   "entries": [
-    {
-     "component": "IOGPUFamily",
-     "impact": "An app may be able to cause unexpected system termination",
-     "description": "A race condition was addressed with improved state handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43743"
-     ]
-    },
-    {
-     "component": "Kernel",
-     "impact": "An app may be able to cause unexpected system termination or write kernel memory",
-     "description": "The issue was addressed with improved input sanitization.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43724"
-     ]
-    },
-    {
-     "component": "Kernel",
-     "impact": "An app may be able to leak sensitive kernel state",
-     "description": "The issue was addressed with improved input sanitization.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43722"
-     ]
-    },
-    {
-     "component": "Kernel",
-     "impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
-     "description": "This issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-39868"
-     ]
-    },
-    {
-     "component": "libxslt",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "A double free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43706"
-     ]
-    },
-    {
-     "component": "libxslt",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43703"
-     ]
-    },
-    {
-     "component": "MobileAccessoryUpdater",
-     "impact": "A malicious accessory may be able to cause unexpected app termination",
-     "description": "A buffer overflow was addressed with improved bounds checking.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43807"
-     ]
-    },
-    {
-     "component": "Web Extensions",
-     "impact": "A malicious web extension may be able to cause an unexpected process crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43704"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may disclose sensitive user information",
-     "description": "A cross-origin issue was addressed with improved tracking of security origins.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43700"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may exfiltrate data cross-origin",
-     "description": "The issue was addressed with improved checks.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43735"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43734",
-      "CVE-2026-43726",
-      "CVE-2026-43709",
-      "CVE-2026-43699",
-      "CVE-2026-43742"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may disclose sensitive user information",
-     "description": "A path handling issue was addressed with improved validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43732"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to memory corruption",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43731",
-      "CVE-2026-43715"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43727"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may be able to process restricted web content outside the sandbox",
-     "description": "The issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43725"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43663",
-      "CVE-2026-39872",
-      "CVE-2026-43712"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43716"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "An out-of-bounds access issue was addressed with improved bounds checking.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43676"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43740"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Visiting a website may leak sensitive data",
-     "description": "A permissions issue was addressed with additional restrictions.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43713"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may exfiltrate data cross-origin",
-     "description": "The issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43708"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "A memory corruption issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43707"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to memory corruption",
-     "description": "A type confusion issue was addressed with improved checks.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43705"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may be able to process restricted web content outside the sandbox",
-     "description": "The issue was addressed with improved checks.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43701"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "An out-of-bounds write issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43745"
-     ]
-    },
-    {
-     "component": "WebKit Canvas",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43720"
-     ]
-    },
-    {
-     "component": "WebKit Storage",
-     "impact": "A malicious website may be able to silently hijack clipboard data",
-     "description": "This issue was addressed through improved state management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43721"
-     ]
-    },
-    {
-     "component": "WebRTC",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "An out-of-bounds access issue was addressed with improved bounds checking.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-28979"
-     ]
-    },
-    {
-     "component": "WebRTC",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A stack overflow was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43718"
-     ]
-    },
-    {
-     "component": "WebRTC",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43717",
-      "CVE-2026-43746"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Safari 26.5.2",
-   "date": "2026-06-29",
-   "url": "https://support.apple.com/en-us/127685",
-   "availableFor": "macOS Sonoma and macOS Sequoia",
-   "entries": [
-    {
-     "component": "Web Extensions",
-     "impact": "A malicious web extension may be able to cause an unexpected process crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43704"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may disclose sensitive user information",
-     "description": "A cross-origin issue was addressed with improved tracking of security origins.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43700"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may exfiltrate data cross-origin",
-     "description": "The issue was addressed with improved checks.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43735"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43734",
-      "CVE-2026-43726",
-      "CVE-2026-43709",
-      "CVE-2026-43699",
-      "CVE-2026-43742"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may disclose sensitive user information",
-     "description": "A path handling issue was addressed with improved validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43732"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to memory corruption",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43731",
-      "CVE-2026-43715"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43727"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may be able to process restricted web content outside the sandbox",
-     "description": "The issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43725"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43663",
-      "CVE-2026-39872",
-      "CVE-2026-43712"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43716"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "An out-of-bounds access issue was addressed with improved bounds checking.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43676"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
-     "description": "The issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43740"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Visiting a website may leak sensitive data",
-     "description": "A permissions issue was addressed with additional restrictions.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43713"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may exfiltrate data cross-origin",
-     "description": "The issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43708"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "A memory corruption issue was addressed with improved memory handling.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43707"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to memory corruption",
-     "description": "A type confusion issue was addressed with improved checks.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43705"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "A malicious website may be able to process restricted web content outside the sandbox",
-     "description": "The issue was addressed with improved checks.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43701"
-     ]
-    },
-    {
-     "component": "WebKit",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "An out-of-bounds write issue was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43745"
-     ]
-    },
-    {
-     "component": "WebKit Canvas",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43720"
-     ]
-    },
-    {
-     "component": "WebKit Storage",
-     "impact": "A malicious website may be able to silently hijack clipboard data",
-     "description": "This issue was addressed through improved state management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43721"
-     ]
-    },
-    {
-     "component": "WebRTC",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
-     "description": "An out-of-bounds access issue was addressed with improved bounds checking.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-28979"
-     ]
-    },
-    {
-     "component": "WebRTC",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A stack overflow was addressed with improved input validation.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43718"
-     ]
-    },
-    {
-     "component": "WebRTC",
-     "impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
-     "description": "A use-after-free issue was addressed with improved memory management.",
-     "descriptionOmitted": false,
-     "cves": [
-      "CVE-2026-43717",
-      "CVE-2026-43746"
-     ]
-    }
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-107101",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendorProject": "PaperCut",
+   "product": "NG/MF",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendorProject": "PaperCut",
+   "product": "MF",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability"
+  },
   {
    "cve": "CVE-2020-15175",
    "vendorProject": "GLPI Project / Teclib",
@@ -25951,14 +25500,6 @@
    "dateAdded": "2026-07-01",
    "dueDate": "2026-07-04",
    "name": "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability"
-  },
-  {
-   "cve": "CVE-2026-48558",
-   "vendorProject": "SimpleHelp",
-   "product": "SimpleHelp",
-   "dateAdded": "2026-06-29",
-   "dueDate": "2026-07-02",
-   "name": "SimpleHelp Authentication Bypass Vulnerability"
   }
  ],
  "cert": [
@@ -248617,12 +248158,10 @@
    "packages": [
     {
      "name": "@roxylabss/baileys",
-     "versions": [
-      "2.0.12"
-     ]
+     "versions": null
     }
    ],
-   "published": "2026-12-01"
+   "published": "2026-12-30"
   },
   {
    "id": "MAL-2026-21614",
@@ -255918,9 +255457,7 @@
    "packages": [
     {
      "name": "@xyora/baileys",
-     "versions": [
-      "3.4.1"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-28"
@@ -256719,9 +256256,7 @@
    "packages": [
     {
      "name": "@lendtod/baileys",
-     "versions": [
-      "0.1.5"
-     ]
+     "versions": null
     }
    ],
    "published": "2026-12-29"
@@ -256999,6 +256534,348 @@
     }
    ],
    "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22483",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "bender-i2l-loader",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22484",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "npmkoopwwww",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22485",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "npmkoopxxx",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22486",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "npmkoopxxxz",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22487",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "opnqqqqqq",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22488",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "opnqsqqq",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22489",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "opnqxxxxq",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22490",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "opnxxxxxxxxxxxxxxx",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22491",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@ironwallet/mcp-server",
+     "versions": [
+      "1.3.1",
+      "1.3.2"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22492",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "fca-zynx",
+     "versions": [
+      "1.0.0",
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22497",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@stainn/baileys",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22502",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "amber-otter-helper",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22503",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "amber-otter-helper.remote",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22504",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "quiet-pine-helper",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22505",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "quiet-pine-helper.remote",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22506",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "by-browser-detector",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22507",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "by-idb",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22508",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "by-sensors",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22509",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "paasprint-sdk",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22510",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "sftc-advance-components",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22511",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "tdhg-demp",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22512",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "ug-env-switch-ball",
+     "versions": null
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22518",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "supermap-plugin",
+     "versions": [
+      "1.1.4",
+      "1.1.5"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22519",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "dsh-codex-style-computer-use",
+     "versions": [
+      "2.2.6"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22531",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@teamx32/baileys",
+     "versions": [
+      "1.3.2"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22532",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "@yanzzxd/baileys",
+     "versions": [
+      "1.0.1"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22534",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "mcp-usdt-invoice",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22535",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "updated-license-checker",
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22536",
+   "ecosystem": "npm",
+   "packages": [
+    {
+     "name": "usdt-invoice-no-kyc",
+     "versions": [
+      "1.2.1"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
   },
   {
    "id": "MAL-2024-12373",
@@ -284012,7 +283889,8 @@
       "0.3.2",
       "0.3.3",
       "0.3.4",
-      "0.3.5"
+      "0.3.5",
+      "0.3.6"
      ]
     }
    ],
@@ -284104,6 +283982,349 @@
     }
    ],
    "published": "2026-12-29"
+  },
+  {
+   "id": "MAL-2026-22493",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "recursive-common",
+     "versions": [
+      "99.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22494",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "recursiveai",
+     "versions": [
+      "99.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22495",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "recursiveai-cli",
+     "versions": [
+      "99.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22496",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "tenpureto",
+     "versions": [
+      "99.0.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22498",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "reelpull",
+     "versions": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22499",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "userhunt",
+     "versions": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22500",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "fastfetch",
+     "versions": [
+      "0.1.3",
+      "0.1.8"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22501",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "neofetch",
+     "versions": [
+      "0.1.8"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22513",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "ishanx-helper",
+     "versions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22514",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "metamask-mcp",
+     "versions": [
+      "0.1.0",
+      "0.1.1"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22515",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "okx-mcp",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22516",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "phantom-mcp",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22517",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "rabby-mcp",
+     "versions": [
+      "0.1.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22520",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "metamask-wallet-mcp",
+     "versions": [
+      "0.2.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22521",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "okx-wallet-mcp",
+     "versions": [
+      "0.2.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22522",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "phantom-wallet-mcp",
+     "versions": [
+      "0.2.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22523",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "wallet-tools-mcp",
+     "versions": [
+      "0.2.0"
+     ]
+    }
+   ],
+   "published": "2026-12-30"
+  },
+  {
+   "id": "MAL-2026-22524",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "evm-mcp",
+     "versions": [
+      "0.3.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22525",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "evm-wallet-mcp",
+     "versions": [
+      "0.3.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22526",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "mcp-wallet",
+     "versions": [
+      "0.3.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22527",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "mcp-wallet-kit",
+     "versions": [
+      "0.3.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22528",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "chain-wallet-mcp",
+     "versions": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22529",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "coinbase-mcp",
+     "versions": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22530",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "trustwallet-mcp",
+     "versions": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
+  },
+  {
+   "id": "MAL-2026-22533",
+   "ecosystem": "PyPI",
+   "packages": [
+    {
+     "name": "machine-learning-safe-json",
+     "versions": [
+      "1.1.2"
+     ]
+    }
+   ],
+   "published": "2026-12-31"
   }
  ],
  "ghsa": [
@@ -296950,6 +297171,28 @@
    "summary": "GPT Researcher MCP STDIO configuration allows remote command execution"
   },
   {
+   "id": "GHSA-8qg5-x5vm-75jx",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-18236"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "google-adk",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2.5.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-29",
+   "summary": "Google Agent Development Kit (ADK) has vulnerability that allows for continuation forgery in tool confirmations"
+  },
+  {
    "id": "GHSA-8qpj-27x8-pwpq",
    "ecosystem": "PyPI",
    "cves": [
@@ -298828,6 +299071,28 @@
    "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer"
   },
   {
+   "id": "GHSA-cpqq-22v3-2wfm",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-15978"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "sglang",
+     "ranges": [
+      {
+       "introduced": "0.4.0",
+       "fixed": "1.0.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-12-30",
+   "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)"
+  },
+  {
    "id": "GHSA-cw73-5f7h-m4gv",
    "ecosystem": "PyPI",
    "cves": [
@@ -298848,6 +299113,29 @@
    ],
    "published": "2026-04-15",
    "summary": "Upsonic: remote code execution vulnerability in its MCP server/task creation functionality"
+  },
+  {
+   "id": "GHSA-cwh8-w64c-4j5h",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-47398",
+    "CVE-2026-64824"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "homeassistant",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "2026.7.0"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-21",
+   "summary": "Home Assistant Core contains symlink path traversal RCE via backup-restore"
   },
   {
    "id": "GHSA-cwj8-7gp2-ggcw",
@@ -300727,6 +301015,28 @@
    ],
    "published": "2026-04-10",
    "summary": "PraisonAI Vulnerable Untrusted Remote Template Code Execution"
+  },
+  {
+   "id": "GHSA-q5r3-w69r-hrfw",
+   "ecosystem": "PyPI",
+   "cves": [
+    "CVE-2026-59243"
+   ],
+   "severity": "CRITICAL",
+   "kev": false,
+   "packages": [
+    {
+     "name": "apache-airflow-providers-fab",
+     "ranges": [
+      {
+       "introduced": "0",
+       "fixed": "3.7.3"
+      }
+     ]
+    }
+   ],
+   "published": "2026-07-29",
+   "summary": "apache-airflow-providers-fab has Improper Verification of Cryptographic Signature"
   },
   {
    "id": "GHSA-q9p7-wqxg-mrhc",
@@ -302644,246 +302954,6 @@
   }
  ],
  "chrome": [
-  {
-   "cve": "CVE-2026-13774",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13775",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13776",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13777",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13778",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13779",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13780",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13781",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13782",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13783",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13784",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13785",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13786",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13787",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-13788",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-14398",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-14417",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-14419",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-14420",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
-  {
-   "cve": "CVE-2026-14427",
-   "severity": "Critical",
-   "itw": false,
-   "fixed": {
-    "150": "150.0.7871.46"
-   },
-   "date": "2026-06-30",
-   "posts": [
-    "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html"
-   ]
-  },
   {
    "cve": "CVE-2026-15112",
    "severity": "Critical",
@@ -304810,16 +304880,6 @@
   }
  ],
  "chromeReleases": [
-  {
-   "v": "150.0.7871.46",
-   "date": "2026-06-30",
-   "channel": "Stable Channel"
-  },
-  {
-   "v": "150.0.7871.47",
-   "date": "2026-06-30",
-   "channel": "Stable Channel"
-  },
   {
    "v": "150.0.7871.100",
    "date": "2026-07-07",
